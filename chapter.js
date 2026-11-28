@@ -1,3 +1,4 @@
+(()=>{
 // Replacement for the old chapter.js. Requires js/main.js and content/*.json.
 const labels = {
  en:{title:'Explore Our Chapters',all:'All Chapters',prev:'Previous Chapter',next:'Next Chapter',chapter:'Chapter',loading:'Loading notes…',error:'Unable to load notes. Please check the chapter file.',source:'Source document'},
@@ -35,9 +36,11 @@ async function renderNotes(){
  }
  root.append(node('p',t.loading));
  try{
-  const res=await fetch('content/chapter'+String(id).padStart(2,'0')+'.json');if(!res.ok)throw Error(res.status);const content=await res.json();if(version!==requestVersion)return;
-  root.replaceChildren();const article=node('article',undefined,'chapter-detail-card source-notes');article.append(node('span',t.chapter+' '+String(id).padStart(2,'0'),'detail-chapter-number'));renderBlocks(article,content.languages[l]);article.append(node('p',t.source+': '+content.source,'notes-source'));
+  const path='content/chapter'+String(id).padStart(2,'0')+'.json'; const res=await fetch(path,{cache:'no-store'});if(!res.ok)throw Error(path+' — HTTP '+res.status);const content=await res.json();if(version!==requestVersion)return;
+  root.replaceChildren();const article=node('article',undefined,'chapter-detail-card source-notes');article.append(node('span',t.chapter+' '+String(id).padStart(2,'0'),'detail-chapter-number'));if(!Array.isArray(content.languages?.[l]))throw Error('Missing language: '+l);renderBlocks(article,content.languages[l]);article.append(node('p',t.source+': '+content.source,'notes-source'));
   const nav=node('div',undefined,'chapter-navigation');for(const [label,num] of [[t.prev,id-1],[t.all,null],[t.next,id+1]]){if(num!==null&&(num<1||num>15))continue;const a=node('a',label,'chapter-nav-button');a.href=num===null?'explore.html':'explore.html?chapter='+num;nav.append(a);}article.append(nav);root.append(article);
- }catch(e){if(version===requestVersion)root.replaceChildren(node('p',t.error));}
+ }catch(e){if(version===requestVersion)root.replaceChildren(node('p',t.error),node('p',String(e)));console.error(e);}
 }
 document.addEventListener('DOMContentLoaded',()=>{const s=document.getElementById('languageSelect');if(s){s.value=localStorage.getItem('selectedLanguage')||'en';s.addEventListener('change',()=>{localStorage.setItem('selectedLanguage',s.value);renderNotes();});}renderNotes();});
+
+})();
