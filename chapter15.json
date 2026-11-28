@@ -1,0 +1,1418 @@
+{
+  "id": 15,
+  "source": "15 AL-NABA' 6-7_Penjelasan.docx",
+  "languages": {
+    "ar": [
+      {
+        "type": "title",
+        "text": "الدلالات العلمية في سورة النبأ، الآيتين السادسة والسابعة: وظيفة الجبال بوصفها أوتادًا للأرض من منظور علم الجيولوجيا والجيوفيزياء وعلوم الأرض"
+      },
+      {
+        "type": "h2",
+        "text": "1. المقدمة"
+      },
+      {
+        "type": "p",
+        "text": "تتناول الآيتان السادسة والسابعة من سورة النبأ جانبًا من مظاهر قدرة الله تعالى في خلق الأرض والجبال، حيث تشير الآيتان إلى جعل الأرض مهادًا والجبال أوتادًا."
+      },
+      {
+        "type": "p",
+        "text": "قال الله تعالى:"
+      },
+      {
+        "type": "verse",
+        "text": "﴿أَلَمْ نَجْعَلِ الْأَرْضَ مِهَادًا ۝ وَالْجِبَالَ أَوْتَادًا﴾."
+      },
+      {
+        "type": "p",
+        "text": "وتفتح هاتان الآيتان مجالًا للتأمل في الخصائص الجيولوجية للأرض، ولا سيما العلاقة بين التضاريس الجبلية والبنية الداخلية للقشرة الأرضية."
+      },
+      {
+        "type": "p",
+        "text": "ومن منظور العلوم الحديثة، يمكن دراسة هذه الدلالات من خلال علم الجيولوجيا والجيوفيزياء وعلوم الأرض، وبخاصة العمليات التكتونية التي تؤدي إلى تكوّن الجبال، وامتداد جذورها في باطن الأرض، ودورها في تحقيق التوازن الأيزوستاتيكي للقشرة الأرضية."
+      },
+      {
+        "type": "p",
+        "text": "ويتناول هذا الموضوع أربعة محاور رئيسة، هي الدلالات اللغوية للآيتين، وآليات تكوّن الجبال، وتركيب الجبال وعلاقتها بالقشرة الأرضية، وأثر العمليات الجيولوجية في توازن سطح الأرض."
+      },
+      {
+        "type": "h2",
+        "text": "2. أولًا: الدلالات اللغوية للنص القرآني"
+      },
+      {
+        "type": "p",
+        "text": "2.1 الأرض (الأرض)"
+      },
+      {
+        "type": "p",
+        "text": "تُطلق كلمة الأرض في اللغة العربية على الكوكب الذي نعيش عليه، في مقابل ما يحيط به من أجرام سماوية وأجرام أخرى في الكون."
+      },
+      {
+        "type": "p",
+        "text": "وفي السياق القرآني، تشير الأرض إلى البيئة التي هيأها الله تعالى للإنسان وسائر المخلوقات."
+      },
+      {
+        "type": "p",
+        "text": "2.2 المهاد (مهادًا)"
+      },
+      {
+        "type": "p",
+        "text": "المهاد في اللغة العربية هو كل ما يُهيَّأ ويُبسط ويُجعل صالحًا للاستقرار والانتفاع به."
+      },
+      {
+        "type": "p",
+        "text": "ويُطلق على الفراش ما يُمهد للإنسان من الراحة والسكينة، ومن هذا المعنى جاءت دلالة المهاد بوصفه مكانًا مهيأً للعيش والاستقرار."
+      },
+      {
+        "type": "p",
+        "text": "2.3 الجبال (الجبال)"
+      },
+      {
+        "type": "p",
+        "text": "الجبال جمع جبل، وهي تضاريس مرتفعة عن المناطق المحيطة بها من سطح الأرض."
+      },
+      {
+        "type": "p",
+        "text": "وتتميز الجبال بارتفاعها وامتدادها ووجود انحدارات على جوانبها، كما تختلف في أشكالها وأحجامها وطرق تكوّنها."
+      },
+      {
+        "type": "p",
+        "text": "2.4 الأوتاد (أوتادًا)"
+      },
+      {
+        "type": "p",
+        "text": "الأوتاد جمع وتد، والوتد قطعة من الخشب أو الحديد ذات طرف مدبب، تُدق في الأرض لتثبيت الخيام ونحوها."
+      },
+      {
+        "type": "p",
+        "text": "وتؤدي الأوتاد وظيفة التثبيت والربط، إذ يغوص جزء منها في الأرض، بينما يبقى جزء آخر ظاهرًا فوق سطحها."
+      },
+      {
+        "type": "p",
+        "text": "ومن هذا المنطلق، فإن تشبيه الجبال بالأوتاد يلفت الانتباه إلى امتداد بعض أجزائها في باطن الأرض، وليس إلى الجزء المرتفع الظاهر فوق سطحها فحسب."
+      },
+      {
+        "type": "h2",
+        "text": "3. ثانيًا: جعل الأرض مهادًا في ضوء العلوم الحديثة"
+      },
+      {
+        "type": "p",
+        "text": "3.1 تكوّن سطح الأرض وتطور تضاريسها"
+      },
+      {
+        "type": "p",
+        "text": "توضح الدراسات الجيولوجية الحديثة أن سطح الأرض ليس ثابتًا بصورة مطلقة، بل يتغير باستمرار نتيجة حركة الصفائح التكتونية والعمليات الجيولوجية المختلفة."
+      },
+      {
+        "type": "p",
+        "text": "وتتحرك الصفائح الصخرية المكونة للغلاف الصخري للأرض فوق نطاق أكثر قابلية للتشوه في الوشاح العلوي، وتؤدي تفاعلات هذه الصفائح إلى تكوّن القارات والجبال والأحواض المحيطية."
+      },
+      {
+        "type": "p",
+        "text": "3.2 حركة الصفائح التكتونية وتصادم القارات"
+      },
+      {
+        "type": "p",
+        "text": "تتحرك الصفائح التكتونية في اتجاهات مختلفة، وقد تتباعد عن بعضها أو تتقارب أو تنزلق بمحاذاة بعضها البعض."
+      },
+      {
+        "type": "p",
+        "text": "وعندما تتقارب الصفائح القارية وتتصادم، تتعرض الصخور الموجودة بينهما للانضغاط والتشوه والطي، مما يؤدي إلى ارتفاع أجزاء من القشرة الأرضية وتكوّن السلاسل الجبلية."
+      },
+      {
+        "type": "p",
+        "text": "ومن الأمثلة البارزة على ذلك تكوّن جبال الهيمالايا نتيجة تصادم الصفيحة الهندية بالصفيحة الأوراسية."
+      },
+      {
+        "type": "p",
+        "text": "3.3 تكوّن السلاسل الجبلية"
+      },
+      {
+        "type": "p",
+        "text": "قد يؤدي تقارب الصفائح إلى تشكّل سلاسل جبلية واسعة نتيجة تراكم الصخور وطيها وارتفاعها."
+      },
+      {
+        "type": "p",
+        "text": "كما قد تتكون الجبال في المناطق التي يحدث فيها نشاط بركاني، حيث تتراكم المواد البركانية على سطح الأرض مكوّنةً تضاريس جبلية."
+      },
+      {
+        "type": "p",
+        "text": "وتختلف خصائص السلاسل الجبلية وفقًا لطبيعة الصخور والعمليات التكتونية والظروف الجيولوجية التي أسهمت في تكوينها."
+      },
+      {
+        "type": "p",
+        "text": "3.4 التعرية والترسيب والتغير المستمر لسطح الأرض"
+      },
+      {
+        "type": "p",
+        "text": "لا تقتصر العمليات الجيولوجية على تكوين الجبال ورفعها، بل تشمل أيضًا التعرية والتجوية والنقل والترسيب."
+      },
+      {
+        "type": "p",
+        "text": "تؤدي المياه والرياح والجليد إلى تفتيت الصخور ونقل المواد الناتجة عنها من المناطق المرتفعة إلى المناطق المنخفضة."
+      },
+      {
+        "type": "p",
+        "text": "وتتراكم هذه المواد في الأحواض والسهول والمناطق الساحلية، ثم قد تتعرض للضغط والتماسك لتكوين صخور رسوبية جديدة."
+      },
+      {
+        "type": "p",
+        "text": "وتتفاعل هذه العمليات مع الحركات التكتونية، مما يسهم في إعادة تشكيل سطح الأرض والمحافظة على توازنها الجيولوجي على المدى الطويل."
+      },
+      {
+        "type": "h2",
+        "text": "4. ثالثًا: الجبال والأوتاد في منظور العلوم الحديثة"
+      },
+      {
+        "type": "p",
+        "text": "4.1 التركيب الداخلي للجبال"
+      },
+      {
+        "type": "p",
+        "text": "تشير الدراسات الجيولوجية إلى أن الجبال لا تقتصر على الجزء المرتفع الظاهر فوق سطح الأرض، بل قد تمتد جذورها الصخرية إلى أعماق داخل القشرة الأرضية."
+      },
+      {
+        "type": "p",
+        "text": "وتُعرف هذه الامتدادات باسم جذور الجبال (Mountain Roots)."
+      },
+      {
+        "type": "p",
+        "text": "وتتكون هذه الجذور نتيجة عمليات التثخن القشري التي تحدث عند تقارب الصفائح التكتونية وتصادمها، حيث تتعرض القشرة الأرضية للانضغاط والطي والتراكم، مما يؤدي إلى زيادة سمكها في المناطق الجبلية."
+      },
+      {
+        "type": "p",
+        "text": "4.2 جذور الجبال وعلاقتها بسمك القشرة الأرضية"
+      },
+      {
+        "type": "p",
+        "text": "عندما تتكون السلاسل الجبلية نتيجة تصادم الصفائح، قد يزداد سمك القشرة الأرضية بصورة كبيرة."
+      },
+      {
+        "type": "p",
+        "text": "وتتكون أسفل المناطق الجبلية امتدادات صخرية عميقة تشبه الجذور، وتمتد إلى داخل الوشاح العلوي."
+      },
+      {
+        "type": "p",
+        "text": "وتعكس هذه البنية العلاقة بين ارتفاع الجبال وسمك القشرة الأرضية، إذ ترتبط المناطق الجبلية المرتفعة في كثير من الحالات بقشرة أرضية أكثر سمكًا."
+      },
+      {
+        "type": "p",
+        "text": "4.3 مبدأ التوازن الأيزوستاتيكي"
+      },
+      {
+        "type": "p",
+        "text": "يُعرف التوازن الأيزوستاتيكي (Isostasy) بأنه حالة من التوازن الجاذبي النسبي بين أجزاء الغلاف الصخري للأرض والمواد الأكثر قابلية للتشوه في الوشاح العلوي."
+      },
+      {
+        "type": "p",
+        "text": "ويعني ذلك أن القشرة الأرضية تتكيف مع اختلافات الكثافة والسمك والحمولة الواقعة عليها."
+      },
+      {
+        "type": "p",
+        "text": "فعندما تتكون الجبال وتزداد كتلة الصخور فوق منطقة معينة، قد تمتد القشرة إلى الأسفل مكوّنةً جذورًا عميقة، بما يحقق حالة من التوازن الجاذبي النسبي."
+      },
+      {
+        "type": "p",
+        "text": "ويُعد هذا المفهوم من المبادئ الأساسية لفهم العلاقة بين التضاريس الجبلية والبنية الداخلية للأرض."
+      },
+      {
+        "type": "p",
+        "text": "4.4 اختلاف سمك القشرة الأرضية وكثافتها"
+      },
+      {
+        "type": "p",
+        "text": "تختلف القشرة الأرضية من حيث السمك والكثافة والتركيب الصخري."
+      },
+      {
+        "type": "p",
+        "text": "وتكون القشرة القارية عمومًا أكثر سمكًا وأقل كثافة من القشرة المحيطية، بينما تتميز القشرة المحيطية بتركيب صخري أكثر كثافة."
+      },
+      {
+        "type": "p",
+        "text": "ويتراوح سمك القشرة القارية في كثير من المناطق بين نحو 30 و40 كيلومترًا، وقد يزداد في المناطق الجبلية الكبرى."
+      },
+      {
+        "type": "p",
+        "text": "أما القشرة المحيطية فيتراوح سمكها عادةً بين نحو 5 و8 كيلومترات."
+      },
+      {
+        "type": "p",
+        "text": "وتؤثر هذه الاختلافات في كيفية استجابة القشرة الأرضية للأحمال والضغوط والعمليات التكتونية."
+      },
+      {
+        "type": "h2",
+        "text": "5. رابعًا: دور الجبال في التوازن الجيولوجي للأرض"
+      },
+      {
+        "type": "p",
+        "text": "5.1 العلاقة بين ارتفاع الجبال وامتداد جذورها"
+      },
+      {
+        "type": "p",
+        "text": "تشير الدراسات الجيوفيزيائية إلى أن ارتفاع الجبال فوق سطح الأرض يرتبط في كثير من الحالات بامتداد جذورها الصخرية في الأعماق."
+      },
+      {
+        "type": "p",
+        "text": "وكلما زاد ارتفاع بعض السلاسل الجبلية، ازداد احتمال وجود جذور قشرية عميقة تدعم التوازن الأيزوستاتيكي."
+      },
+      {
+        "type": "p",
+        "text": "وتوضح هذه الظاهرة أن البنية الجبلية تشمل الجزء الظاهر فوق سطح الأرض والجزء الممتد داخل القشرة الأرضية."
+      },
+      {
+        "type": "p",
+        "text": "5.2 تأثير التعرية في التوازن الأيزوستاتيكي"
+      },
+      {
+        "type": "p",
+        "text": "تؤدي التعرية المستمرة إلى إزالة كميات كبيرة من الصخور والتربة من المناطق الجبلية."
+      },
+      {
+        "type": "p",
+        "text": "وعندما تفقد الجبال جزءًا من كتلتها نتيجة التعرية، قد تستجيب القشرة الأرضية من خلال عمليات الرفع الأيزوستاتيكي، وهي عملية تُعرف باسم التعديل الأيزوستاتيكي (Isostatic Adjustment)."
+      },
+      {
+        "type": "p",
+        "text": "وتؤدي هذه العملية إلى إعادة توزيع الكتل والتوازن الجاذبي بين أجزاء القشرة الأرضية."
+      },
+      {
+        "type": "p",
+        "text": "5.3 تأثير الترسيب وتراكم الرواسب"
+      },
+      {
+        "type": "p",
+        "text": "عندما تنتقل المواد الصخرية الناتجة عن التعرية إلى الأحواض المنخفضة والبحار والمحيطات، تتراكم هناك على شكل رواسب."
+      },
+      {
+        "type": "p",
+        "text": "ويؤدي تراكم هذه الرواسب إلى زيادة الحمولة الواقعة على القشرة الأرضية، مما قد يؤدي إلى حدوث هبوط أيزوستاتيكي في بعض المناطق."
+      },
+      {
+        "type": "p",
+        "text": "وفي المقابل، قد تشهد المناطق التي فقدت كميات كبيرة من الصخور ارتفاعًا تدريجيًا نتيجة استجابة القشرة الأرضية للتغير في الأحمال."
+      },
+      {
+        "type": "p",
+        "text": "5.4 تأثير الكتل الجليدية في ارتفاع سطح الأرض"
+      },
+      {
+        "type": "p",
+        "text": "توضح الدراسات الجيولوجية أن تراكم الكتل الجليدية الضخمة على سطح الأرض يؤدي إلى زيادة الأحمال الواقعة على القشرة الأرضية."
+      },
+      {
+        "type": "p",
+        "text": "وعندما تذوب هذه الكتل الجليدية، تتحرر القشرة الأرضية من جزء كبير من ذلك الحمل، فتبدأ بالارتفاع تدريجيًا في عملية تُعرف باسم الارتداد الأيزوستاتيكي بعد العصر الجليدي (Post-glacial Isostatic Rebound)."
+      },
+      {
+        "type": "p",
+        "text": "وقد لوحظت هذه الظاهرة في مناطق شمال أوروبا وشمال أمريكا، ولا سيما المناطق التي كانت مغطاة بطبقات جليدية سميكة خلال العصور الجليدية السابقة."
+      },
+      {
+        "type": "p",
+        "text": "5.5 العلاقة بين الجبال واستقرار سطح الأرض"
+      },
+      {
+        "type": "p",
+        "text": "تسهم البنية الجيولوجية للجبال وجذورها القشرية في فهم التوازن الجاذبي للغلاف الصخري."
+      },
+      {
+        "type": "p",
+        "text": "ومع ذلك، فإن القشرة الأرضية والصفائح التكتونية تظل أنظمة ديناميكية تتعرض باستمرار للحركة والتشوه والتغير."
+      },
+      {
+        "type": "p",
+        "text": "ولذلك فإن دور الجبال في التوازن الأيزوستاتيكي ينبغي فهمه ضمن العمليات الجيولوجية المتكاملة، وليس بوصفها حواجز تمنع حركة الصفائح أو وقوع الزلازل."
+      },
+      {
+        "type": "h2",
+        "text": "6. خامسًا: الجبال ودلالات تشبيهها بالأوتاد"
+      },
+      {
+        "type": "p",
+        "text": "6.1 التشابه البنيوي بين الجبال والأوتاد"
+      },
+      {
+        "type": "p",
+        "text": "يُظهر الوتد جزءًا ظاهرًا فوق سطح الأرض وجزءًا آخر مغروسًا في باطنها."
+      },
+      {
+        "type": "p",
+        "text": "وبالمثل، فإن الجبل لا يقتصر على الجزء المرتفع فوق سطح الأرض، بل قد يمتد إلى الداخل من خلال جذور قشرية عميقة."
+      },
+      {
+        "type": "p",
+        "text": "وهذا التشابه البنيوي يتيح التأمل في الدلالة التي يشير إليها التعبير القرآني: ﴿وَالْجِبَالَ أَوْتَادًا﴾."
+      },
+      {
+        "type": "p",
+        "text": "6.2 الجذور الجبلية والتوازن الأيزوستاتيكي"
+      },
+      {
+        "type": "p",
+        "text": "تؤدي الجذور الجبلية دورًا في توزيع الكتل الصخرية وتحقيق التوازن الجاذبي النسبي للقشرة الأرضية."
+      },
+      {
+        "type": "p",
+        "text": "وتتفاعل هذه الجذور مع الوشاح العلوي وفقًا لاختلاف الكثافة والسمك والحمولة."
+      },
+      {
+        "type": "p",
+        "text": "ومن ثم، فإن فهم هذه الظاهرة يوضح أن الجبال تمتلك بنية داخلية أعمق من شكلها الخارجي الظاهر."
+      },
+      {
+        "type": "p",
+        "text": "6.3 التأمل في خلق الأرض والجبال"
+      },
+      {
+        "type": "p",
+        "text": "إن دراسة الجبال من منظور الجيولوجيا والجيوفيزياء تكشف عن تعقيد البنية الداخلية للأرض وتفاعل العمليات الطبيعية التي تسهم في تشكيل تضاريسها."
+      },
+      {
+        "type": "p",
+        "text": "وتدعو الآيتان الكريمتان الإنسان إلى التأمل في خلق الأرض والجبال وما أودعه الله تعالى فيهما من خصائص وتوازنات تخدم الحياة على سطح الأرض."
+      }
+    ],
+    "en": [
+      {
+        "type": "title",
+        "text": "The Scientific Significance of Surah al-Naba', Verses 6–7: The Role of Mountains as Pegs of the Earth from the Perspectives of Geology, Geophysics and Earth Sciences"
+      },
+      {
+        "type": "h2",
+        "text": "1. Introduction"
+      },
+      {
+        "type": "p",
+        "text": "Verses 6 and 7 of Surah al-Naba' highlight aspects of Allah's creation of the Earth and mountains, describing the Earth as a resting place and mountains as pegs."
+      },
+      {
+        "type": "p",
+        "text": "Allah SWT says:"
+      },
+      {
+        "type": "verse",
+        "text": "﴿أَلَمْ نَجْعَلِ الْأَرْضَ مِهَادًا ۝ وَالْجِبَالَ أَوْتَادًا﴾"
+      },
+      {
+        "type": "p",
+        "text": "These verses provide an opportunity to reflect on the geological characteristics of the Earth, particularly the relationship between mountain landscapes and the internal structure of the Earth's crust."
+      },
+      {
+        "type": "p",
+        "text": "From the perspective of modern science, these aspects can be examined through geology, geophysics and Earth sciences, especially tectonic processes responsible for mountain formation, the extension of mountain roots into the Earth's interior, and their relationship with isostatic equilibrium."
+      },
+      {
+        "type": "p",
+        "text": "This discussion focuses on five major aspects: the linguistic significance of the verses, the formation of mountains, their internal structure and relationship with the Earth's crust, geological processes affecting the Earth's equilibrium, and the scientific reflection on the description of mountains as pegs."
+      },
+      {
+        "type": "h2",
+        "text": "2. First: The Linguistic Significance of the Quranic Text"
+      },
+      {
+        "type": "p",
+        "text": "2.1 Earth (Al-Ard)"
+      },
+      {
+        "type": "p",
+        "text": "The Arabic word al-ard refers to the planet on which human beings live, in contrast to the other celestial bodies and objects found in the universe."
+      },
+      {
+        "type": "p",
+        "text": "In the Quranic context, the Earth refers to the environment that Allah has prepared for humanity and other living creatures."
+      },
+      {
+        "type": "p",
+        "text": "2.2 Resting Place (Mihad)"
+      },
+      {
+        "type": "p",
+        "text": "The Arabic term mihad refers to something that has been prepared, spread out or made suitable for rest, stability and utilisation."
+      },
+      {
+        "type": "p",
+        "text": "It is associated with a bed or resting place that provides comfort and security. In this context, the Earth is described as an environment prepared to support life and human habitation."
+      },
+      {
+        "type": "p",
+        "text": "2.3 Mountains (Al-Jibal)"
+      },
+      {
+        "type": "p",
+        "text": "The Arabic word al-jibal is the plural of jabal, referring to elevated landforms that rise above their surrounding terrain."
+      },
+      {
+        "type": "p",
+        "text": "Mountains are characterised by their elevation, extensive dimensions and sloping sides. They vary in shape, size and geological origin."
+      },
+      {
+        "type": "p",
+        "text": "2.4 Pegs (Awtad)"
+      },
+      {
+        "type": "p",
+        "text": "The Arabic word awtad is the plural of watad, meaning a peg or stake, usually made of wood or iron, with a pointed end that is driven into the ground to secure tents and similar structures."
+      },
+      {
+        "type": "p",
+        "text": "A peg functions as an anchoring device because part of it penetrates the ground while another part remains visible above the surface."
+      },
+      {
+        "type": "p",
+        "text": "From this perspective, the comparison of mountains with pegs draws attention to the fact that mountain structures may extend into the Earth's interior rather than consisting solely of their visible elevated portions."
+      },
+      {
+        "type": "h2",
+        "text": "3. Second: The Earth as a Resting Place from the Perspective of Modern Science"
+      },
+      {
+        "type": "p",
+        "text": "3.1 The Formation of the Earth's Surface and the Development of Its Landforms"
+      },
+      {
+        "type": "p",
+        "text": "Modern geological studies demonstrate that the Earth's surface is not completely static. It undergoes continuous changes as a result of tectonic plate movements and various geological processes."
+      },
+      {
+        "type": "p",
+        "text": "The rocky plates that form the Earth's lithosphere move over a more deformable region of the upper mantle. Interactions between these plates contribute to the formation of continents, mountains and ocean basins."
+      },
+      {
+        "type": "p",
+        "text": "3.2 Tectonic Plate Movements and Continental Collision"
+      },
+      {
+        "type": "p",
+        "text": "Tectonic plates move in different directions. They may move apart, converge towards one another or slide horizontally alongside adjacent plates."
+      },
+      {
+        "type": "p",
+        "text": "When continental plates converge and collide, the rocks between them experience compression, deformation and folding. These processes can cause sections of the Earth's crust to rise and form mountain ranges."
+      },
+      {
+        "type": "p",
+        "text": "A prominent example is the formation of the Himalayas as a result of the collision between the Indian Plate and the Eurasian Plate."
+      },
+      {
+        "type": "p",
+        "text": "3.3 Mountain Range Formation"
+      },
+      {
+        "type": "p",
+        "text": "The convergence of tectonic plates can produce extensive mountain ranges through the accumulation, folding and uplift of rock formations."
+      },
+      {
+        "type": "p",
+        "text": "Mountains may also develop in areas of volcanic activity, where successive accumulations of volcanic materials produce elevated landforms."
+      },
+      {
+        "type": "p",
+        "text": "The characteristics of mountain ranges vary according to rock composition, tectonic processes and the geological conditions involved in their formation."
+      },
+      {
+        "type": "p",
+        "text": "3.4 Erosion, Sedimentation and Continuous Changes to the Earth's Surface"
+      },
+      {
+        "type": "p",
+        "text": "Geological processes are not limited to mountain formation and uplift. They also include erosion, weathering, transportation and sedimentation."
+      },
+      {
+        "type": "p",
+        "text": "Water, wind and ice contribute to the breakdown of rocks and the transportation of weathered materials from elevated regions towards lower areas."
+      },
+      {
+        "type": "p",
+        "text": "These materials accumulate in basins, plains and coastal environments. Over time, the accumulated sediments may undergo compaction and cementation, resulting in the formation of sedimentary rocks."
+      },
+      {
+        "type": "p",
+        "text": "These processes interact with tectonic movements, contributing to the continuous reshaping of the Earth's surface and its long-term geological equilibrium."
+      },
+      {
+        "type": "h2",
+        "text": "4. Third: Mountains as Pegs from the Perspective of Modern Science"
+      },
+      {
+        "type": "p",
+        "text": "4.1 The Internal Structure of Mountains"
+      },
+      {
+        "type": "p",
+        "text": "Geological studies indicate that mountains are not limited to their elevated portions visible above the Earth's surface. Their underlying rock structures may extend deep into the Earth's crust."
+      },
+      {
+        "type": "p",
+        "text": "These deep extensions are known as mountain roots."
+      },
+      {
+        "type": "p",
+        "text": "Mountain roots develop through crustal thickening processes associated with the convergence and collision of tectonic plates. During these processes, the Earth's crust experiences compression, folding and the accumulation of rock materials, resulting in increased crustal thickness beneath mountainous regions."
+      },
+      {
+        "type": "p",
+        "text": "4.2 Mountain Roots and Their Relationship with Crustal Thickness"
+      },
+      {
+        "type": "p",
+        "text": "When mountain ranges form through tectonic plate collisions, the thickness of the Earth's crust may increase substantially."
+      },
+      {
+        "type": "p",
+        "text": "Deep rock structures develop beneath mountainous regions, extending towards the upper mantle."
+      },
+      {
+        "type": "p",
+        "text": "This geological structure demonstrates the relationship between mountain elevation and crustal thickness. High mountain ranges are frequently associated with significantly thickened continental crust."
+      },
+      {
+        "type": "p",
+        "text": "4.3 The Principle of Isostatic Equilibrium"
+      },
+      {
+        "type": "p",
+        "text": "Isostasy refers to a state of relative gravitational equilibrium between different sections of the Earth's lithosphere and the more deformable materials of the upper mantle."
+      },
+      {
+        "type": "p",
+        "text": "This concept explains how the Earth's crust responds to variations in density, thickness and the loads acting upon it."
+      },
+      {
+        "type": "p",
+        "text": "When mountains develop and the mass of rock above a particular region increases, the crust may extend downwards, forming deep roots that contribute to relative gravitational equilibrium."
+      },
+      {
+        "type": "p",
+        "text": "Isostasy is therefore a fundamental principle for understanding the relationship between mountain topography and the Earth's internal structure."
+      },
+      {
+        "type": "p",
+        "text": "4.4 Differences in Crustal Thickness and Density"
+      },
+      {
+        "type": "p",
+        "text": "The Earth's crust varies in thickness, density and rock composition."
+      },
+      {
+        "type": "p",
+        "text": "Continental crust is generally thicker and less dense than oceanic crust, whereas oceanic crust consists of relatively denser rocks."
+      },
+      {
+        "type": "p",
+        "text": "Continental crust commonly ranges from approximately 30 to 40 kilometres in thickness, although it may become considerably thicker beneath major mountain ranges."
+      },
+      {
+        "type": "p",
+        "text": "Oceanic crust is generally thinner, with an average thickness of approximately 5–8 kilometres."
+      },
+      {
+        "type": "p",
+        "text": "These differences influence how the Earth's crust responds to loading, pressure and tectonic processes."
+      },
+      {
+        "type": "h2",
+        "text": "5. Fourth: The Role of Mountains in the Earth's Geological Equilibrium"
+      },
+      {
+        "type": "p",
+        "text": "5.1 The Relationship between Mountain Elevation and Mountain Roots"
+      },
+      {
+        "type": "p",
+        "text": "Geophysical studies indicate that the elevation of mountains above the Earth's surface is frequently associated with the extension of their underlying roots into deeper crustal regions."
+      },
+      {
+        "type": "p",
+        "text": "As certain mountain ranges increase in elevation, deeper crustal roots may develop, contributing to isostatic equilibrium."
+      },
+      {
+        "type": "p",
+        "text": "This phenomenon demonstrates that mountain structures consist of both visible elevated portions and underlying extensions within the Earth's crust."
+      },
+      {
+        "type": "p",
+        "text": "5.2 The Influence of Erosion on Isostatic Equilibrium"
+      },
+      {
+        "type": "p",
+        "text": "Continuous erosion removes substantial quantities of rock and soil from mountainous regions."
+      },
+      {
+        "type": "p",
+        "text": "When mountains lose part of their mass through erosion, the Earth's crust may respond through isostatic uplift, a process associated with isostatic adjustment."
+      },
+      {
+        "type": "p",
+        "text": "This process involves the redistribution of mass and the restoration of gravitational equilibrium between different sections of the Earth's crust."
+      },
+      {
+        "type": "p",
+        "text": "5.3 The Influence of Sedimentation and Sediment Accumulation"
+      },
+      {
+        "type": "p",
+        "text": "When weathered materials are transported from elevated areas into low-lying basins, seas and oceans, they accumulate as sediments."
+      },
+      {
+        "type": "p",
+        "text": "The accumulation of these materials increases the load acting on the Earth's crust and may result in isostatic subsidence in certain regions."
+      },
+      {
+        "type": "p",
+        "text": "Conversely, areas that have experienced substantial removal of rock materials may undergo gradual uplift as the crust responds to changes in loading."
+      },
+      {
+        "type": "p",
+        "text": "5.4 The Influence of Glacial Masses on Earth's Surface Uplift"
+      },
+      {
+        "type": "p",
+        "text": "Geological studies demonstrate that the accumulation of massive ice sheets increases the load exerted on the Earth's crust."
+      },
+      {
+        "type": "p",
+        "text": "When these ice sheets melt, a substantial portion of the load is removed, allowing the crust to rise gradually through a process known as post-glacial isostatic rebound."
+      },
+      {
+        "type": "p",
+        "text": "This phenomenon has been observed in parts of northern Europe and North America, particularly in regions that were previously covered by thick ice sheets during earlier glacial periods."
+      },
+      {
+        "type": "p",
+        "text": "5.5 The Relationship between Mountains and the Stability of the Earth's Surface"
+      },
+      {
+        "type": "p",
+        "text": "The geological structure of mountains and their underlying crustal roots contribute to our understanding of gravitational equilibrium within the lithosphere."
+      },
+      {
+        "type": "p",
+        "text": "Nevertheless, the Earth's crust and tectonic plates remain dynamic systems that continuously undergo movement, deformation and geological changes."
+      },
+      {
+        "type": "p",
+        "text": "Therefore, the contribution of mountains to isostatic equilibrium should be understood within the broader framework of interconnected geological processes rather than as structures that prevent tectonic plate movements or earthquakes."
+      },
+      {
+        "type": "h2",
+        "text": "6. Fifth: Mountains and the Scientific Significance of Their Description as Pegs"
+      },
+      {
+        "type": "p",
+        "text": "6.1 Structural Similarities between Mountains and Pegs"
+      },
+      {
+        "type": "p",
+        "text": "A peg has one portion visible above the ground and another portion embedded beneath the surface."
+      },
+      {
+        "type": "p",
+        "text": "Similarly, a mountain is not limited to its elevated portion above the Earth's surface. Its underlying structure may extend deep into the Earth's crust through extensive mountain roots."
+      },
+      {
+        "type": "p",
+        "text": "This structural similarity provides an opportunity to reflect on the Quranic expression:"
+      },
+      {
+        "type": "verse",
+        "text": "﴿وَالْجِبَالَ أَوْتَادًا﴾"
+      },
+      {
+        "type": "p",
+        "text": "6.2 Mountain Roots and Isostatic Equilibrium"
+      },
+      {
+        "type": "p",
+        "text": "Mountain roots contribute to the distribution of rock masses and the establishment of relative gravitational equilibrium within the Earth's crust."
+      },
+      {
+        "type": "p",
+        "text": "These roots interact with the upper mantle according to variations in density, thickness and loading."
+      },
+      {
+        "type": "p",
+        "text": "Understanding this phenomenon demonstrates that mountains possess an internal structure extending considerably deeper than their visible external forms."
+      },
+      {
+        "type": "p",
+        "text": "6.3 Reflection on the Creation of the Earth and Mountains"
+      },
+      {
+        "type": "p",
+        "text": "The study of mountains through geology and geophysics reveals the complexity of the Earth's internal structure and the interaction of natural processes responsible for shaping its landforms."
+      },
+      {
+        "type": "p",
+        "text": "The two Quranic verses invite humanity to reflect upon the creation of the Earth and mountains, together with the characteristics and natural equilibrium that Allah has established within them to support life on Earth."
+      }
+    ],
+    "bm": [
+      {
+        "type": "title",
+        "text": "Signifikan Saintifik Surah al-Naba', Ayat 6–7: Fungsi Gunung-ganang sebagai Pasak Bumi Menurut Perspektif Geologi, Geofizik dan Sains Bumi"
+      },
+      {
+        "type": "h2",
+        "text": "1. Pengenalan"
+      },
+      {
+        "type": "p",
+        "text": "Surah al-Naba', ayat 6 dan 7, menjelaskan sebahagian daripada tanda kekuasaan Allah SWT melalui penciptaan bumi dan gunung-ganang. Kedua-dua ayat ini menggambarkan bumi sebagai hamparan yang disediakan untuk kehidupan manusia, manakala gunung-ganang diumpamakan seperti pasak."
+      },
+      {
+        "type": "p",
+        "text": "Allah SWT berfirman:"
+      },
+      {
+        "type": "verse",
+        "text": "﴿أَلَمْ نَجْعَلِ الْأَرْضَ مِهَادًا ۝ وَالْجِبَالَ أَوْتَادًا﴾"
+      },
+      {
+        "type": "p",
+        "text": "Maksudnya: “Bukankah Kami telah menjadikan bumi sebagai hamparan, dan gunung-ganang sebagai pasak?”"
+      },
+      {
+        "type": "p",
+        "text": "Ayat ini membuka ruang untuk meneliti ciri-ciri geologi bumi, khususnya hubungan antara pembentukan gunung-ganang dengan struktur dalaman kerak bumi."
+      },
+      {
+        "type": "p",
+        "text": "Dari perspektif sains moden, perkara ini boleh dikaji melalui bidang geologi, geofizik dan sains bumi, khususnya proses tektonik yang menyebabkan pembentukan gunung, kewujudan akar gunung yang memanjang ke bahagian dalam bumi serta hubungannya dengan keseimbangan isostatik."
+      },
+      {
+        "type": "p",
+        "text": "Perbincangan ini merangkumi lima aspek utama, iaitu makna linguistik ayat, proses pembentukan gunung-ganang, struktur dalaman gunung dan hubungannya dengan kerak bumi, peranan gunung dalam keseimbangan geologi bumi serta signifikan saintifik perumpamaan gunung sebagai pasak."
+      },
+      {
+        "type": "h2",
+        "text": "2. Pertama: Makna Linguistik Ayat al-Quran"
+      },
+      {
+        "type": "p",
+        "text": "2.1 Bumi (Al-Ard)"
+      },
+      {
+        "type": "p",
+        "text": "Perkataan al-ard dalam bahasa Arab merujuk kepada planet bumi yang menjadi tempat kehidupan manusia, berbeza daripada objek-objek cakerawala yang lain di alam semesta."
+      },
+      {
+        "type": "p",
+        "text": "Dalam konteks al-Quran, bumi merujuk kepada alam kehidupan yang telah disediakan oleh Allah SWT untuk manusia dan seluruh makhluk ciptaan-Nya."
+      },
+      {
+        "type": "p",
+        "text": "2.2 Hamparan (Mihad)"
+      },
+      {
+        "type": "p",
+        "text": "Perkataan mihad dalam bahasa Arab membawa maksud sesuatu yang disediakan, dibentangkan atau dijadikan sesuai untuk tujuan berehat, menetap dan menjalani kehidupan."
+      },
+      {
+        "type": "p",
+        "text": "Perkataan ini juga digunakan untuk menggambarkan tempat tidur atau hamparan yang memberikan keselesaan dan ketenangan kepada manusia."
+      },
+      {
+        "type": "p",
+        "text": "Dalam konteks ayat ini, bumi digambarkan sebagai tempat yang disediakan untuk menyokong kehidupan dan menjadi kediaman manusia."
+      },
+      {
+        "type": "p",
+        "text": "2.3 Gunung-ganang (Al-Jibal)"
+      },
+      {
+        "type": "p",
+        "text": "Perkataan al-jibal merupakan kata jamak bagi jabal, yang bermaksud gunung, iaitu bentuk muka bumi yang mempunyai ketinggian lebih besar berbanding kawasan di sekelilingnya."
+      },
+      {
+        "type": "p",
+        "text": "Gunung-ganang mempunyai ciri-ciri seperti ketinggian, keluasan dan cerun pada bahagian sisinya. Bentuk, saiz dan proses pembentukan gunung juga berbeza-beza mengikut keadaan geologi sesuatu kawasan."
+      },
+      {
+        "type": "p",
+        "text": "2.4 Pasak-pasak (Awtad)"
+      },
+      {
+        "type": "p",
+        "text": "Perkataan awtad merupakan kata jamak bagi watad, yang bermaksud pasak atau pancang. Pasak lazimnya diperbuat daripada kayu atau besi, mempunyai bahagian hujung yang runcing dan ditanam ke dalam tanah untuk mengukuhkan serta menstabilkan sesuatu struktur seperti khemah."
+      },
+      {
+        "type": "p",
+        "text": "Pasak mempunyai fungsi sebagai alat penambat kerana sebahagian daripadanya tertanam di dalam tanah, manakala sebahagian yang lain kelihatan di permukaan."
+      },
+      {
+        "type": "p",
+        "text": "Dari sudut ini, perumpamaan gunung-ganang sebagai pasak memberikan ruang untuk memahami bahawa struktur gunung bukan sahaja terdiri daripada bahagian yang kelihatan di permukaan bumi, malah turut mempunyai sambungan batuan yang memanjang ke bahagian dalam kerak bumi."
+      },
+      {
+        "type": "h2",
+        "text": "3. Kedua: Bumi sebagai Hamparan Menurut Perspektif Sains Moden"
+      },
+      {
+        "type": "p",
+        "text": "3.1 Pembentukan Permukaan Bumi dan Perkembangan Bentuk Muka Bumi"
+      },
+      {
+        "type": "p",
+        "text": "Kajian geologi moden menunjukkan bahawa permukaan bumi bukanlah struktur yang kekal statik. Sebaliknya, permukaan bumi sentiasa mengalami perubahan akibat pergerakan plat tektonik dan pelbagai proses geologi."
+      },
+      {
+        "type": "p",
+        "text": "Plat-plat batuan yang membentuk litosfera bumi bergerak di atas lapisan mantel atas yang lebih mudah mengalami ubah bentuk. Interaksi antara plat-plat tersebut menyumbang kepada pembentukan benua, gunung-ganang dan lembangan lautan."
+      },
+      {
+        "type": "p",
+        "text": "3.2 Pergerakan Plat Tektonik dan Pertembungan Benua"
+      },
+      {
+        "type": "p",
+        "text": "Plat tektonik bergerak dalam pelbagai arah. Plat-plat tersebut boleh bergerak menjauhi antara satu sama lain, menghampiri dan bertembung, atau menggelongsor secara mendatar di sepanjang sempadan plat yang bersebelahan."
+      },
+      {
+        "type": "p",
+        "text": "Apabila dua plat benua bergerak menghampiri dan bertembung, batuan yang berada di antara kedua-duanya mengalami tekanan mampatan, ubah bentuk dan lipatan. Proses ini boleh menyebabkan sebahagian kerak bumi terangkat lalu membentuk banjaran gunung."
+      },
+      {
+        "type": "p",
+        "text": "Contoh yang jelas ialah pembentukan Banjaran Himalaya hasil pertembungan antara Plat India dengan Plat Eurasia."
+      },
+      {
+        "type": "p",
+        "text": "3.3 Pembentukan Banjaran Gunung"
+      },
+      {
+        "type": "p",
+        "text": "Pertemuan dan pertembungan plat tektonik boleh menghasilkan banjaran gunung yang luas melalui proses pengumpulan, lipatan dan pengangkatan lapisan batuan."
+      },
+      {
+        "type": "p",
+        "text": "Gunung juga boleh terbentuk di kawasan yang mengalami aktiviti gunung berapi. Dalam keadaan ini, pengumpulan bahan-bahan gunung berapi secara berulang membentuk struktur muka bumi yang tinggi."
+      },
+      {
+        "type": "p",
+        "text": "Ciri-ciri setiap banjaran gunung bergantung pada komposisi batuan, aktiviti tektonik dan keadaan geologi yang terlibat dalam proses pembentukannya."
+      },
+      {
+        "type": "p",
+        "text": "3.4 Hakisan, Pemendapan dan Perubahan Berterusan Permukaan Bumi"
+      },
+      {
+        "type": "p",
+        "text": "Proses geologi bukan sahaja melibatkan pembentukan dan pengangkatan gunung, tetapi turut merangkumi proses luluhawa, hakisan, pengangkutan bahan dan pemendapan."
+      },
+      {
+        "type": "p",
+        "text": "Air, angin dan ais memainkan peranan dalam memecahkan batuan serta mengangkut bahan hasil luluhawa dari kawasan tanah tinggi ke kawasan tanah rendah."
+      },
+      {
+        "type": "p",
+        "text": "Bahan-bahan tersebut kemudiannya terkumpul di lembangan, kawasan dataran dan persekitaran pantai. Dalam tempoh yang panjang, mendapan ini boleh mengalami proses pemadatan dan penyimenan sehingga membentuk batuan enapan."
+      },
+      {
+        "type": "p",
+        "text": "Proses-proses ini berinteraksi dengan pergerakan tektonik dan menyumbang kepada pembentukan semula permukaan bumi serta keseimbangan geologinya dalam jangka masa panjang."
+      },
+      {
+        "type": "h2",
+        "text": "4. Ketiga: Gunung-ganang sebagai Pasak Menurut Perspektif Sains Moden"
+      },
+      {
+        "type": "p",
+        "text": "4.1 Struktur Dalaman Gunung"
+      },
+      {
+        "type": "p",
+        "text": "Kajian geologi menunjukkan bahawa gunung bukan sahaja terdiri daripada bahagian tinggi yang kelihatan di atas permukaan bumi. Sebaliknya, struktur batuan di bawah gunung boleh memanjang jauh ke dalam kerak bumi."
+      },
+      {
+        "type": "p",
+        "text": "Sambungan batuan yang memanjang ke bahagian dalam ini dikenali sebagai akar gunung (Mountain Roots)."
+      },
+      {
+        "type": "p",
+        "text": "Akar gunung terbentuk melalui proses penebalan kerak bumi (Crustal Thickening) yang berlaku apabila plat tektonik bergerak menghampiri dan bertembung. Dalam proses ini, kerak bumi mengalami tekanan mampatan, lipatan dan pengumpulan batuan sehingga menyebabkan ketebalannya meningkat di kawasan pergunungan."
+      },
+      {
+        "type": "p",
+        "text": "4.2 Akar Gunung dan Hubungannya dengan Ketebalan Kerak Bumi"
+      },
+      {
+        "type": "p",
+        "text": "Apabila banjaran gunung terbentuk akibat pertembungan plat tektonik, ketebalan kerak bumi boleh meningkat dengan ketara."
+      },
+      {
+        "type": "p",
+        "text": "Struktur batuan yang memanjang ke bawah terbentuk di bawah kawasan pergunungan dan boleh mencapai bahagian mantel atas."
+      },
+      {
+        "type": "p",
+        "text": "Struktur geologi ini memperlihatkan hubungan antara ketinggian gunung dengan ketebalan kerak bumi. Kawasan pergunungan yang tinggi lazimnya mempunyai kerak benua yang lebih tebal berbanding kawasan sekitarnya."
+      },
+      {
+        "type": "p",
+        "text": "4.3 Prinsip Keseimbangan Isostatik"
+      },
+      {
+        "type": "p",
+        "text": "Keseimbangan isostatik (Isostasy) merujuk kepada keadaan keseimbangan graviti relatif antara bahagian-bahagian litosfera bumi dengan bahan mantel atas yang lebih mudah mengalami ubah bentuk."
+      },
+      {
+        "type": "p",
+        "text": "Konsep ini menerangkan bagaimana kerak bumi bertindak balas terhadap perbezaan ketumpatan, ketebalan dan beban yang bertindak ke atasnya."
+      },
+      {
+        "type": "p",
+        "text": "Apabila gunung terbentuk dan jisim batuan di sesuatu kawasan bertambah, kerak bumi boleh memanjang ke bawah lalu membentuk akar yang lebih dalam. Struktur ini menyumbang kepada pencapaian keseimbangan graviti relatif."
+      },
+      {
+        "type": "p",
+        "text": "Oleh itu, konsep isostasi merupakan salah satu prinsip penting untuk memahami hubungan antara bentuk muka bumi bergunung-ganang dengan struktur dalaman bumi."
+      },
+      {
+        "type": "p",
+        "text": "4.4 Perbezaan Ketebalan dan Ketumpatan Kerak Bumi"
+      },
+      {
+        "type": "p",
+        "text": "Kerak bumi mempunyai perbezaan dari segi ketebalan, ketumpatan dan komposisi batuan."
+      },
+      {
+        "type": "p",
+        "text": "Secara umumnya, kerak benua lebih tebal dan mempunyai ketumpatan yang lebih rendah berbanding kerak lautan. Sebaliknya, kerak lautan terdiri daripada batuan yang secara relatifnya lebih tumpat."
+      },
+      {
+        "type": "p",
+        "text": "Ketebalan kerak benua di kebanyakan kawasan adalah sekitar 30 hingga 40 kilometer, tetapi boleh meningkat dengan ketara di bawah banjaran gunung yang besar."
+      },
+      {
+        "type": "p",
+        "text": "Kerak lautan pula secara umumnya lebih nipis, dengan ketebalan sekitar 5 hingga 8 kilometer."
+      },
+      {
+        "type": "p",
+        "text": "Perbezaan ini mempengaruhi tindak balas kerak bumi terhadap beban, tekanan dan pelbagai proses tektonik."
+      },
+      {
+        "type": "h2",
+        "text": "5. Keempat: Peranan Gunung dalam Keseimbangan Geologi Bumi"
+      },
+      {
+        "type": "p",
+        "text": "5.1 Hubungan antara Ketinggian Gunung dengan Akar Gunung"
+      },
+      {
+        "type": "p",
+        "text": "Kajian geofizik menunjukkan bahawa ketinggian gunung di atas permukaan bumi mempunyai hubungan dengan kewujudan akar batuan yang memanjang ke bahagian kerak bumi yang lebih dalam."
+      },
+      {
+        "type": "p",
+        "text": "Apabila sesetengah banjaran gunung mencapai ketinggian yang lebih besar, struktur akar kerak yang lebih dalam boleh terbentuk dan menyumbang kepada keseimbangan isostatik."
+      },
+      {
+        "type": "p",
+        "text": "Fenomena ini menunjukkan bahawa struktur gunung merangkumi kedua-dua bahagian yang kelihatan di permukaan dan bahagian yang memanjang ke dalam kerak bumi."
+      },
+      {
+        "type": "p",
+        "text": "5.2 Pengaruh Hakisan terhadap Keseimbangan Isostatik"
+      },
+      {
+        "type": "p",
+        "text": "Proses hakisan yang berlaku secara berterusan menyebabkan sejumlah besar batuan dan tanah disingkirkan daripada kawasan pergunungan."
+      },
+      {
+        "type": "p",
+        "text": "Apabila gunung kehilangan sebahagian jisimnya akibat hakisan, kerak bumi boleh memberikan tindak balas melalui proses pengangkatan isostatik (Isostatic Uplift)."
+      },
+      {
+        "type": "p",
+        "text": "Proses ini merupakan sebahagian daripada pelarasan isostatik (Isostatic Adjustment), iaitu perubahan kedudukan kerak bumi sebagai tindak balas terhadap perubahan beban dan taburan jisim."
+      },
+      {
+        "type": "p",
+        "text": "5.3 Pengaruh Pemendapan dan Pengumpulan Sedimen"
+      },
+      {
+        "type": "p",
+        "text": "Apabila bahan batuan hasil hakisan diangkut dari kawasan tinggi ke lembangan tanah rendah, laut dan lautan, bahan tersebut akan terkumpul sebagai sedimen."
+      },
+      {
+        "type": "p",
+        "text": "Pengumpulan sedimen meningkatkan beban yang dikenakan ke atas kerak bumi dan boleh menyebabkan berlakunya penurunan isostatik (Isostatic Subsidence) di kawasan tertentu."
+      },
+      {
+        "type": "p",
+        "text": "Sebaliknya, kawasan yang kehilangan sejumlah besar bahan batuan akibat hakisan boleh mengalami pengangkatan secara beransur-ansur apabila kerak bumi bertindak balas terhadap pengurangan beban."
+      },
+      {
+        "type": "p",
+        "text": "5.4 Pengaruh Jisim Glasier terhadap Pengangkatan Permukaan Bumi"
+      },
+      {
+        "type": "p",
+        "text": "Kajian geologi menunjukkan bahawa pengumpulan jisim ais yang sangat besar di permukaan bumi boleh meningkatkan beban yang dikenakan ke atas kerak bumi."
+      },
+      {
+        "type": "p",
+        "text": "Apabila lapisan ais tersebut mencair, sebahagian besar beban berkenaan akan berkurangan. Keadaan ini membolehkan kerak bumi mengalami pengangkatan secara beransur-ansur melalui proses yang dikenali sebagai lantunan isostatik pascaglasier (Post-glacial Isostatic Rebound)."
+      },
+      {
+        "type": "p",
+        "text": "Fenomena ini telah dikenal pasti di beberapa kawasan di utara Eropah dan Amerika Utara, khususnya kawasan yang pernah diliputi lapisan ais tebal semasa zaman glasier terdahulu."
+      },
+      {
+        "type": "p",
+        "text": "5.5 Hubungan Gunung dengan Kestabilan Permukaan Bumi"
+      },
+      {
+        "type": "p",
+        "text": "Struktur geologi gunung dan akar keraknya membantu menjelaskan keseimbangan graviti dalam litosfera bumi."
+      },
+      {
+        "type": "p",
+        "text": "Walau bagaimanapun, kerak bumi dan plat tektonik merupakan sistem dinamik yang sentiasa mengalami pergerakan, ubah bentuk dan perubahan geologi."
+      },
+      {
+        "type": "p",
+        "text": "Oleh itu, sumbangan gunung terhadap keseimbangan isostatik perlu difahami dalam konteks keseluruhan proses geologi yang saling berkaitan, dan bukannya sebagai struktur yang menghalang pergerakan plat tektonik atau kejadian gempa bumi."
+      },
+      {
+        "type": "h2",
+        "text": "6. Kelima: Gunung-ganang dan Signifikan Saintifik Perumpamaannya sebagai Pasak"
+      },
+      {
+        "type": "p",
+        "text": "6.1 Persamaan Struktur antara Gunung dengan Pasak"
+      },
+      {
+        "type": "p",
+        "text": "Pasak mempunyai satu bahagian yang kelihatan di atas permukaan tanah dan satu bahagian lain yang tertanam di dalam tanah."
+      },
+      {
+        "type": "p",
+        "text": "Begitu juga dengan gunung. Gunung bukan sekadar terdiri daripada bahagian yang tinggi dan kelihatan di permukaan bumi, malah boleh mempunyai struktur batuan yang memanjang jauh ke dalam kerak bumi melalui akar gunung."
+      },
+      {
+        "type": "p",
+        "text": "Persamaan struktur ini memberikan ruang untuk menghayati ungkapan al-Quran:"
+      },
+      {
+        "type": "verse",
+        "text": "﴿وَالْجِبَالَ أَوْتَادًا﴾"
+      },
+      {
+        "type": "p",
+        "text": "6.2 Akar Gunung dan Keseimbangan Isostatik"
+      },
+      {
+        "type": "p",
+        "text": "Akar gunung memainkan peranan dalam taburan jisim batuan serta pembentukan keseimbangan graviti relatif dalam kerak bumi."
+      },
+      {
+        "type": "p",
+        "text": "Akar tersebut berinteraksi dengan mantel atas berdasarkan perbezaan ketumpatan, ketebalan dan beban yang bertindak ke atasnya."
+      },
+      {
+        "type": "p",
+        "text": "Pemahaman terhadap fenomena ini menjelaskan bahawa gunung mempunyai struktur dalaman yang lebih mendalam daripada bentuk luaran yang kelihatan di permukaan bumi."
+      },
+      {
+        "type": "p",
+        "text": "6.3 Penghayatan terhadap Penciptaan Bumi dan Gunung-ganang"
+      },
+      {
+        "type": "p",
+        "text": "Kajian terhadap gunung-ganang melalui perspektif geologi dan geofizik memperlihatkan kerumitan struktur dalaman bumi serta interaksi pelbagai proses semula jadi yang membentuk rupa bumi."
+      },
+      {
+        "type": "p",
+        "text": "Kedua-dua ayat al-Quran ini mengajak manusia untuk merenung penciptaan bumi dan gunung-ganang, termasuk ciri-ciri serta keseimbangan semula jadi yang telah ditetapkan oleh Allah SWT bagi menyokong kehidupan di permukaan bumi."
+      },
+      {
+        "type": "h2",
+        "text": "GLOSARI"
+      },
+      {
+        "type": "h2",
+        "text": "Istilah berkaitan geologi dan sains bumi"
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Bil.",
+            "العربية",
+            "English",
+            "Bahasa Malaysia"
+          ],
+          [
+            "1",
+            "علم الجيولوجيا",
+            "Geology",
+            "Geologi"
+          ],
+          [
+            "2",
+            "علوم الأرض",
+            "Earth Sciences",
+            "Sains bumi"
+          ],
+          [
+            "3",
+            "الجيوفيزياء",
+            "Geophysics",
+            "Geofizik"
+          ],
+          [
+            "4",
+            "سطح الأرض",
+            "Earth's Surface",
+            "Permukaan bumi"
+          ],
+          [
+            "5",
+            "القشرة الأرضية",
+            "Earth's Crust",
+            "Kerak bumi"
+          ],
+          [
+            "6",
+            "الغلاف الصخري",
+            "Lithosphere",
+            "Litosfera"
+          ],
+          [
+            "7",
+            "الوشاح العلوي",
+            "Upper Mantle",
+            "Mantel atas"
+          ],
+          [
+            "8",
+            "الصفائح التكتونية",
+            "Tectonic Plates",
+            "Plat tektonik"
+          ],
+          [
+            "9",
+            "حركة الصفائح",
+            "Plate Movement",
+            "Pergerakan plat"
+          ],
+          [
+            "10",
+            "تصادم القارات",
+            "Continental Collision",
+            "Pertembungan benua"
+          ],
+          [
+            "11",
+            "السلاسل الجبلية",
+            "Mountain Ranges",
+            "Banjaran gunung"
+          ],
+          [
+            "12",
+            "تكوّن الجبال",
+            "Mountain Building",
+            "Pembentukan gunung"
+          ],
+          [
+            "13",
+            "التضاريس",
+            "Topography",
+            "Bentuk muka bumi"
+          ],
+          [
+            "14",
+            "النشاط البركاني",
+            "Volcanic Activity",
+            "Aktiviti gunung berapi"
+          ],
+          [
+            "15",
+            "الصخور",
+            "Rocks",
+            "Batuan"
+          ],
+          [
+            "16",
+            "الطيات الجيولوجية",
+            "Geological Folds",
+            "Lipatan geologi"
+          ],
+          [
+            "17",
+            "الانضغاط",
+            "Compression",
+            "Mampatan"
+          ],
+          [
+            "18",
+            "التشوه الصخري",
+            "Rock Deformation",
+            "Ubah bentuk batuan"
+          ],
+          [
+            "19",
+            "التعرية",
+            "Erosion",
+            "Hakisan"
+          ],
+          [
+            "20",
+            "التجوية",
+            "Weathering",
+            "Luluhawa"
+          ],
+          [
+            "21",
+            "الترسيب",
+            "Sedimentation",
+            "Pemendapan"
+          ],
+          [
+            "22",
+            "الرواسب",
+            "Sediments",
+            "Sedimen"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Istilah berkaitan struktur gunung dan keseimbangan bumi"
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Bil.",
+            "العربية",
+            "English",
+            "Bahasa Malaysia"
+          ],
+          [
+            "1",
+            "جذور الجبال",
+            "Mountain Roots",
+            "Akar gunung"
+          ],
+          [
+            "2",
+            "سمك القشرة الأرضية",
+            "Crustal Thickness",
+            "Ketebalan kerak bumi"
+          ],
+          [
+            "3",
+            "تثخّن القشرة الأرضية",
+            "Crustal Thickening",
+            "Penebalan kerak bumi"
+          ],
+          [
+            "4",
+            "التوازن الأيزوستاتيكي",
+            "Isostasy",
+            "Keseimbangan isostatik"
+          ],
+          [
+            "5",
+            "التعديل الأيزوستاتيكي",
+            "Isostatic Adjustment",
+            "Pelarasan isostatik"
+          ],
+          [
+            "6",
+            "الرفع الأيزوستاتيكي",
+            "Isostatic Uplift",
+            "Pengangkatan isostatik"
+          ],
+          [
+            "7",
+            "الهبوط الأيزوستاتيكي",
+            "Isostatic Subsidence",
+            "Penurunan isostatik"
+          ],
+          [
+            "8",
+            "الارتداد الأيزوستاتيكي بعد العصر الجليدي",
+            "Post-glacial Isostatic Rebound",
+            "Lantunan isostatik pascaglasier"
+          ],
+          [
+            "9",
+            "التوازن الجاذبي",
+            "Gravitational Equilibrium",
+            "Keseimbangan graviti"
+          ],
+          [
+            "10",
+            "الكثافة",
+            "Density",
+            "Ketumpatan"
+          ],
+          [
+            "11",
+            "الحمولة",
+            "Loading",
+            "Beban"
+          ],
+          [
+            "12",
+            "الضغط",
+            "Pressure",
+            "Tekanan"
+          ],
+          [
+            "13",
+            "الارتفاع الجبلي",
+            "Mountain Elevation",
+            "Ketinggian gunung"
+          ],
+          [
+            "14",
+            "القشرة القارية",
+            "Continental Crust",
+            "Kerak benua"
+          ],
+          [
+            "15",
+            "القشرة المحيطية",
+            "Oceanic Crust",
+            "Kerak lautan"
+          ],
+          [
+            "16",
+            "الأحواض المحيطية",
+            "Ocean Basins",
+            "Lembangan lautan"
+          ],
+          [
+            "17",
+            "الكتل الجليدية",
+            "Ice Masses",
+            "Jisim ais"
+          ],
+          [
+            "18",
+            "الصفائح الجليدية",
+            "Ice Sheets",
+            "Lapisan ais"
+          ],
+          [
+            "19",
+            "الرفع التكتوني",
+            "Tectonic Uplift",
+            "Pengangkatan tektonik"
+          ],
+          [
+            "20",
+            "جذور السلاسل الجبلية",
+            "Mountain Range Roots",
+            "Akar banjaran gunung"
+          ]
+        ]
+      }
+    ]
+  }
+}
