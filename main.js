@@ -1,4 +1,3 @@
-
 const chapters = [
     {
         id: 1,
@@ -280,6 +279,10 @@ function renderChapters(language = getCurrentLanguage()) {
             </a>
         </article>
     `).join("");
+
+     // Make chapter data available to other JavaScript files
+window.chaptersData = chapters;
+    
 }
 
 // Change website language
