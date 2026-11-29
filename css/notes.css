@@ -120,3 +120,221 @@ html {
         inset-inline-end: 15px;
     }
 }
+
+
+/* ===================================
+   CHAPTER DESIGN
+=================================== */
+
+.chapter-detail-container {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.source-notes {
+    background: #ffffff;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.08);
+    color: #263746;
+    line-height: 1.9;
+}
+
+/* CHAPTER IMAGE */
+
+.chapter-banner-image {
+    display: block;
+    width: 100%;
+    height: 340px;
+    object-fit: cover;
+    border-radius: 15px;
+    margin: 25px 0 35px;
+}
+
+/* CHAPTER NUMBER */
+
+.detail-chapter-number {
+    display: inline-block;
+    background: #102B46;
+    color: #E5C36B;
+    padding: 8px 20px;
+    border-radius: 30px;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+/* HEADINGS */
+
+.source-notes h2 {
+    color: #102B46;
+    font-size: 32px;
+    margin: 25px 0;
+    line-height: 1.4;
+}
+
+.source-notes h3 {
+    color: #102B46;
+    font-size: 24px;
+    margin-top: 35px;
+    margin-bottom: 15px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #D4AF37;
+}
+
+.source-notes h4 {
+    color: #92701C;
+    font-size: 20px;
+    margin-top: 25px;
+}
+
+/* PARAGRAPHS */
+
+.source-notes p {
+    font-size: 16px;
+    line-height: 1.9;
+    margin-bottom: 18px;
+    overflow-wrap: break-word;
+}
+
+/* QURANIC VERSES */
+
+.source-notes .notes-verse {
+    background: #F4F7FA;
+    border: 1px solid #D4AF37;
+    border-radius: 15px;
+    padding: 30px;
+    margin: 25px 0;
+    color: #102B46;
+    font-family: "Amiri", "Traditional Arabic", serif;
+    font-size: 28px;
+    line-height: 2.2;
+    text-align: center;
+    direction: rtl;
+}
+
+/* LISTS */
+
+.source-notes ul,
+.source-notes ol {
+    padding-inline-start: 30px;
+    margin-bottom: 25px;
+}
+
+.source-notes li {
+    margin-bottom: 12px;
+}
+
+/* TABLES */
+
+.notes-table-wrap {
+    width: 100%;
+    overflow-x: auto;
+    margin: 25px 0;
+}
+
+.source-notes table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.source-notes td,
+.source-notes th {
+    border: 1px solid #DCE3E8;
+    padding: 15px;
+}
+
+.source-notes tr:nth-child(even) {
+    background: #F4F7FA;
+}
+
+/* SOURCE DOCUMENT */
+
+.notes-source {
+    background: #F5F5F5;
+    padding: 15px;
+    border-inline-start: 4px solid #D4AF37;
+    font-size: 13px !important;
+    color: #64748B;
+    margin-top: 35px;
+}
+
+/* CHAPTER NAVIGATION */
+
+.chapter-navigation {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+    border-top: 1px solid #DCE3E8;
+    margin-top: 40px;
+    padding-top: 25px;
+}
+
+.chapter-nav-button {
+    display: inline-block;
+    background: #102B46;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 12px 22px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.chapter-nav-button:hover {
+    background: #D4AF37;
+    color: #102B46;
+}
+
+/* ARABIC LANGUAGE */
+
+html[lang="ar"] .source-notes {
+    font-family: "Amiri", "Traditional Arabic", serif;
+    direction: rtl;
+}
+
+html[lang="ar"] .source-notes p {
+    font-size: 22px;
+    line-height: 2.2;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 768px) {
+
+    .chapter-detail-container {
+        margin: 20px auto;
+        padding: 0 12px;
+    }
+
+    .source-notes {
+        padding: 20px;
+        border-radius: 12px;
+    }
+
+    .chapter-banner-image {
+        height: 200px;
+    }
+
+    .source-notes h2 {
+        font-size: 25px;
+    }
+
+    .source-notes h3 {
+        font-size: 21px;
+    }
+
+    .source-notes .notes-verse {
+        font-size: 24px;
+        padding: 18px;
+    }
+
+    .chapter-navigation {
+        flex-direction: column;
+    }
+
+    .chapter-nav-button {
+        text-align: center;
+    }
+}
