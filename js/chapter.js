@@ -403,7 +403,7 @@
 const image = document.createElement('img');
 
 image.src =
-    'images/chapter' +
+    'assets/image/chapter' +
     String(id).padStart(2, '0') +
     '.jpg';
 
