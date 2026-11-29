@@ -10,15 +10,13 @@
 
     <title>Explore | Scientific Quranic Exegesis</title>
 
-    <!-- CSS -->
-    <link rel="stylesheet" href="./css/style.css">
-    <link rel="stylesheet" href="./notes.css?v=7">
-    
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="stylesheet" href="css/notes.css?v=10">
+
 </head>
 
 <body>
-
-    <!-- NAVIGATION BAR -->
 
     <header class="navbar">
 
@@ -40,8 +38,6 @@
 
             </nav>
 
-            <!-- LANGUAGE SELECTION -->
-
             <select id="languageSelect"
                     aria-label="Language">
 
@@ -57,8 +53,6 @@
 
     </header>
 
-    <!-- EXPLORE HEADER -->
-
     <section class="explore-hero">
 
         <h1 id="pageTitle">
@@ -66,8 +60,6 @@
         </h1>
 
     </section>
-
-    <!-- CHAPTER NOTES -->
 
     <main class="chapter-detail-container"
           id="chapterNotes">
@@ -78,20 +70,14 @@
 
     </main>
 
-    <!-- FOOTER -->
-
     <footer class="footer">
-
         Scientific Quranic Exegesis
-
     </footer>
 
-    <!-- JAVASCRIPT -->
+    <script src="js/main.js"></script>
 
-    <script src="./js/main.js"></script>
-    
-    <script src="./js/chapter.js?v=7"></script>
-            onerror="document.getElementById('chapterNotes').textContent='Error: chapter.js could not be loaded.'">
+    <script src="js/chapter.js?v=10"
+            onerror="document.getElementById('chapterNotes').textContent='Unable to load chapter.js'">
     </script>
 
 </body>
