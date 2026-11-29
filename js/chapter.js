@@ -36,7 +36,7 @@ async function renderNotes(){
  }
  root.append(node('p',t.loading));
  try{
-  const path='content/chapter'+String(id).padStart(2,'0')+'.json'; const res=await fetch(path,{cache:'no-store'});if(!res.ok)throw Error(path+' — HTTP '+res.status);const content=await res.json();if(version!==requestVersion)return;
+  const path='chapter'+String(id).padStart(2,'0')+'.json'; const res=await fetch(path,{cache:'no-store'});if(!res.ok)throw Error(path+' — HTTP '+res.status);const content=await res.json();if(version!==requestVersion)return;
   root.replaceChildren();const article=node('article',undefined,'chapter-detail-card source-notes');article.append(node('span',t.chapter+' '+String(id).padStart(2,'0'),'detail-chapter-number'));if(!Array.isArray(content.languages?.[l]))throw Error('Missing language: '+l);renderBlocks(article,content.languages[l]);article.append(node('p',t.source+': '+content.source,'notes-source'));
   const nav=node('div',undefined,'chapter-navigation');for(const [label,num] of [[t.prev,id-1],[t.all,null],[t.next,id+1]]){if(num!==null&&(num<1||num>15))continue;const a=node('a',label,'chapter-nav-button');a.href=num===null?'explore.html':'explore.html?chapter='+num;nav.append(a);}article.append(nav);root.append(article);
  }catch(e){if(version===requestVersion)root.replaceChildren(node('p',t.error),node('p',String(e)));console.error(e);}
