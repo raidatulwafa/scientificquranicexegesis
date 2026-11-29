@@ -1,6 +1,8 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
+
     <meta charset="UTF-8">
 
     <meta name="viewport"
@@ -8,13 +10,18 @@
 
     <title>Explore | Scientific Quranic Exegesis</title>
 
-    <link rel="stylesheet" href="css/style.css">
-    <link rel="stylesheet" href="notes.css">
+    <!-- CSS -->
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="./notes.css">
+
 </head>
 
 <body>
 
+    <!-- NAVIGATION BAR -->
+
     <header class="navbar">
+
         <div class="nav-container">
 
             <a class="logo" href="index.html">
@@ -24,35 +31,69 @@
             <nav class="nav-links">
 
                 <a href="index.html">Home</a>
+
                 <a href="explore.html">Explore</a>
+
                 <a href="games.html">Games</a>
+
                 <a href="about.html">About Us</a>
 
             </nav>
 
-            <select id="languageSelect" aria-label="Language">
+            <!-- LANGUAGE SELECTION -->
+
+            <select id="languageSelect"
+                    aria-label="Language">
+
                 <option value="en">English</option>
+
                 <option value="bm">Bahasa Melayu</option>
+
                 <option value="ar">العربية</option>
+
             </select>
 
         </div>
+
     </header>
 
+    <!-- EXPLORE HEADER -->
+
     <section class="explore-hero">
-        <h1 id="pageTitle">Explore Our Chapters</h1>
+
+        <h1 id="pageTitle">
+            Explore Our Chapters
+        </h1>
+
     </section>
+
+    <!-- CHAPTER NOTES -->
 
     <main class="chapter-detail-container"
           id="chapterNotes">
+
+        <p style="text-align:center; padding:30px;">
+            Loading chapters...
+        </p>
+
     </main>
 
+    <!-- FOOTER -->
+
     <footer class="footer">
+
         Scientific Quranic Exegesis
+
     </footer>
 
-    <script src="js/main.js"></script>
-    <script src="js/chapter.js?v=5"></script>
-    
+    <!-- JAVASCRIPT -->
+
+    <script src="./js/main.js"></script>
+
+    <script src="./js/chapter.js?v=6"
+            onerror="document.getElementById('chapterNotes').textContent='Error: chapter.js could not be loaded.'">
+    </script>
+
 </body>
+
 </html>
