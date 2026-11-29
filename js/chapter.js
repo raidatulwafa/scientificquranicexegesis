@@ -60,7 +60,7 @@
 
         return e;
     }
-
+    
     // ==========================================
     // DISPLAY NOTES CONTENT
     // ==========================================
@@ -398,6 +398,25 @@
                 )
             );
 
+// CHAPTER IMAGE
+
+const image = document.createElement('img');
+
+image.src =
+    'images/chapter' +
+    String(id).padStart(2, '0') +
+    '.jpg';
+
+image.alt = t.chapter + ' ' + id;
+
+image.className = 'chapter-banner-image';
+
+image.onerror = function () {
+    this.style.display = 'none';
+};
+
+article.append(image);
+            
             // DISPLAY NOTES
 
             renderBlocks(
