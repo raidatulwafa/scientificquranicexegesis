@@ -1,9 +1,8 @@
-
 (() => {
 
-    // ==========================================
+    // =========================================
     // LANGUAGE SETTINGS
-    // ==========================================
+    // =========================================
 
     const labels = {
         en: {
@@ -13,8 +12,10 @@
             next: 'Next Chapter',
             chapter: 'Chapter',
             loading: 'Loading notes…',
-            error: 'Unable to load notes. Please check the chapter file.',
-            source: 'Source document'
+            error: 'Unable to load notes.',
+            source: 'Source document',
+            toc: 'Table of Contents',
+            back: 'Back to Top'
         },
 
         bm: {
@@ -24,8 +25,10 @@
             next: 'Bab Seterusnya',
             chapter: 'Bab',
             loading: 'Memuatkan nota…',
-            error: 'Nota tidak dapat dimuatkan. Sila semak fail bab.',
-            source: 'Dokumen sumber'
+            error: 'Nota tidak dapat dimuatkan.',
+            source: 'Dokumen sumber',
+            toc: 'Isi Kandungan',
+            back: 'Kembali ke Atas'
         },
 
         ar: {
@@ -35,16 +38,18 @@
             next: 'الفصل التالي',
             chapter: 'الفصل',
             loading: 'جار تحميل المحتوى…',
-            error: 'تعذر تحميل المحتوى. يرجى التحقق من الملف.',
-            source: 'الوثيقة المصدرية'
+            error: 'تعذر تحميل المحتوى.',
+            source: 'الوثيقة المصدرية',
+            toc: 'جدول المحتويات',
+            back: 'العودة إلى الأعلى'
         }
     };
 
     let requestVersion = 0;
 
-    // ==========================================
+    // =========================================
     // CREATE HTML ELEMENT
-    // ==========================================
+    // =========================================
 
     function node(tag, text, cls) {
 
@@ -60,10 +65,119 @@
 
         return e;
     }
-    
-    // ==========================================
-    // DISPLAY NOTES CONTENT
-    // ==========================================
+
+    // =========================================
+    // CHAPTER IMAGE
+    // =========================================
+
+    function createImage(id, className, alt) {
+
+        const image = document.createElement('img');
+
+        const filename =
+            'chapter' +
+            String(id).padStart(2, '0');
+
+        const extensions = [
+            'jpg',
+            'jpeg',
+            'png',
+            'webp'
+        ];
+
+        let index = 0;
+
+        image.className = className;
+        image.alt = alt;
+        image.loading = 'lazy';
+
+        function loadImage() {
+
+            image.src =
+                './assets/image/' +
+                filename + '.' +
+                extensions[index];
+        }
+
+        image.onerror = function () {
+
+            index++;
+
+            if (index < extensions.length) {
+
+                loadImage();
+
+            } else {
+
+                image.style.display = 'none';
+
+                console.warn(
+                    'Image not found:', filename
+                );
+            }
+        };
+
+        loadImage();
+
+        return image;
+    }
+
+    // =========================================
+    // LOAD CHAPTER JSON
+    // =========================================
+
+    async function loadChapter(id) {
+
+        const filename =
+            'chapter' +
+            String(id).padStart(2, '0') +
+            '.json';
+
+        const paths = [
+            './content/' + filename,
+            './' + filename
+        ];
+
+        const errors = [];
+
+        for (const path of paths) {
+
+            try {
+
+                const res = await fetch(path, {
+                    cache: 'no-store'
+                });
+
+                if (!res.ok) {
+                    throw new Error(
+                        'HTTP ' + res.status
+                    );
+                }
+
+                const content = await res.json();
+
+                if (!content.languages) {
+                    throw new Error(
+                        'Languages not found'
+                    );
+                }
+
+                return content;
+
+            } catch (error) {
+
+                errors.push(
+                    path + ': ' + error.message
+                );
+            }
+        }
+
+        throw new Error(errors.join(' | '));
+    }
+
+    // =========================================
+    // RENDER NOTES
+    // =========================================
 
     function renderBlocks(target, blocks) {
 
@@ -72,7 +186,7 @@
 
         for (const b of blocks) {
 
-            // LIST
+            // LISTS
 
             if (b.type === 'list') {
 
@@ -91,14 +205,16 @@
                     key = k;
                 }
 
-                list.append(node('li', b.text));
+                list.append(
+                    node('li', b.text)
+                );
 
                 continue;
             }
 
             list = null;
 
-            // TABLE
+            // TABLES
 
             if (b.type === 'table') {
 
@@ -115,7 +231,10 @@
                     const tr = node('tr');
 
                     for (const cell of row) {
-                        tr.append(node('td', cell));
+
+                        tr.append(
+                            node('td', cell)
+                        );
                     }
 
                     table.append(tr);
@@ -126,9 +245,10 @@
 
             } else {
 
-                // TITLE, PARAGRAPH AND QURAN VERSE
+                // HEADINGS AND PARAGRAPHS
 
                 const e = node(
+
                     b.type === 'title' ? 'h2' :
                     b.type === 'h2' ? 'h3' :
                     b.type === 'h3' ? 'h4' : 'p',
@@ -155,77 +275,115 @@
         }
     }
 
-    // ==========================================
-    // LOAD JSON FILE
-    // ==========================================
+    // =========================================
+    // TABLE OF CONTENTS
+    // =========================================
 
-    async function loadChapter(id) {
+    function createTOC(article, title) {
 
-        const filename =
-            'chapter' +
-            String(id).padStart(2, '0') +
-            '.json';
+        const headings =
+            article.querySelectorAll('h3, h4');
 
-        const paths = [
-            './content/' + filename,
-            './' + filename
-        ];
-
-        const errors = [];
-
-        for (const path of paths) {
-
-            try {
-
-                console.log('Loading:', path);
-
-                const res = await fetch(path, {
-                    cache: 'no-store'
-                });
-
-                if (!res.ok) {
-
-                    throw new Error(
-                        'HTTP ' + res.status
-                    );
-                }
-
-                const content = await res.json();
-
-                if (!content.languages) {
-
-                    throw new Error(
-                        'Invalid JSON: languages not found'
-                    );
-                }
-
-                console.log(
-                    'Chapter loaded successfully:',
-                    path
-                );
-
-                return content;
-
-            } catch (error) {
-
-                errors.push(
-                    path + ': ' + error.message
-                );
-
-                console.warn(
-                    'Unable to load:',
-                    path,
-                    error
-                );
-            }
+        if (headings.length === 0) {
+            return;
         }
 
-        throw new Error(errors.join(' | '));
+        const toc = node(
+            'div',
+            undefined,
+            'chapter-toc'
+        );
+
+        toc.append(node('h2', title));
+
+        const list = node('ul');
+
+        headings.forEach((heading, index) => {
+
+            heading.id = 'topic-' + (index + 1);
+
+            const li = node('li');
+
+            if (heading.tagName === 'H4') {
+                li.className = 'toc-subtopic';
+            }
+
+            const link = node(
+                'a',
+                heading.textContent
+            );
+
+            link.href = '#' + heading.id;
+
+            li.append(link);
+            list.append(li);
+        });
+
+        toc.append(list);
+
+        const mainTitle =
+            article.querySelector('h2');
+
+        if (mainTitle) {
+
+            mainTitle.after(toc);
+
+        } else {
+
+            article.insertBefore(
+                toc,
+                headings[0]
+            );
+        }
     }
 
-    // ==========================================
-    // RENDER CHAPTER PAGE
-    // ==========================================
+    // =========================================
+    // BACK TO TOP BUTTON
+    // =========================================
+
+    function createBackToTop(title) {
+
+        let button =
+            document.getElementById('backToTop');
+
+        if (!button) {
+
+            button = node('button', '↑');
+
+            button.id = 'backToTop';
+            button.type = 'button';
+
+            document.body.append(button);
+
+            button.addEventListener('click', () => {
+
+                window.scrollTo({
+                    top: 0,
+                    behavior: 'smooth'
+                });
+            });
+
+            window.addEventListener('scroll', () => {
+
+                button.classList.toggle(
+                    'visible',
+                    window.scrollY > 400
+                );
+            });
+        }
+
+        button.title = title;
+        button.setAttribute('aria-label', title);
+
+        button.classList.toggle(
+            'visible',
+            window.scrollY > 400
+        );
+    }
+
+    // =========================================
+    // MAIN RENDER FUNCTION
+    // =========================================
 
     async function renderNotes() {
 
@@ -236,10 +394,7 @@
             || 'en';
 
         const l = labels[lang] ? lang : 'en';
-
         const t = labels[l];
-
-        // LANGUAGE DIRECTION
 
         document.documentElement.lang =
             l === 'bm' ? 'ms' : l;
@@ -252,8 +407,6 @@
             l === 'ar'
         );
 
-        // FIND HTML CONTAINER
-
         const root =
             document.getElementById('chapterNotes');
 
@@ -261,11 +414,7 @@
             document.getElementById('pageTitle');
 
         if (!root) {
-
-            console.error(
-                'HTML element #chapterNotes not found.'
-            );
-
+            console.error('chapterNotes not found');
             return;
         }
 
@@ -274,8 +423,6 @@
         if (pageTitle) {
             pageTitle.textContent = t.title;
         }
-
-        // GET CHAPTER DATA
 
         const data =
             window.chaptersData ||
@@ -292,9 +439,11 @@
 
         const id = Number(raw);
 
-        // ======================================
-        // DISPLAY ALL 15 CHAPTERS
-        // ======================================
+        createBackToTop(t.back);
+
+        // =====================================
+        // EXPLORE PAGE - ALL 15 CHAPTERS
+        // =====================================
 
         if (
             raw === null ||
@@ -312,8 +461,16 @@
             for (let i = 1; i <= 15; i++) {
 
                 const c = Array.isArray(data)
-                    ? data.find(x => Number(x.id) === i)
+
+                    ? data.find(
+                        x => Number(x.id) === i
+                    )
+
                     : undefined;
+
+                const title =
+                    c?.title?.[l] ||
+                    t.chapter + ' ' + i;
 
                 const a = node(
                     'a',
@@ -324,18 +481,30 @@
                 a.href =
                     'explore.html?chapter=' + i;
 
+                // CHAPTER CARD IMAGE
+
                 a.append(
+                    createImage(
+                        i,
+                        'chapter-card-image',
+                        title
+                    )
+                );
+
+                const info = node(
+                    'div',
+                    undefined,
+                    'chapter-card-info'
+                );
+
+                info.append(
 
                     node(
                         'small',
                         t.chapter + ' ' + i
                     ),
 
-                    node(
-                        'h3',
-                        c?.title?.[l] ||
-                        t.chapter + ' ' + i
-                    ),
+                    node('h3', title),
 
                     node(
                         'p',
@@ -343,6 +512,7 @@
                     )
                 );
 
+                a.append(info);
                 grid.append(a);
             }
 
@@ -351,13 +521,11 @@
             return;
         }
 
-        // ======================================
-        // DISPLAY INDIVIDUAL CHAPTER
-        // ======================================
+        // =====================================
+        // INDIVIDUAL CHAPTER PAGE
+        // =====================================
 
-        root.append(
-            node('p', t.loading)
-        );
+        root.append(node('p', t.loading));
 
         try {
 
@@ -366,8 +534,6 @@
             if (version !== requestVersion) {
                 return;
             }
-
-            // CHECK LANGUAGE CONTENT
 
             if (!Array.isArray(content.languages?.[l])) {
 
@@ -390,39 +556,33 @@
 
                 node(
                     'span',
-
                     t.chapter + ' ' +
                     String(id).padStart(2, '0'),
-
                     'detail-chapter-number'
                 )
             );
 
-// CHAPTER IMAGE
+            // CHAPTER BANNER IMAGE
 
-const image = document.createElement('img');
+            article.append(
 
-image.src =
-    'assets/image/chapter' +
-    String(id).padStart(2, '0') +
-    '.jpg';
+                createImage(
+                    id,
+                    'chapter-banner-image',
+                    t.chapter + ' ' + id
+                )
+            );
 
-image.alt = t.chapter + ' ' + id;
-
-image.className = 'chapter-banner-image';
-
-image.onerror = function () {
-    this.style.display = 'none';
-};
-
-article.append(image);
-            
             // DISPLAY NOTES
 
             renderBlocks(
                 article,
                 content.languages[l]
             );
+
+            // TABLE OF CONTENTS
+
+            createTOC(article, t.toc);
 
             // SOURCE DOCUMENT
 
@@ -432,15 +592,16 @@ article.append(image);
 
                     node(
                         'p',
-                        t.source + ': ' + content.source,
+                        t.source + ': ' +
+                        content.source,
                         'notes-source'
                     )
                 );
             }
 
-            // ==================================
+            // =================================
             // CHAPTER NAVIGATION
-            // ==================================
+            // =================================
 
             const nav = node(
                 'div',
@@ -479,10 +640,9 @@ article.append(image);
             }
 
             article.append(nav);
-
             root.append(article);
 
-        } catch (e) {
+        } catch (error) {
 
             if (version === requestVersion) {
 
@@ -496,35 +656,35 @@ article.append(image);
 
                     node(
                         'p',
-                        String(e)
+                        String(error)
                     )
                 );
             }
 
-            console.error(e);
+            console.error(error);
         }
     }
 
-    // ==========================================
+    // =========================================
     // INITIALIZE WEBSITE
-    // ==========================================
+    // =========================================
 
     function initialize() {
 
-        const s =
+        const select =
             document.getElementById('languageSelect');
 
-        if (s) {
+        if (select) {
 
-            s.value =
+            select.value =
                 localStorage.getItem('selectedLanguage')
                 || 'en';
 
-            s.addEventListener('change', () => {
+            select.addEventListener('change', () => {
 
                 localStorage.setItem(
                     'selectedLanguage',
-                    s.value
+                    select.value
                 );
 
                 renderNotes();
