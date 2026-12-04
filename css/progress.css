@@ -1,0 +1,235 @@
+
+/* =====================================
+   LEARNING PROGRESS SYSTEM
+===================================== */
+
+:root {
+    --progress-navy: #101d35;
+    --progress-gold: #d6b76a;
+    --progress-teal: #176b67;
+}
+
+/* PROGRESS DASHBOARD */
+
+.learning-progress-dashboard {
+    background: linear-gradient(
+        135deg,
+        #101d35,
+        #23445a
+    );
+    color: #ffffff;
+    border-radius: 18px;
+    padding: 30px;
+    margin: 25px 0 35px;
+    box-shadow: 0 8px 25px rgba(16,29,53,0.12);
+}
+
+.learning-progress-dashboard h2 {
+    color: var(--progress-gold);
+    font-size: 23px;
+    margin: 0 0 18px;
+}
+
+.learning-progress-count {
+    font-size: 32px;
+    font-weight: 700;
+    color: #ffffff;
+    margin: 10px 0;
+}
+
+.learning-progress-track {
+    width: 100%;
+    height: 12px;
+    background: rgba(255,255,255,0.18);
+    border-radius: 20px;
+    overflow: hidden;
+    margin: 15px 0;
+}
+
+.learning-progress-fill {
+    height: 100%;
+    width: 0%;
+    background: var(--progress-gold);
+    border-radius: 20px;
+    transition: width 0.4s ease;
+}
+
+.learning-progress-percent {
+    color: var(--progress-gold);
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.learning-progress-stats {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    margin: 22px 0;
+}
+
+.learning-stat {
+    background: rgba(255,255,255,0.09);
+    padding: 18px;
+    border-radius: 12px;
+}
+
+.learning-stat strong {
+    display: block;
+    font-size: 27px;
+    color: var(--progress-gold);
+}
+
+.learning-stat span {
+    font-size: 14px;
+    color: #ffffff;
+}
+
+/* BUTTONS */
+
+.learning-progress-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.learning-continue-btn,
+.learning-reset-btn,
+.chapter-complete-btn {
+    display: inline-block;
+    border: none;
+    border-radius: 10px;
+    padding: 13px 22px;
+    font: inherit;
+    font-weight: 600;
+    text-decoration: none;
+    cursor: pointer;
+    text-align: center;
+    transition: background 0.2s ease;
+}
+
+.learning-continue-btn {
+    background: var(--progress-gold);
+    color: var(--progress-navy);
+}
+
+.learning-continue-btn:hover {
+    background: #e8ca83;
+}
+
+.learning-reset-btn {
+    background: transparent;
+    color: #ffffff;
+    border: 1px solid rgba(255,255,255,0.5);
+}
+
+.learning-reset-btn:hover {
+    background: rgba(255,255,255,0.1);
+}
+
+/* CHAPTER COMPLETION BOX */
+
+.source-notes .chapter-completion-box {
+    background: #edf7f5;
+    border: 1px solid #c7e3df;
+    border-radius: 16px;
+    padding: 28px;
+    margin: 35px 0;
+    text-align: center;
+}
+
+.source-notes .chapter-completion-box h3 {
+    color: var(--progress-teal);
+    font-size: 23px;
+    margin: 0 0 12px;
+}
+
+.source-notes .chapter-completion-box p {
+    color: #475569;
+    margin: 10px 0 20px;
+}
+
+.chapter-complete-btn {
+    background: var(--progress-teal);
+    color: #ffffff;
+}
+
+.chapter-complete-btn:hover {
+    background: #10544f;
+}
+
+.chapter-complete-btn.is-completed {
+    background: #dcece8;
+    color: #176b67;
+    border: 1px solid #9acac0;
+}
+
+/* COMPLETED CHAPTER CARD */
+
+.learning-card-status {
+    display: inline-block;
+    width: fit-content;
+    padding: 6px 12px;
+    margin: 10px;
+    border-radius: 20px;
+    background: #dcece8;
+    color: #176b67;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.learning-card-completed {
+    outline: 2px solid #176b67;
+    outline-offset: -2px;
+}
+
+/* ACCESSIBILITY */
+
+.learning-continue-btn:focus-visible,
+.learning-reset-btn:focus-visible,
+.chapter-complete-btn:focus-visible {
+    outline: 3px solid var(--progress-gold);
+    outline-offset: 4px;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 768px) {
+
+    .learning-progress-dashboard {
+        padding: 20px;
+        border-radius: 12px;
+    }
+
+    .learning-progress-dashboard h2 {
+        font-size: 19px;
+    }
+
+    .learning-progress-count {
+        font-size: 26px;
+    }
+
+    .learning-stat {
+        padding: 14px;
+    }
+
+    .learning-progress-actions {
+        flex-direction: column;
+    }
+
+    .learning-continue-btn,
+    .learning-reset-btn,
+    .chapter-complete-btn {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .source-notes .chapter-completion-box {
+        padding: 20px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .learning-progress-fill {
+        transition: none;
+    }
+}
