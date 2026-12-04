@@ -162,31 +162,89 @@
     // AUDIO PLAYER
     // =========================================
 
-    function createAudioPanel(id, name, t) {
+    
+function createAudioPanel(id, name, t) {
 
-        const panel = document.createElement('div');
+    const panel = document.createElement('div');
 
-        panel.className = 'quran-audio-box';
+    panel.className = 'quran-audio-box';
 
-        panel.append(
-            createText('h3', '♫ ' + t.audio)
-        );
+    panel.append(
+        createText('h3', '♫ ' + t.audio)
+    );
 
-        panel.append(
+    // SPECIAL CHAPTERS WITH TWO AUDIO FILES
+
+    const multipleAudio = {
+
+        11: [
+            {
+                verse: 'Al-Nahl (16:68)',
+                file: 'chapter11-68.mp3',
+                path: '16/68'
+            },
+            {
+                verse: 'Al-Nahl (16:69)',
+                file: 'chapter11-69.mp3',
+                path: '16/69'
+            }
+        ],
+
+        15: [
+            {
+                verse: 'Al-Naba (78:6)',
+                file: 'chapter15-6.mp3',
+                path: '78/6'
+            },
+            {
+                verse: 'Al-Naba (78:7)',
+                file: 'chapter15-7.mp3',
+                path: '78/7'
+            }
+        ]
+
+    };
+
+    // NORMAL CHAPTERS WITH ONE AUDIO FILE
+
+    const audioList = multipleAudio[id] || [
+
+        {
+            verse: verseNames[id - 1],
+            file: name + '.mp3',
+            path: versePaths[id - 1]
+        }
+
+    ];
+
+    // CREATE AUDIO PLAYER FOR EACH VERSE
+
+    audioList.forEach(item => {
+
+        const audioItem =
+            document.createElement('div');
+
+        audioItem.className = 'quran-audio-item';
+
+        audioItem.append(
             createText(
                 'p',
-                verseNames[id - 1],
+                item.verse,
                 'quran-audio-reference'
             )
         );
 
-        const audio = document.createElement('audio');
+        const audio =
+            document.createElement('audio');
 
         audio.controls = true;
         audio.preload = 'metadata';
         audio.className = 'quran-audio-player';
 
-        audio.setAttribute('aria-label', t.audio);
+        audio.setAttribute(
+            'aria-label',
+            item.verse
+        );
 
         const status = createText(
             'p',
@@ -197,33 +255,65 @@
         audio.addEventListener('error', () => {
 
             audio.hidden = true;
-            status.textContent = t.audioMissing;
+
+            status.textContent =
+                t.audioMissing;
+
             status.classList.add('audio-error');
 
         });
 
-        audio.addEventListener('loadedmetadata', () => {
+        audio.addEventListener(
+            'loadedmetadata',
+            () => {
 
-            audio.hidden = false;
-            status.textContent = t.audioDescription;
-            status.classList.remove('audio-error');
+                audio.hidden = false;
+
+                status.textContent =
+                    t.audioDescription;
+
+                status.classList.remove(
+                    'audio-error'
+                );
+
+            }
+        );
+
+        // STOP OTHER AUDIO WHEN PLAYING
+
+        audio.addEventListener('play', () => {
+
+            document.querySelectorAll(
+                '.quran-audio-player'
+            ).forEach(other => {
+
+                if (other !== audio) {
+                    other.pause();
+                }
+
+            });
 
         });
 
-        panel.append(audio, status);
+        audioItem.append(audio, status);
 
-        audio.src = 'assets/audio/' + name + '.mp3';
+        audio.src =
+            'assets/audio/' + item.file;
 
-        panel.append(
+        audioItem.append(
             createLink(
                 t.quranLink,
-                'https://quran.com/' + versePaths[id - 1]
+                'https://quran.com/' + item.path
             )
         );
 
-        return panel;
+        panel.append(audioItem);
 
-    }
+    });
+
+    return panel;
+
+}
 
     // =========================================
     // VIDEO PLAYER
