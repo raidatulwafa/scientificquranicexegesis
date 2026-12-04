@@ -199,3 +199,22 @@
     }
 
 }
+
+/* MULTIPLE QURAN AUDIO PLAYERS */
+
+.quran-audio-item {
+    padding: 20px 0;
+}
+
+.quran-audio-item + .quran-audio-item {
+    border-top: 1px solid rgba(255,255,255,0.25);
+    margin-top: 15px;
+    padding-top: 25px;
+}
+
+.source-notes .quran-audio-item
+.quran-audio-reference {
+    color: #d6b76a;
+    font-size: 18px;
+    font-weight: 600;
+}
