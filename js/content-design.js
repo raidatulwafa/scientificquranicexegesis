@@ -1,211 +1,284 @@
+(function () {
 
-/* ======================================
-   SCIENTIFIC QURANIC EXEGESIS
-   CHAPTER CONTENT DESIGN
-====================================== */
+    'use strict';
 
-:root {
-    --content-navy: #101d35;
-    --content-gold: #d6b76a;
-    --content-teal: #176b67;
-}
+    // =====================================
+    // SECTION CLASSIFICATION
+    // ENGLISH, MALAY AND ARABIC
+    // =====================================
 
-/* GENERAL CONTENT */
+    const sectionTypes = {
 
-.source-notes .content-section-heading {
-    padding: 18px 24px;
-    margin: 30px 0 0;
-    border-radius: 14px 14px 0 0;
-    font-size: 21px;
-    font-weight: 700;
-    line-height: 1.6;
-}
+        translation: [
+            'translation',
+            'quranic translation',
+            'verse translation',
+            'translation of the verse',
+            'terjemahan',
+            'terjemahan ayat',
+            'maksud ayat',
+            'ترجمة الآية',
+            'الترجمة',
+            'معنى الآية'
+        ],
 
-.source-notes .content-section-body {
-    padding: 16px 24px;
-    margin: 0;
-    line-height: 1.9;
-    overflow-wrap: break-word;
-    box-sizing: border-box;
-}
+        verse: [
+            'quranic verse',
+            'quran verse',
+            'ayat al-quran',
+            'ayat al quran',
+            'ayat al-quran dan bacaan',
+            'الآية القرآنية',
+            'الآيات القرآنية',
+            'نص الآية'
+        ],
 
-.source-notes .content-section-end {
-    border-radius: 0 0 14px 14px;
-    margin-bottom: 30px;
-    padding-bottom: 24px;
-}
+        science: [
+            'scientific explanation',
+            'scientific interpretation',
+            'scientific perspective',
+            'scientific discussion',
+            'scientific facts',
+            'scientific analysis',
+            'penerangan saintifik',
+            'penjelasan saintifik',
+            'fakta saintifik',
+            'perspektif sains',
+            'huraian saintifik',
+            'tafsir saintifik',
+            'التفسير العلمي',
+            'الشرح العلمي',
+            'الحقائق العلمية',
+            'الإعجاز العلمي'
+        ],
 
-.source-notes ul.content-section-body,
-.source-notes ol.content-section-body {
-    padding-inline-start: 45px;
-}
+        takeaways: [
+            'key takeaways',
+            'summary',
+            'conclusion',
+            'lessons learned',
+            'rumusan',
+            'kesimpulan',
+            'pengajaran',
+            'ringkasan',
+            'الخلاصة',
+            'الخاتمة',
+            'الدروس المستفادة',
+            'الاستنتاج'
+        ],
 
-/* ======================================
-   QURANIC VERSE
-====================================== */
+        references: [
+            'references',
+            'reference',
+            'bibliography',
+            'sources',
+            'rujukan',
+            'senarai rujukan',
+            'sumber rujukan',
+            'المراجع',
+            'المصادر',
+            'المصادر والمراجع'
+        ]
 
-.source-notes .verse-heading {
-    background: var(--content-navy);
-    color: var(--content-gold);
-    text-align: center;
-    border-top: 3px solid var(--content-gold);
-}
+    };
 
-.source-notes .verse-content {
-    background: var(--content-navy);
-    color: #ffffff;
-    font-size: 28px;
-    line-height: 2.3;
-    text-align: center;
-    font-family: 'Amiri', 'Noto Naskh Arabic',
-                 'Traditional Arabic', serif;
-}
+    // NORMALIZE HEADING TEXT
 
-.source-notes .verse-content span,
-.source-notes .verse-content strong {
-    color: inherit;
-}
+    function normalizeText(text) {
 
-/* ======================================
-   TRANSLATION BOX
-====================================== */
+        return text
+            .toLowerCase()
+            .replace(/[\u064B-\u065F\u0670]/g, '')
+            .replace(/^[\d.\s):\-–]+/, '')
+            .replace(/[:：]\s*$/, '')
+            .replace(/\s+/g, ' ')
+            .trim();
 
-.source-notes .translation-heading {
-    background: #f5edda;
-    color: #80601f;
-    border-inline-start: 5px solid #d6b76a;
-}
-
-.source-notes .translation-content {
-    background: #fcf9f1;
-    color: #514631;
-    border-inline-start: 5px solid #d6b76a;
-    font-size: 16px;
-}
-
-/* ======================================
-   SCIENTIFIC EXPLANATION
-====================================== */
-
-.source-notes .science-heading {
-    background: #176b67;
-    color: #ffffff;
-}
-
-.source-notes .science-content {
-    background: #edf7f5;
-    color: #234a46;
-    border-inline-start: 4px solid #176b67;
-    font-size: 16px;
-}
-
-/* ======================================
-   KEY TAKEAWAYS & CONCLUSION
-====================================== */
-
-.source-notes .takeaways-heading {
-    background: #e7eef8;
-    color: #101d35;
-    border-top: 3px solid #d6b76a;
-}
-
-.source-notes .takeaways-content {
-    background: #f4f7fc;
-    color: #24354e;
-    font-size: 16px;
-}
-
-/* ======================================
-   REFERENCES
-====================================== */
-
-.source-notes .references-heading {
-    background: #e2e8f0;
-    color: #334155;
-}
-
-.source-notes .references-content {
-    background: #f8fafc;
-    color: #475569;
-    font-size: 14px;
-}
-
-.source-notes .references-content a {
-    color: #176b67;
-    text-decoration: underline;
-    overflow-wrap: anywhere;
-}
-
-/* ======================================
-   TABLES
-====================================== */
-
-.source-notes table {
-    width: 100%;
-    border-collapse: collapse;
-    margin: 20px 0;
-    font-size: 15px;
-}
-
-.source-notes table th {
-    background: var(--content-navy);
-    color: #ffffff;
-    padding: 14px;
-    border: 1px solid #dce3ec;
-}
-
-.source-notes table td {
-    padding: 12px 14px;
-    border: 1px solid #dce3ec;
-}
-
-.source-notes table tr:nth-child(even) {
-    background: #f1f7f6;
-}
-
-/* ======================================
-   ARABIC LANGUAGE
-====================================== */
-
-[dir="rtl"] .source-notes
-.content-section-body:not(.verse-content) {
-    text-align: right;
-}
-
-[dir="rtl"] .source-notes
-.content-section-heading:not(.verse-heading) {
-    text-align: right;
-}
-
-/* ======================================
-   MOBILE RESPONSIVE
-====================================== */
-
-@media (max-width: 768px) {
-
-    .source-notes .content-section-heading {
-        font-size: 18px;
-        padding: 14px 16px;
     }
 
-    .source-notes .content-section-body {
-        padding: 14px 16px;
-        font-size: 15px;
+    // IDENTIFY SECTION TYPE
+
+    function identifySection(text) {
+
+        const title = normalizeText(text);
+
+        for (const [type, keywords]
+            of Object.entries(sectionTypes)) {
+
+            if (keywords.some(keyword =>
+                title === normalizeText(keyword)
+            )) {
+
+                return type;
+
+            }
+
+        }
+
+        return null;
+
     }
 
-    .source-notes .verse-content {
-        font-size: 24px;
-        line-height: 2.2;
+    // EXCLUDE EXISTING WEBSITE FEATURES
+
+    function isExcluded(element) {
+
+        return element.closest(
+            '.learning-media, ' +
+            '.chapter-navigation, ' +
+            '.chapter-cover, ' +
+            '.chapter-banner, ' +
+            '.interactive-toc, ' +
+            '.chapter-toc, ' +
+            '.table-of-contents, ' +
+            '.notes-toc, ' +
+            '.reading-progress-label, ' +
+            '.toc-box'
+        );
+
     }
 
-    .source-notes ul.content-section-body,
-    .source-notes ol.content-section-body {
-        padding-inline-start: 32px;
+    // APPLY DESIGN TO CHAPTER CONTENT
+
+    function designContent() {
+
+        const article = document.querySelector(
+            '#chapterNotes .source-notes'
+        );
+
+        if (!article) {
+            return;
+        }
+
+        const headings = Array.from(
+            article.querySelectorAll('h2, h3, h4')
+        );
+
+        headings.forEach(heading => {
+
+            if (isExcluded(heading)) {
+                return;
+            }
+
+            const type = identifySection(
+                heading.textContent
+            );
+
+            if (!type) {
+                return;
+            }
+
+            const content = [];
+
+            let next = heading.nextElementSibling;
+
+            // Collect text until the next heading
+
+            while (next) {
+
+                if (
+                    next.matches('h1, h2, h3, h4, h5, h6') ||
+                    isExcluded(next)
+                ) {
+                    break;
+                }
+
+                if (!next.matches(
+                    'p, ul, ol, blockquote'
+                )) {
+                    break;
+                }
+
+                content.push(next);
+
+                next = next.nextElementSibling;
+
+            }
+
+            if (!content.length) {
+                return;
+            }
+
+            // Apply heading style
+
+            heading.classList.add(
+                'content-section-heading',
+                type + '-heading'
+            );
+
+            // Apply content style
+
+            content.forEach(element => {
+
+                element.classList.add(
+                    'content-section-body',
+                    type + '-content'
+                );
+
+                element.classList.remove(
+                    'content-section-end'
+                );
+
+            });
+
+            // Round the last content box
+
+            content[content.length - 1]
+                .classList.add(
+                    'content-section-end'
+                );
+
+        });
+
     }
 
-    .source-notes table {
-        display: block;
-        overflow-x: auto;
-        font-size: 13px;
-    }
-}
+    // =====================================
+    // INITIALIZATION
+    // =====================================
+
+    document.addEventListener(
+        'DOMContentLoaded',
+        function () {
+
+            const root = document.getElementById(
+                'chapterNotes'
+            );
+
+            if (!root) {
+                return;
+            }
+
+            const observer = new MutationObserver(
+                designContent
+            );
+
+            observer.observe(root, {
+                childList: true,
+                subtree: true,
+                characterData: true
+            });
+
+            designContent();
+
+            const languageSelect =
+                document.getElementById(
+                    'languageSelect'
+                );
+
+            if (languageSelect) {
+
+                languageSelect.addEventListener(
+                    'change',
+                    function () {
+
+                        setTimeout(designContent, 100);
+
+                    }
+                );
+
+            }
+
+        }
+    );
+
+})();
