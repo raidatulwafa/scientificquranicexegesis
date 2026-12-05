@@ -707,3 +707,47 @@
     }
 
 })();
+
+// =================================
+// HIDE SOURCE DOCUMENT BOX
+// =================================
+
+(function () {
+
+    function hideSourceDocument() {
+
+        document.querySelectorAll(
+            '.source-notes p, ' +
+            '.source-notes div, ' +
+            '.source-notes small, ' +
+            '.source-notes footer'
+        ).forEach(element => {
+
+            const text = element.textContent.trim();
+
+            if (
+                element.children.length === 0 &&
+                /\.docx\s*$/i.test(text) &&
+                /^(Source document|Dokumen sumber|Sumber dokumen|الوثيقة المصدرية|المصدر|مصدر الوثيقة)/i.test(text)
+            ) {
+
+                element.style.display = 'none';
+
+            }
+
+        });
+
+    }
+
+    hideSourceDocument();
+
+    const observer = new MutationObserver(
+        hideSourceDocument
+    );
+
+    observer.observe(document.body, {
+        childList: true,
+        subtree: true
+    });
+
+})();
