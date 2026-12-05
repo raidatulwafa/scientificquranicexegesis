@@ -1,327 +1,314 @@
-
 (function () {
-
     'use strict';
 
-    const translations = {
-
-        // ==================================
-        // ENGLISH
-        // ==================================
+    const languageData = {
 
         en: {
-
-            siteName:
-                "Scientific Quranic Exegesis",
-
+            siteName: "Scientific Quranic Exegesis",
             home: "Home",
             explore: "Explore",
             games: "Games",
             about: "About Us",
 
-            welcome:
-                "Welcome to Scientific Quranic Exegesis",
+            heroTitle: "Welcome to Scientific Quranic Exegesis",
 
-            heroDescription:
-                "Explore the relationship between the Quran and modern science through interactive learning.",
+            heroDesc: "Explore the connection between the Quran and the wonders of the natural world through knowledge, reflection and discovery.",
 
-            startLearning: "Start Learning",
-
-            visionMission: "Our Vision & Mission",
+            start: "Start Learning →",
 
             vision: "Our Vision",
 
-            visionDescription:
-                "To promote an understanding of the relationship between Quranic teachings and scientific knowledge.",
+            visionText: "To inspire people to appreciate the Quran as a source of guidance, reflection and knowledge about the wonders of creation.",
 
             mission: "Our Mission",
 
-            missionDescription:
-                "To provide accessible, interactive and engaging educational resources for learning scientific Quranic exegesis.",
+            missionText: "To provide an engaging educational platform that connects Quranic verses, authentic interpretations and scientific knowledge.",
 
-            exploreChapters: "Explore 15 Chapters",
+            exploreTitle: "Explore 15 Chapters",
+            explorePageTitle: "Explore Our Chapters",
 
-            chapterDescription:
-                "Discover Quranic verses and their scientific explanations.",
+            gamesTitle: "Interactive Games",
 
-            chapter: "Chapter",
-            chapters: "Chapters",
+            quiz: "Quiz Challenge",
+            quizDesc: "Test your knowledge with exciting questions.",
 
-            readMore: "Read More",
-            readAgain: "Read Again",
-            viewAll: "View All Chapters",
+            memory: "Memory Puzzle",
+            memoryDesc: "Match related concepts and improve your memory.",
 
-            previous: "Previous Chapter",
-            next: "Next Chapter",
-            backToExplore: "Back to Explore",
-            backToTop: "Back to Top",
+            wordsearch: "Word Search",
+            wordDesc: "Find hidden scientific and Quranic terms.",
 
-            gameShowcase: "Educational Games",
+            fill: "Fill in the Blanks",
+            fillDesc: "Complete sentences to test your understanding.",
 
-            gameDescription:
-                "Enhance your understanding through interactive educational games.",
+            playNow: "Play Now →",
 
-            quizChallenge: "Quiz Challenge",
-            memoryPuzzle: "Memory Puzzle",
-            wordSearch: "Word Search",
-            fillBlanks: "Fill in the Blanks",
+            footerText: "Explore, reflect and discover the wonders of creation.",
 
-            playNow: "Play Now",
+            copyright: "© 2026 Scientific Quranic Exegesis. All Rights Reserved.",
 
-            comingSoon: "Coming Soon",
-
-            learningMedia: "Learning Media",
-            quranRecitation: "Quran Recitation",
-            educationalVideo: "Educational Video",
-
-            readingProgress: "Reading Progress",
-            tableOfContents: "Table of Contents",
-
-            learningProgress: "My Learning Progress",
-            completed: "Completed",
-            remaining: "Remaining",
-
-            continueLearning: "Continue Learning",
-            resetProgress: "Reset Progress",
-
-            markCompleted: "Mark as Completed",
-
-            search: "Search Chapters",
-
-            searchPlaceholder:
-                "Search by chapter, topic or surah...",
-
-            quickLinks: "Quick Links",
-            contactUs: "Contact Us",
-
-            rights:
-                "All Rights Reserved."
-
+            language: "Website language"
         },
 
-        // ==================================
-        // BAHASA MELAYU
-        // ==================================
-
         bm: {
-
-            siteName:
-                "Tafsir Saintifik al-Quran",
-
+            siteName: "Tafsir Saintifik al-Quran",
             home: "Utama",
             explore: "Terokai",
             games: "Permainan",
             about: "Tentang Kami",
 
-            welcome:
-                "Selamat Datang ke Tafsir Saintifik al-Quran",
+            heroTitle: "Selamat Datang ke Tafsir Saintifik al-Quran",
 
-            heroDescription:
-                "Terokai hubungan antara al-Quran dengan sains moden melalui pembelajaran interaktif.",
+            heroDesc: "Terokai hubungan antara al-Quran dengan keajaiban alam semula jadi melalui ilmu, penghayatan dan penemuan.",
 
-            startLearning: "Mula Belajar",
-
-            visionMission: "Visi & Misi Kami",
+            start: "Mula Belajar →",
 
             vision: "Visi Kami",
 
-            visionDescription:
-                "Memupuk kefahaman tentang hubungan antara ajaran al-Quran dengan ilmu saintifik.",
+            visionText: "Memberi inspirasi kepada masyarakat untuk menghargai al-Quran sebagai sumber petunjuk, penghayatan dan ilmu tentang keajaiban penciptaan.",
 
             mission: "Misi Kami",
 
-            missionDescription:
-                "Menyediakan sumber pendidikan yang mudah diakses, interaktif dan menarik dalam pembelajaran tafsir saintifik al-Quran.",
+            missionText: "Menyediakan platform pendidikan yang menarik dengan menghubungkan ayat-ayat al-Quran, tafsiran yang sahih dan pengetahuan saintifik.",
 
-            exploreChapters: "Terokai 15 Bab",
+            exploreTitle: "Terokai 15 Bab",
+            explorePageTitle: "Terokai Bab Kami",
 
-            chapterDescription:
-                "Terokai ayat-ayat al-Quran dan penjelasannya dari perspektif saintifik.",
+            gamesTitle: "Permainan Interaktif",
 
-            chapter: "Bab",
-            chapters: "Bab",
+            quiz: "Cabaran Kuiz",
+            quizDesc: "Uji pengetahuan anda dengan soalan yang menarik.",
 
-            readMore: "Baca Selanjutnya",
-            readAgain: "Baca Semula",
-            viewAll: "Lihat Semua Bab",
+            memory: "Teka-teki Memori",
+            memoryDesc: "Padankan konsep berkaitan dan tingkatkan daya ingatan anda.",
 
-            previous: "Bab Sebelumnya",
-            next: "Bab Seterusnya",
-            backToExplore: "Kembali ke Senarai Bab",
-            backToTop: "Kembali ke Atas",
+            wordsearch: "Carian Perkataan",
+            wordDesc: "Cari istilah saintifik dan al-Quran yang tersembunyi.",
 
-            gameShowcase: "Permainan Pendidikan",
+            fill: "Isi Tempat Kosong",
+            fillDesc: "Lengkapkan ayat untuk menguji kefahaman anda.",
 
-            gameDescription:
-                "Tingkatkan kefahaman melalui permainan pendidikan interaktif.",
+            playNow: "Main Sekarang →",
 
-            quizChallenge: "Cabaran Kuiz",
-            memoryPuzzle: "Teka-teki Memori",
-            wordSearch: "Carian Perkataan",
-            fillBlanks: "Isi Tempat Kosong",
+            footerText: "Terokai, hayati dan temui keajaiban penciptaan.",
 
-            playNow: "Main Sekarang",
+            copyright: "© 2026 Tafsir Saintifik al-Quran. Hak Cipta Terpelihara.",
 
-            comingSoon: "Akan Datang",
-
-            learningMedia: "Media Pembelajaran",
-            quranRecitation: "Bacaan al-Quran",
-            educationalVideo: "Video Pendidikan",
-
-            readingProgress: "Kemajuan Bacaan",
-            tableOfContents: "Isi Kandungan",
-
-            learningProgress: "Kemajuan Pembelajaran Saya",
-            completed: "Selesai",
-            remaining: "Belum Selesai",
-
-            continueLearning: "Sambung Pembelajaran",
-            resetProgress: "Tetapkan Semula Kemajuan",
-
-            markCompleted: "Tandakan Sebagai Selesai",
-
-            search: "Cari Bab",
-
-            searchPlaceholder:
-                "Cari mengikut bab, topik atau surah...",
-
-            quickLinks: "Pautan Pantas",
-            contactUs: "Hubungi Kami",
-
-            rights:
-                "Hak Cipta Terpelihara."
-
+            language: "Bahasa laman web"
         },
 
-        // ==================================
-        // ARABIC
-        // ==================================
-
         ar: {
-
-            siteName:
-                "التفسير العلمي للقرآن",
-
+            siteName: "التفسير العلمي للقرآن",
             home: "الرئيسية",
             explore: "استكشف",
             games: "الألعاب",
             about: "من نحن",
 
-            welcome:
-                "مرحبًا بكم في التفسير العلمي للقرآن",
+            heroTitle: "مرحبًا بكم في التفسير العلمي للقرآن",
 
-            heroDescription:
-                "استكشف العلاقة بين القرآن الكريم والعلم الحديث من خلال التعلم التفاعلي.",
+            heroDesc: "استكشف العلاقة بين القرآن الكريم وعجائب العالم الطبيعي من خلال المعرفة والتدبر والاكتشاف.",
 
-            startLearning: "ابدأ التعلم",
-
-            visionMission: "رؤيتنا ورسالتنا",
+            start: "ابدأ التعلم ←",
 
             vision: "رؤيتنا",
 
-            visionDescription:
-                "تعزيز فهم العلاقة بين تعاليم القرآن الكريم والمعرفة العلمية.",
+            visionText: "إلهام الناس لتقدير القرآن الكريم بوصفه مصدرًا للهداية والتدبر والمعرفة بعجائب الخلق.",
 
             mission: "رسالتنا",
 
-            missionDescription:
-                "توفير مصادر تعليمية سهلة الوصول وتفاعلية وجذابة لتعلم التفسير العلمي للقرآن.",
+            missionText: "توفير منصة تعليمية جذابة تربط بين الآيات القرآنية والتفسيرات الموثوقة والمعرفة العلمية.",
 
-            exploreChapters: "استكشف ١٥ فصلًا",
+            exploreTitle: "استكشف ١٥ فصلًا",
+            explorePageTitle: "استكشف فصولنا",
 
-            chapterDescription:
-                "اكتشف آيات القرآن الكريم وتفسيراتها العلمية.",
+            gamesTitle: "الألعاب التفاعلية",
 
-            chapter: "الفصل",
-            chapters: "الفصول",
+            quiz: "تحدي الاختبار",
+            quizDesc: "اختبر معرفتك من خلال أسئلة ممتعة.",
 
-            readMore: "اقرأ المزيد",
-            readAgain: "اقرأ مرة أخرى",
-            viewAll: "عرض جميع الفصول",
+            memory: "لغز الذاكرة",
+            memoryDesc: "طابق المفاهيم المرتبطة وحسّن ذاكرتك.",
 
-            previous: "الفصل السابق",
-            next: "الفصل التالي",
-            backToExplore: "العودة إلى قائمة الفصول",
-            backToTop: "العودة إلى الأعلى",
+            wordsearch: "البحث عن الكلمات",
+            wordDesc: "ابحث عن المصطلحات العلمية والقرآنية المخفية.",
 
-            gameShowcase: "الألعاب التعليمية",
+            fill: "املأ الفراغات",
+            fillDesc: "أكمل الجمل لاختبار فهمك.",
 
-            gameDescription:
-                "عزز فهمك من خلال الألعاب التعليمية التفاعلية.",
+            playNow: "العب الآن ←",
 
-            quizChallenge: "تحدي الاختبار",
-            memoryPuzzle: "لغز الذاكرة",
-            wordSearch: "البحث عن الكلمات",
-            fillBlanks: "املأ الفراغات",
+            footerText: "استكشف وتدبر واكتشف عجائب الخلق.",
 
-            playNow: "العب الآن",
+            copyright: "© 2026 التفسير العلمي للقرآن. جميع الحقوق محفوظة.",
 
-            comingSoon: "قريبًا",
-
-            learningMedia: "وسائط التعلم",
-            quranRecitation: "تلاوة القرآن",
-            educationalVideo: "الفيديو التعليمي",
-
-            readingProgress: "تقدم القراءة",
-            tableOfContents: "جدول المحتويات",
-
-            learningProgress: "تقدم التعلم الخاص بي",
-            completed: "مكتمل",
-            remaining: "متبقي",
-
-            continueLearning: "متابعة التعلم",
-            resetProgress: "إعادة ضبط التقدم",
-
-            markCompleted: "تحديد كمكتمل",
-
-            search: "البحث عن الفصول",
-
-            searchPlaceholder:
-                "ابحث حسب الفصل أو الموضوع أو السورة...",
-
-            quickLinks: "روابط سريعة",
-            contactUs: "اتصل بنا",
-
-            rights:
-                "جميع الحقوق محفوظة."
-
+            language: "لغة الموقع"
         }
-
     };
 
-    // ==================================
-    // GET SAVED LANGUAGE
-    // ==================================
+    // GET CURRENT LANGUAGE
 
     function getLanguage() {
 
-        const lang =
-            localStorage.getItem('selectedLanguage')
-            || 'en';
+        const lang = localStorage.getItem(
+            'selectedLanguage'
+        ) || 'en';
 
-        return translations[lang] ? lang : 'en';
-
+        return languageData[lang] ? lang : 'en';
     }
 
-    // ==================================
-    // APPLY WEBSITE TRANSLATION
-    // ==================================
+    // UPDATE TEXT SAFELY
 
-    function applyLanguage(lang) {
+    function setText(element, value) {
 
-        if (!translations[lang]) {
-            lang = 'en';
+        if (element && element.textContent !== value) {
+            element.textContent = value;
+        }
+    }
+
+    // TRANSLATE HERO WITHOUT LOSING DESIGN
+
+    function translateHero(lang) {
+
+        const hero = document.querySelector(
+            '.hero h1'
+        );
+
+        if (!hero) return;
+
+        const titles = {
+
+            en: 'Welcome to <br><span>Scientific Quranic</span><br>Exegesis',
+
+            bm: 'Selamat Datang ke <br><span>Tafsir Saintifik</span><br>al-Quran',
+
+            ar: 'مرحبًا بكم في <br><span>التفسير العلمي</span><br>للقرآن'
+        };
+
+        if (hero.innerHTML !== titles[lang]) {
+            hero.innerHTML = titles[lang];
+        }
+    }
+
+    // TRANSLATE NAVIGATION
+
+    function translateNavbar(t) {
+
+        const navKeys = {
+
+            'index.html': 'home',
+            'explore.html': 'explore',
+            'games.html': 'games',
+            'about.html': 'about'
+        };
+
+        document.querySelectorAll(
+            '.navbar nav a'
+        ).forEach(link => {
+
+            const href = link.getAttribute('href');
+            const key = navKeys[href];
+
+            if (key) {
+                setText(link, t[key]);
+            }
+        });
+
+        const logo = document.querySelector(
+            '.navbar .logo'
+        );
+
+        if (logo) {
+
+            let logoText = logo.querySelector(
+                '.global-logo-text'
+            );
+
+            if (!logoText) {
+
+                logoText = document.createElement('span');
+
+                logoText.className = 'global-logo-text';
+
+                const icon = logo.querySelector(
+                    '.logo-icon'
+                );
+
+                if (icon) {
+                    logo.replaceChildren(icon, logoText);
+                } else {
+                    logo.replaceChildren(logoText);
+                }
+            }
+
+            setText(logoText, t.siteName);
+        }
+    }
+
+    // TRANSLATE FOOTER
+
+    function translateFooter(t) {
+
+        const footerLogo = document.querySelector(
+            '.footer-logo'
+        );
+
+        if (footerLogo) {
+
+            let name = footerLogo.querySelector(
+                '.global-footer-name'
+            );
+
+            if (!name) {
+
+                name = document.createElement('span');
+
+                name.className = 'global-footer-name';
+
+                const icon = footerLogo.querySelector('span');
+
+                if (icon) {
+                    footerLogo.replaceChildren(icon, name);
+                } else {
+                    footerLogo.replaceChildren(name);
+                }
+            }
+
+            setText(name, t.siteName);
         }
 
-        const t = translations[lang];
+        setText(
+            document.querySelector('.copyright'),
+            t.copyright
+        );
+
+        const footer = document.querySelector('.footer');
+
+        if (footer && footer.children.length === 0) {
+            setText(footer, t.siteName);
+        }
+    }
+
+    // APPLY LANGUAGE TO WEBSITE
+
+    function applyGlobalLanguage() {
+
+        const lang = getLanguage();
+
+        const t = languageData[lang];
+
+        const isArabic = lang === 'ar';
 
         document.documentElement.lang =
             lang === 'bm' ? 'ms' : lang;
 
         document.documentElement.dir =
-            lang === 'ar' ? 'rtl' : 'ltr';
+            isArabic ? 'rtl' : 'ltr';
 
-        // Translate text
+        document.body.classList.toggle(
+            'rtl', isArabic
+        );
+
+        // TRANSLATE STATIC TEXT
 
         document.querySelectorAll(
             '[data-i18n]'
@@ -329,57 +316,45 @@
 
             const key = element.dataset.i18n;
 
+            // Keep hero design and chapter content
+
             if (
-                t[key] !== undefined &&
-                element.textContent !== t[key]
+                key === 'heroTitle' ||
+                element.closest('.source-notes')
             ) {
-
-                element.textContent = t[key];
-
+                return;
             }
-
-        });
-
-        // Translate input placeholders
-
-        document.querySelectorAll(
-            '[data-i18n-placeholder]'
-        ).forEach(element => {
-
-            const key =
-                element.dataset.i18nPlaceholder;
 
             if (t[key] !== undefined) {
-
-                element.placeholder = t[key];
-
+                setText(element, t[key]);
             }
-
         });
 
-        // Translate accessibility labels
+        translateHero(lang);
 
-        document.querySelectorAll(
-            '[data-i18n-aria]'
-        ).forEach(element => {
+        translateNavbar(t);
 
-            const key = element.dataset.i18nAria;
+        translateFooter(t);
 
-            if (t[key] !== undefined) {
+        // EXPLORE PAGE TITLE
 
-                element.setAttribute(
-                    'aria-label', t[key]
-                );
+        const pageTitle = document.getElementById(
+            'pageTitle'
+        );
 
-            }
+        const chapter = new URLSearchParams(
+            window.location.search
+        ).get('chapter');
 
-        });
+        if (pageTitle && !chapter) {
 
-        // Update browser page title
+            setText(
+                pageTitle,
+                t.explorePageTitle
+            );
+        }
 
-        document.title = t.siteName;
-
-        // Synchronize language selector
+        // UPDATE LANGUAGE SELECTOR
 
         const selector = document.getElementById(
             'languageSelect'
@@ -389,23 +364,27 @@
 
             selector.value = lang;
 
+            selector.setAttribute(
+                'aria-label', t.language
+            );
         }
 
+        // WEBSITE TITLE
+
+        document.title = t.siteName;
     }
 
-    // ==================================
-    // INITIALIZE LANGUAGE SYSTEM
-    // ==================================
+    // INITIALIZE
 
-    function initializeLanguage() {
+    function initialize() {
 
         const selector = document.getElementById(
             'languageSelect'
         );
 
-        applyLanguage(getLanguage());
-
         if (selector) {
+
+            selector.value = getLanguage();
 
             selector.addEventListener(
                 'change',
@@ -413,70 +392,45 @@
 
                     const lang = selector.value;
 
-                    if (!translations[lang]) {
-                        return;
-                    }
+                    if (!languageData[lang]) return;
 
                     localStorage.setItem(
-                        'selectedLanguage',
-                        lang
+                        'selectedLanguage', lang
                     );
 
-                    applyLanguage(lang);
+                    // Reload so all existing modules
+                    // use the same selected language.
 
+                    window.location.reload();
                 },
                 true
             );
-
         }
 
-        // Translate newly generated content
+        applyGlobalLanguage();
+
+        // Translate content added by existing scripts.
 
         const observer = new MutationObserver(
-            function () {
-
-                applyLanguage(getLanguage());
-
-            }
+            applyGlobalLanguage
         );
 
         observer.observe(document.body, {
-
             childList: true,
             subtree: true
-
         });
-
-        // Synchronize language across browser tabs
-
-        window.addEventListener(
-            'storage',
-            function (event) {
-
-                if (event.key === 'selectedLanguage') {
-
-                    applyLanguage(getLanguage());
-
-                    // Reload to update chapter modules too
-                    window.location.reload();
-
-                }
-
-            }
-        );
-
     }
 
     if (document.readyState === 'loading') {
 
         document.addEventListener(
             'DOMContentLoaded',
-            initializeLanguage
+            initialize
         );
 
     } else {
 
-        initializeLanguage();
+        initialize();
 
     }
 
