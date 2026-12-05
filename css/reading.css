@@ -172,3 +172,103 @@ html {
         transition: none;
     }
 }
+
+
+/* ======================================
+   FIXED READING PROGRESS
+====================================== */
+
+/* Keep navbar visible */
+
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 9998;
+}
+
+/* Fixed reading progress label */
+
+.source-notes .reading-progress-label {
+    position: fixed;
+    top: var(--navbar-height, 80px);
+    left: 0;
+    right: 0;
+    width: 100%;
+    box-sizing: border-box;
+
+    margin: 0;
+    padding: 12px 5% 16px;
+
+    background: #f1f7f6;
+    color: #101d35;
+
+    border: none;
+    border-radius: 0;
+    border-bottom: 1px solid #dce9e7;
+
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+
+    z-index: 9997;
+}
+
+/* Progress percentage */
+
+.reading-percentage {
+    color: #176b67;
+    font-size: 16px;
+    font-weight: 700;
+}
+
+/* Move progress bar below label */
+
+.reading-progress-container {
+    position: fixed;
+    top: calc(
+        var(--navbar-height, 80px) +
+        var(--progress-label-height, 50px)
+    );
+
+    left: 0;
+    width: 100%;
+    height: 5px;
+    background: #dce9e7;
+    z-index: 9997;
+}
+
+.reading-progress-bar {
+    height: 100%;
+    background: linear-gradient(
+        90deg,
+        #176b67,
+        #d6b76a
+    );
+
+    transition: width 0.15s ease;
+}
+
+/* Prevent content from being covered */
+
+.source-notes {
+    padding-top: calc(
+        var(--progress-label-height, 50px)
+        + 15px
+    );
+}
+
+/* Mobile responsive */
+
+@media (max-width: 768px) {
+
+    .source-notes .reading-progress-label {
+        padding: 10px 16px 14px;
+        font-size: 13px;
+    }
+
+    .reading-percentage {
+        font-size: 14px;
+    }
+
+    .reading-progress-container {
+        height: 4px;
+    }
+}
