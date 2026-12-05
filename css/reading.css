@@ -272,3 +272,20 @@ html {
         height: 4px;
     }
 }
+
+/* =================================
+   REMOVE READING PROGRESS
+================================== */
+
+.reading-progress-container,
+.reading-progress-bar,
+.reading-progress-label,
+.reading-percentage {
+    display: none !important;
+}
+
+/* REMOVE EXTRA SPACE */
+
+.source-notes {
+    padding-top: 30px !important;
+}
