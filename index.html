@@ -2,184 +2,596 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Explore Scientific Quranic Exegesis through 15 educational chapters.">
 
     <title>Scientific Quranic Exegesis</title>
 
-    <link rel="stylesheet" href="css/style.css">
-    <link rel="stylesheet" href="css/language.css?v=1">
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@400;600;700&family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap"
+          rel="stylesheet">
 
-    <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/home.css?v=1">
+
+    <script>
+        const savedLang =
+            localStorage.getItem("selectedLanguage") || "en";
+
+        document.documentElement.lang =
+            savedLang === "bm" ? "ms" : savedLang;
+
+        document.documentElement.dir =
+            savedLang === "ar" ? "rtl" : "ltr";
+    </script>
+
 </head>
 
-<body>
+<body class="homepage">
 
-<!-- NAVIGATION -->
+<!-- =================================
+     NAVIGATION
+================================== -->
+
 <header class="navbar">
+
     <a href="index.html" class="logo">
+
         <span class="logo-icon">۞</span>
-        <span>Scientific Quranic<br>Exegesis</span>
+
+        <span data-home="siteName">
+            Scientific Quranic Exegesis
+        </span>
+
     </a>
 
-    <nav>
-        <a href="index.html" class="active" data-i18n="home">Home</a>
-        <a href="explore.html" data-i18n="explore">Explore</a>
-        <a href="games.html" data-i18n="games">Games</a>
-        <a href="about.html" data-i18n="about">About Us</a>
+    <nav id="mainNav">
+
+        <a href="index.html"
+           class="active"
+           data-home="home">
+            Home
+        </a>
+
+        <a href="explore.html"
+           data-home="explore">
+            Explore
+        </a>
+
+        <a href="#games"
+           data-home="games">
+            Games
+        </a>
+
+        <a href="#purpose"
+           data-home="about">
+            About Us
+        </a>
+
     </nav>
-   
-    <select id="languageSelect">
-        <option value="en">English</option>
-        <option value="bm">Bahasa Malaysia</option>
-        <option value="ar">العربية</option>
-    </select>
+
+    <div class="nav-actions">
+
+        <select id="languageSelect"
+                aria-label="Website language">
+
+            <option value="en">English</option>
+            <option value="bm">Melayu</option>
+            <option value="ar">العربية</option>
+
+        </select>
+
+        <button id="menuToggle"
+                class="menu-toggle"
+                aria-label="Menu"
+                aria-controls="mainNav"
+                aria-expanded="false">
+
+            ☰
+
+        </button>
+
+    </div>
 
 </header>
 
-<!-- HERO SECTION -->
+<main>
+
+<!-- =================================
+     HERO SECTION
+================================== -->
+
 <section class="hero">
 
-    <div class="hero-content">
+    <div class="hero-stars"></div>
 
-        <h1 data-i18n="heroTitle">
-            Welcome to <br>
-            <span>Scientific Quranic</span><br>
-            Exegesis
-        </h1>
+    <div class="hero-inner">
 
-        <p class="hero-description" data-i18n="heroDesc">
-            Explore the connection between the Quran and
-            the wonders of the natural world through knowledge,
-            reflection and discovery.
-        </p>
+        <div class="hero-content">
 
-        <a href="explore.html" class="primary-button" data-i18n="start">
-            Start Learning →
-        </a>
+            <div class="hero-badge"
+                 data-home="heroBadge">
 
-        <p class="arabic-quote">
-            أَفَلَا يَتَدَبَّرُونَ الْقُرْآنَ
-        </p>
+                KNOWLEDGE · FAITH · DISCOVERY
 
-    </div>
+            </div>
 
-    <div class="hero-decoration">
-        <div class="circle circle-one"></div>
-        <div class="circle circle-two"></div>
-        <div class="hero-symbol">۞</div>
-        <p>اقْرَأْ وَتَفَكَّرْ</p>
-    </div>
+            <h1>
 
-</section>
+                <span data-home="heroTitle">
+                    Discover the Wonders
+                </span>
 
-<!-- VISION & MISSION -->
-<section class="vision-section">
+                <span class="gold-text"
+                      data-home="heroHighlight">
 
-    <div class="vision-grid">
+                    of the Quran Through Science
 
-        <div class="info-card">
-            <span class="card-icon">✧</span>
-            <h3 data-i18n="vision">Our Vision</h3>
-            <p data-i18n="visionText">
-                To inspire people to appreciate the Quran
-                as a source of guidance, reflection and knowledge
-                about the wonders of creation.
+                </span>
+
+            </h1>
+
+            <p class="hero-description"
+               data-home="heroDesc">
+
+                Explore the relationship between
+                divine revelation and the wonders
+                of the natural world.
+
             </p>
+
+            <div class="hero-buttons">
+
+                <a href="explore.html"
+                   class="button button-gold">
+
+                    <span data-home="start">
+                        Start Learning
+                    </span>
+
+                    <span class="arrow">→</span>
+
+                </a>
+
+                <a href="#chapters"
+                   class="button button-outline"
+                   data-home="browse">
+
+                    Explore Chapters
+
+                </a>
+
+            </div>
+
+            <div class="hero-verse">
+
+                <p lang="ar" dir="rtl">
+                    أَفَلَا يَتَدَبَّرُونَ الْقُرْآنَ
+                </p>
+
+                <span data-home="verseTranslation">
+                    Do they not reflect upon the Quran?
+                </span>
+
+                <small data-home="verseReference">
+                    Surah An-Nisa' 4:82 (excerpt)
+                </small>
+
+            </div>
+
         </div>
 
-        <div class="info-card">
-            <span class="card-icon">✦</span>
-            <h3 data-i18n="mission">Our Mission</h3>
-            <p data-i18n="missionText">
-                To provide an engaging educational platform
-                that connects Quranic verses, authentic
-                interpretations and scientific knowledge.
-            </p>
+        <!-- Animated Islamic Astronomy Decoration -->
+
+        <div class="hero-visual" aria-hidden="true">
+
+            <div class="orbit orbit-one"></div>
+            <div class="orbit orbit-two"></div>
+            <div class="orbit orbit-three"></div>
+
+            <div class="planet">
+
+                <div class="planet-symbol">۞</div>
+
+                <p lang="ar" dir="rtl">
+                    اقْرَأْ وَتَفَكَّرْ
+                </p>
+
+            </div>
+
+            <span class="orbit-star star-one">✦</span>
+            <span class="orbit-star star-two">✧</span>
+            <span class="orbit-star star-three">✦</span>
+
         </div>
 
     </div>
-</section>
 
-<!-- CHAPTERS -->
-<section class="chapters-section" id="chapters">
-    <div class="section-heading">
-        <h2 data-i18n="exploreTitle">Explore 15 Chapters</h2>
-    </div>
+    <!-- STATISTICS -->
 
-    <div class="chapter-grid" id="chapterGrid">
-        <!-- 15 chapters will appear here automatically -->
-    </div>
-</section>
+    <div class="statistics">
 
-<!-- GAMES SHOWCASE -->
-<section class="games-section">
+        <div class="stat-item">
 
-    <div class="section-heading">
-        <h2 data-i18n="gamesTitle">Interactive Games</h2>
-    </div>
+            <strong>15</strong>
 
-    <div class="games-grid">
+            <span data-home="statChapters">
+                Learning Chapters
+            </span>
 
-        <a href="games.html#quiz" class="game-card">
-            <div class="game-icon">✧</div>
-            <h3 data-i18n="quiz">Quiz Challenge</h3>
-            <p data-i18n="quizDesc">
-                Test your knowledge with exciting questions.
-            </p>
-            <span data-i18n="playNow">Play Now →</span>
-        </a>
+        </div>
 
-        <a href="games.html#memory" class="game-card">
-            <div class="game-icon">❖</div>
-            <h3 data-i18n="memory">Memory Puzzle</h3>
-            <p data-i18n="memoryDesc">
-                Match related concepts and improve your memory.
-            </p>
-            <span data-i18n="playNow">Play Now →</span>
-        </a>
+        <div class="stat-item">
 
-        <a href="games.html#wordsearch" class="game-card">
-            <div class="game-icon">⌕</div>
-            <h3 data-i18n="wordsearch">Word Search</h3>
-            <p data-i18n="wordDesc">
-                Find hidden scientific and Quranic terms.
-            </p>
-            <span data-i18n="playNow">Play Now →</span>
-        </a>
+            <strong>3</strong>
 
-        <a href="games.html#fillblank" class="game-card">
-            <div class="game-icon">✎</div>
-            <h3 data-i18n="fill">Fill in the Blanks</h3>
-            <p data-i18n="fillDesc">
-                Complete sentences to test your understanding.
-            </p>
-            <span data-i18n="playNow">Play Now →</span>
-        </a>
+            <span data-home="statLanguages">
+                Languages
+            </span>
+
+        </div>
+
+        <div class="stat-item">
+
+            <strong>4</strong>
+
+            <span data-home="statGames">
+                Planned Learning Games
+            </span>
+
+        </div>
 
     </div>
 
 </section>
 
-<!-- FOOTER -->
+<!-- =================================
+     VISION & MISSION
+================================== -->
+
+<section class="purpose-section section-space"
+         id="purpose">
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <span class="eyebrow"
+                  data-home="purposeLabel">
+
+                OUR PURPOSE
+
+            </span>
+
+            <h2 data-home="purposeTitle">
+                Bridging Revelation & Knowledge
+            </h2>
+
+            <p data-home="purposeDesc">
+
+                Discover the beauty of Quranic
+                reflection and scientific learning.
+
+            </p>
+
+        </div>
+
+        <div class="purpose-grid">
+
+            <article class="purpose-card">
+
+                <div class="purpose-icon">✧</div>
+
+                <h3 data-home="vision">
+                    Our Vision
+                </h3>
+
+                <p data-home="visionText">
+
+                    To inspire people to appreciate
+                    the Quran as a source of guidance,
+                    reflection and knowledge about
+                    the wonders of creation.
+
+                </p>
+
+            </article>
+
+            <article class="purpose-card">
+
+                <div class="purpose-icon">◎</div>
+
+                <h3 data-home="mission">
+                    Our Mission
+                </h3>
+
+                <p data-home="missionText">
+
+                    To provide an engaging educational
+                    platform that connects Quranic
+                    verses, authentic interpretations
+                    and scientific knowledge.
+
+                </p>
+
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- =================================
+     ALL 15 CHAPTERS
+================================== -->
+
+<section class="chapters-section section-space"
+         id="chapters">
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <span class="eyebrow"
+                  data-home="chapterLabel">
+
+                YOUR LEARNING JOURNEY
+
+            </span>
+
+            <h2 data-home="chapterTitle">
+                Explore 15 Chapters
+            </h2>
+
+            <p data-home="chapterDesc">
+
+                Discover Quranic verses and explore
+                the fascinating world of science.
+
+            </p>
+
+        </div>
+
+        <div class="home-chapter-grid"
+             id="homeChapterGrid">
+
+            <!-- Generated by home.js -->
+
+        </div>
+
+        <div class="section-action">
+
+            <a href="explore.html"
+               class="button button-navy">
+
+                <span data-home="viewAll">
+                    View All Chapters
+                </span>
+
+                <span class="arrow">→</span>
+
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- =================================
+     GAMES SHOWCASE
+================================== -->
+
+<section class="games-section section-space"
+         id="games">
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <span class="eyebrow"
+                  data-home="gameLabel">
+
+                LEARN THROUGH PLAY
+
+            </span>
+
+            <h2 data-home="gameTitle">
+                Make Learning More Fun
+            </h2>
+
+            <p data-home="gameDesc">
+
+                Reinforce your knowledge through
+                interactive educational games.
+
+            </p>
+
+        </div>
+
+        <div class="games-grid">
+
+            <article class="game-card">
+
+                <div class="game-icon quiz-icon">🧠</div>
+
+                <h3 data-home="quiz">
+                    Quiz Challenge
+                </h3>
+
+                <p data-home="quizDesc">
+                    Test your knowledge with exciting questions.
+                </p>
+
+                <span class="coming-soon"
+                      data-home="comingSoon">
+                    Coming Soon
+                </span>
+
+            </article>
+
+            <article class="game-card">
+
+                <div class="game-icon memory-icon">🧩</div>
+
+                <h3 data-home="memory">
+                    Memory Puzzle
+                </h3>
+
+                <p data-home="memoryDesc">
+                    Match related concepts and improve your memory.
+                </p>
+
+                <span class="coming-soon"
+                      data-home="comingSoon">
+                    Coming Soon
+                </span>
+
+            </article>
+
+            <article class="game-card">
+
+                <div class="game-icon word-icon">🔍</div>
+
+                <h3 data-home="word">
+                    Word Search
+                </h3>
+
+                <p data-home="wordDesc">
+                    Find hidden scientific and Quranic terms.
+                </p>
+
+                <span class="coming-soon"
+                      data-home="comingSoon">
+                    Coming Soon
+                </span>
+
+            </article>
+
+            <article class="game-card">
+
+                <div class="game-icon fill-icon">✏️</div>
+
+                <h3 data-home="fill">
+                    Fill in the Blanks
+                </h3>
+
+                <p data-home="fillDesc">
+                    Complete sentences to test your understanding.
+                </p>
+
+                <span class="coming-soon"
+                      data-home="comingSoon">
+                    Coming Soon
+                </span>
+
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- =================================
+     CALL TO ACTION
+================================== -->
+
+<section class="cta-section section-space">
+
+    <div class="container">
+
+        <div class="cta-symbol">۞</div>
+
+        <h2 data-home="ctaTitle">
+            Begin Your Journey of Discovery
+        </h2>
+
+        <p data-home="ctaDesc">
+
+            Learn, reflect and appreciate
+            the wonders of Allah's creation.
+
+        </p>
+
+        <a href="explore.html"
+           class="button button-teal">
+
+            <span data-home="ctaButton">
+                Start Exploring
+            </span>
+
+            <span class="arrow">→</span>
+
+        </a>
+
+    </div>
+
+</section>
+
+</main>
+
+<!-- =================================
+     FOOTER
+================================== -->
+
 <footer class="footer">
 
-    <div class="footer-logo">
-        <span>۞</span>
-        Scientific Quranic Exegesis
-    </div>
+    <div class="footer-symbol">۞</div>
 
-    <p data-i18n="footerText">
-        Explore, reflect and discover the wonders of creation.
+    <h3 data-home="siteName">
+        Scientific Quranic Exegesis
+    </h3>
+
+    <p data-home="footerText">
+        Knowledge · Reflection · Discovery
     </p>
 
-    <p class="copyright">
-        © 2026 Scientific Quranic Exegesis. All Rights Reserved.
+    <div class="footer-links">
+
+        <a href="index.html"
+           data-home="home">Home</a>
+
+        <a href="explore.html"
+           data-home="explore">Explore</a>
+
+        <a href="#games"
+           data-home="games">Games</a>
+
+        <a href="#purpose"
+           data-home="about">About Us</a>
+
+    </div>
+
+    <div class="footer-divider"></div>
+
+    <p class="copyright"
+       data-home="copyright">
+
+        © 2026 Scientific Quranic Exegesis.
+        All Rights Reserved.
+
     </p>
 
 </footer>
 
-<script src="js/main.js"></script>
-<script src="js/language.js?v=1"></script>
+<!-- BACK TO TOP -->
+
+<button id="homeBackTop"
+        class="back-top"
+        aria-label="Back to top"
+        hidden>
+
+    ↑
+
+</button>
+
+<!-- JAVASCRIPT -->
+
+<script src="js/home.js?v=1"></script>
 
 </body>
 </html>
