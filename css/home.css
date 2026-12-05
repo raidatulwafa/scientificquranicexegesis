@@ -1261,3 +1261,33 @@ html[lang="ar"] .hero h1 {
     }
 
 }
+
+/* UPDATED HERO SECTION */
+
+.hero-inner {
+    min-height: 480px;
+    padding: 60px 0;
+}
+
+.hero-description {
+    margin-bottom: 30px;
+}
+
+@media (max-width: 850px) {
+
+    .hero-inner {
+        min-height: auto;
+        padding: 50px 0;
+        gap: 30px;
+    }
+
+}
+
+@media (max-width: 520px) {
+
+    .hero-inner {
+        padding: 40px 0;
+        gap: 25px;
+    }
+
+}
