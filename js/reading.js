@@ -1,4 +1,3 @@
-
 (function () {
 
     'use strict';
@@ -289,16 +288,45 @@
             return;
         }
 
-        const navbar = document.querySelector('.navbar');
+        
+const navbar = document.querySelector('.navbar');
 
-        const offset = navbar
-            ? Math.max(80, navbar.offsetHeight + 20)
-            : 100;
+const progressLabel = document.querySelector(
+    '.reading-progress-label'
+);
 
-        document.documentElement.style.setProperty(
-            '--reading-offset',
-            offset + 'px'
-        );
+const navbarHeight = navbar
+    ? navbar.offsetHeight
+    : 0;
+
+const progressHeight = progressLabel
+    ? progressLabel.offsetHeight
+    : 50;
+
+const offset =
+    navbarHeight + progressHeight + 25;
+
+// Detect navbar height automatically
+
+document.documentElement.style.setProperty(
+    '--navbar-height',
+    navbarHeight + 'px'
+);
+
+// Detect reading progress label height
+
+document.documentElement.style.setProperty(
+    '--progress-label-height',
+    progressHeight + 'px'
+);
+
+// Prevent headings from being hidden
+// when clicking Table of Contents
+
+document.documentElement.style.setProperty(
+    '--reading-offset',
+    offset + 'px'
+);
 
         const rect =
             currentArticle.getBoundingClientRect();
