@@ -1,0 +1,92 @@
+
+/* =====================================
+   GLOBAL LANGUAGE SYSTEM
+===================================== */
+
+html[lang="en"],
+html[lang="ms"] {
+    direction: ltr;
+}
+
+html[lang="ar"] {
+    direction: rtl;
+}
+
+html[lang="ar"] body {
+    font-family: 'Cairo', 'Amiri', Arial, sans-serif;
+}
+
+/* ARABIC NAVIGATION */
+
+html[lang="ar"] .navbar {
+    direction: rtl;
+}
+
+html[lang="ar"] .navbar nav {
+    direction: rtl;
+}
+
+/* ARABIC CONTENT */
+
+html[lang="ar"] .source-notes {
+    text-align: right;
+    line-height: 2;
+}
+
+html[lang="ar"] .source-notes h1,
+html[lang="ar"] .source-notes h2,
+html[lang="ar"] .source-notes h3,
+html[lang="ar"] .source-notes h4 {
+    line-height: 1.8;
+}
+
+/* KEEP CENTERED SECTIONS */
+
+html[lang="ar"] .hero,
+html[lang="ar"] .hero-content,
+html[lang="ar"] .chapter-completion-box {
+    text-align: center;
+}
+
+/* QURANIC VERSES */
+
+.quran-verse,
+.verse-content {
+    direction: rtl;
+    font-family: 'Amiri', serif;
+}
+
+/* LANGUAGE SELECTOR */
+
+#languageSelect {
+    direction: ltr;
+    font-family: 'Inter', 'Cairo', sans-serif;
+    cursor: pointer;
+}
+
+/* KEEP MEDIA CONTROLS CONSISTENT */
+
+audio,
+video {
+    direction: ltr;
+}
+
+/* ARABIC TABLES */
+
+html[lang="ar"] table {
+    direction: rtl;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+
+    html[lang="ar"] .source-notes {
+        line-height: 1.9;
+    }
+
+    html[lang="ar"] .navbar {
+        direction: rtl;
+    }
+
+}
