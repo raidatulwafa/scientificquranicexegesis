@@ -343,3 +343,44 @@ html[lang="ar"] .modern-chapter .notes-verse {
     }
 
 }
+
+/* HIDE VIDEO UNTIL READY */
+
+.modern-chapter .video-panel {
+    display: none !important;
+}
+
+/* HIDE EMPTY MEDIA IN CHAPTER 1 */
+
+.modern-chapter .learning-media:not(
+    :has(.quran-audio-box)
+) {
+    display: none !important;
+}
+
+/* HIDE EXTRA MEDIA TITLE */
+
+.modern-chapter .chapter-inline-audio > h2 {
+    display: none;
+}
+
+/* HIDE ORIGINAL DOCUMENT NAME */
+
+.modern-chapter .notes-source {
+    display: none !important;
+}
+
+/* AUDIO PANEL DESIGN */
+
+.modern-chapter .quran-audio-box {
+    background: #eaf4f1 !important;
+    color: #101d35 !important;
+    border: none !important;
+    box-shadow: none !important;
+    padding: 15px !important;
+}
+
+.modern-chapter .quran-audio-box h3,
+.modern-chapter .quran-audio-box p {
+    color: #176b67 !important;
+}
