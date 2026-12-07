@@ -19,9 +19,9 @@
 
             heroBadge: "KNOWLEDGE · FAITH · DISCOVERY",
 
-            heroTitle: "Discover the Wonders",
-
-            heroHighlight: "of the Quran Through Science",
+            heroTitle: "Welcome to",
+            
+            heroHighlight: "Scientific Quranic Exegesis",
 
             heroDesc: "Explore the relationship between divine revelation and the wonders of the natural world.",
 
@@ -115,9 +115,9 @@
 
             heroBadge: "ILMU · IMAN · PENEMUAN",
 
-            heroTitle: "Terokai Keajaiban",
-
-            heroHighlight: "al-Quran Melalui Sains",
+            heroTitle: "Selamat Datang ke",
+            
+            heroHighlight: "Tafsir Saintifik al-Quran",
 
             heroDesc: "Terokai hubungan antara wahyu Ilahi dengan keajaiban alam semula jadi.",
 
@@ -217,9 +217,9 @@
 
             heroBadge: "العلم · الإيمان · الاكتشاف",
 
-            heroTitle: "اكتشف عجائب القرآن",
-
-            heroHighlight: "من خلال العلم",
+            heroTitle: "مرحبًا بكم في",
+            
+            heroHighlight: "التفسير العلمي للقرآن",
 
             heroDesc: "استكشف العلاقة بين الوحي الإلهي وعجائب العالم الطبيعي.",
 
