@@ -318,3 +318,111 @@
     }
 
 })();
+
+// =========================================
+// MOVE TABLE OF CONTENTS BELOW CHAPTER IMAGE
+// =========================================
+
+(function () {
+
+    "use strict";
+
+    function rearrangeChapter() {
+
+        const article = document.querySelector(
+            "#chapterNotes .source-notes"
+        );
+
+        if (!article) return;
+
+        // Find chapter image
+
+        const image = article.querySelector(
+            ".chapter-banner-image, " +
+            ".chapter-cover img, " +
+            ".chapter-banner img, " +
+            "img.chapter-cover, " +
+            "img.chapter-banner"
+        );
+
+        // Find Table of Contents
+
+        const toc = article.querySelector(
+            ".interactive-toc"
+        ) || article.querySelector(
+            ".chapter-toc, " +
+            ".toc-box, " +
+            ".table-of-contents, " +
+            ".notes-toc"
+        );
+
+        if (!image || !toc) return;
+
+        // Find the main image container
+
+        let imageContainer = image;
+
+        while (
+            imageContainer.parentElement &&
+            imageContainer.parentElement !== article
+        ) {
+
+            imageContainer =
+                imageContainer.parentElement;
+
+        }
+
+        if (
+            imageContainer.parentElement !== article ||
+            imageContainer.contains(toc)
+        ) return;
+
+        // Move Table of Contents below image
+
+        if (
+            imageContainer.nextElementSibling !== toc
+        ) {
+
+            imageContainer.after(toc);
+
+        }
+
+    }
+
+    function initialize() {
+
+        const root = document.getElementById(
+            "chapterNotes"
+        );
+
+        if (!root) return;
+
+        rearrangeChapter();
+
+        const observer = new MutationObserver(
+            rearrangeChapter
+        );
+
+        observer.observe(root, {
+
+            childList: true,
+            subtree: true
+
+        });
+
+    }
+
+    if (document.readyState === "loading") {
+
+        document.addEventListener(
+            "DOMContentLoaded",
+            initialize
+        );
+
+    } else {
+
+        initialize();
+
+    }
+
+})();
