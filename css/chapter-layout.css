@@ -467,3 +467,96 @@ html[lang="ar"] .modern-chapter .notes-verse {
     line-height: 1.6 !important;
     padding: 8px 12px !important;
 }
+
+
+/* =========================================
+   COMPACT QURAN RECITATION
+========================================= */
+
+/* Main audio container */
+
+.modern-chapter .learning-media,
+.modern-chapter .chapter-inline-audio {
+    padding: 15px !important;
+    margin: 15px 0 25px !important;
+    min-height: 0 !important;
+    height: auto !important;
+    gap: 10px !important;
+    border-radius: 12px !important;
+}
+
+/* Audio box */
+
+.modern-chapter .quran-audio-box {
+    padding: 5px !important;
+    margin: 0 !important;
+    min-height: 0 !important;
+    height: auto !important;
+    gap: 8px !important;
+}
+
+/* Quran Recitation title */
+
+.modern-chapter .learning-media h2,
+.modern-chapter .learning-media h3 {
+    font-size: 19px !important;
+    line-height: 1.4 !important;
+    margin: 0 0 10px !important;
+    padding: 0 !important;
+}
+
+/* Surah name */
+
+.modern-chapter .learning-media h4 {
+    font-size: 16px !important;
+    margin: 5px 0 8px !important;
+    padding: 0 !important;
+}
+
+/* Audio player */
+
+.modern-chapter .learning-media audio {
+    display: block;
+    width: 100%;
+    height: 40px;
+    margin: 8px 0 !important;
+}
+
+/* Audio description */
+
+.modern-chapter .learning-media p {
+    font-size: 13px !important;
+    line-height: 1.5 !important;
+    margin: 8px 0 !important;
+    padding: 0 !important;
+}
+
+/* Listen on Quran.com button */
+
+.modern-chapter .learning-media a {
+    display: inline-block;
+    font-size: 13px !important;
+    padding: 9px 15px !important;
+    margin: 5px 0 0 !important;
+    border-radius: 7px !important;
+    min-height: 0 !important;
+}
+
+/* Mobile responsive */
+
+@media (max-width: 768px) {
+
+    .modern-chapter .learning-media,
+    .modern-chapter .chapter-inline-audio {
+        padding: 12px !important;
+    }
+
+    .modern-chapter .learning-media h3 {
+        font-size: 17px !important;
+    }
+
+    .modern-chapter .learning-media audio {
+        height: 38px;
+    }
+
+}
