@@ -439,3 +439,31 @@ html[lang="ar"] .modern-chapter .notes-verse {
     }
 
 }
+
+/* =========================================
+   CHAPTER IMAGE AND TABLE OF CONTENTS
+========================================= */
+
+.modern-chapter .chapter-banner-image,
+.modern-chapter .chapter-cover,
+.modern-chapter .chapter-banner {
+    margin-bottom: 20px !important;
+}
+
+.modern-chapter .interactive-toc,
+.modern-chapter .chapter-toc {
+    margin-top: 20px !important;
+    margin-bottom: 30px !important;
+    padding: 22px !important;
+}
+
+.modern-chapter .interactive-toc li,
+.modern-chapter .chapter-toc li {
+    margin: 8px 0 !important;
+}
+
+.modern-chapter .interactive-toc a,
+.modern-chapter .chapter-toc a {
+    line-height: 1.6 !important;
+    padding: 8px 12px !important;
+}
