@@ -1,0 +1,345 @@
+/* =========================================
+   MODERN ACADEMIC CHAPTER LAYOUT
+========================================= */
+
+:root {
+    --cl-navy: #101d35;
+    --cl-teal: #176b67;
+    --cl-gold: #d6b76a;
+    --cl-muted: #64748b;
+    --cl-border: #e2e8f0;
+}
+
+/* MAIN READING AREA */
+
+.chapter-layout-active {
+    background: #f5f7fa;
+}
+
+.chapter-layout-active #chapterNotes {
+    width: min(1120px, 94%);
+    max-width: 1120px;
+    margin: 40px auto;
+}
+
+.source-notes.modern-chapter {
+    width: 100%;
+    max-width: none;
+    padding: 35px !important;
+    background: #ffffff;
+    border: 1px solid var(--cl-border);
+    border-radius: 20px;
+    box-shadow: 0 10px 35px rgba(16,29,53,.06);
+    box-sizing: border-box;
+}
+
+/* CHAPTER COVER */
+
+.modern-chapter .chapter-cover,
+.modern-chapter .chapter-banner {
+    width: 100%;
+    max-height: 380px;
+    object-fit: cover;
+    border-radius: 15px;
+    overflow: hidden;
+    margin-bottom: 30px;
+}
+
+.modern-chapter .chapter-cover img,
+.modern-chapter .chapter-banner img {
+    width: 100%;
+    max-height: 380px;
+    object-fit: cover;
+}
+
+/* MAIN TITLE */
+
+.modern-chapter > h2 {
+    color: var(--cl-navy);
+    font-size: clamp(24px, 3vw, 34px);
+    line-height: 1.5;
+    text-align: center;
+    margin: 20px 0 30px;
+}
+
+/* TABLE OF CONTENTS */
+
+.modern-chapter .chapter-toc,
+.modern-chapter .interactive-toc {
+    background: #f0f7f5;
+    border: 1px solid #d5e7e2;
+    border-radius: 15px;
+    padding: 25px;
+    margin: 25px 0 35px;
+}
+
+.modern-chapter .chapter-toc h2,
+.modern-chapter .interactive-toc h2,
+.modern-chapter .interactive-toc h3 {
+    color: var(--cl-teal);
+    font-size: 21px;
+    margin: 0 0 15px;
+}
+
+.modern-chapter .chapter-toc a,
+.modern-chapter .interactive-toc a {
+    color: var(--cl-teal);
+    text-decoration: none;
+    line-height: 1.8;
+}
+
+.modern-chapter .chapter-toc a:hover,
+.modern-chapter .interactive-toc a:hover {
+    text-decoration: underline;
+}
+
+/* QURAN VERSE */
+
+.modern-chapter .notes-verse {
+    background: linear-gradient(
+        135deg,
+        #101d35,
+        #174b57
+    ) !important;
+
+    color: #f1dda0 !important;
+
+    font-family: 'Amiri', serif;
+    font-size: clamp(25px, 3vw, 36px);
+    font-weight: 400;
+    line-height: 2.3;
+    text-align: center;
+
+    padding: 35px 25px !important;
+    margin: 25px 0 !important;
+
+    border: 1px solid #b99b53 !important;
+    border-radius: 15px !important;
+}
+
+/* AUDIO */
+
+.modern-chapter .chapter-inline-audio {
+    margin: 15px 0 30px;
+    padding: 20px;
+    background: #eaf4f1;
+    border: 1px solid #d5e7e2;
+    border-radius: 12px;
+}
+
+.chapter-inline-audio audio {
+    width: 100%;
+    max-width: 100%;
+}
+
+/* CONTENT SECTIONS */
+
+.modern-chapter .layout-heading {
+    display: block;
+    color: var(--cl-navy);
+    font-size: clamp(20px, 2.5vw, 25px);
+    font-weight: 700;
+    line-height: 1.6;
+
+    background: #f1f5f9;
+    border: none;
+    border-inline-start: 5px solid var(--cl-teal);
+    border-radius: 9px;
+
+    padding: 17px 20px;
+    margin: 40px 0 20px;
+
+    scroll-margin-top: 110px;
+}
+
+.modern-chapter .layout-subheading {
+    color: var(--cl-teal);
+    font-size: 19px;
+    line-height: 1.6;
+    margin: 28px 0 15px;
+    scroll-margin-top: 110px;
+}
+
+/* PARAGRAPHS */
+
+.modern-chapter > p:not(.notes-verse),
+.modern-chapter > ul,
+.modern-chapter > ol {
+    font-size: 16px;
+    line-height: 1.95;
+    color: #334155;
+}
+
+.modern-chapter > p:not(.notes-verse) {
+    margin: 14px 0;
+    text-align: start;
+}
+
+.modern-chapter li {
+    margin-bottom: 8px;
+}
+
+/* TRANSLATION */
+
+.modern-chapter .layout-translation {
+    background: #fff8e7 !important;
+    border-inline-start-color: #c6a24b !important;
+    color: #85651e !important;
+}
+
+/* TAFSIR */
+
+.modern-chapter .layout-tafsir {
+    background: #f1f5f9 !important;
+    border-inline-start-color: #101d35 !important;
+}
+
+/* SCIENTIFIC EXPLANATION */
+
+.modern-chapter .layout-science {
+    background: #eaf4f1 !important;
+    border-inline-start-color: #176b67 !important;
+    color: #176b67 !important;
+}
+
+/* LESSONS AND CONCLUSION */
+
+.modern-chapter .layout-conclusion {
+    background: #edf3fa !important;
+    border-inline-start-color: #527ba5 !important;
+}
+
+/* REFERENCES */
+
+.modern-chapter .layout-references {
+    background: #f3f4f6 !important;
+    border-inline-start-color: #64748b !important;
+}
+
+/* TABLES */
+
+.modern-chapter .notes-table-wrap {
+    overflow-x: auto;
+    border: 1px solid var(--cl-border);
+    border-radius: 12px;
+    margin: 25px 0;
+}
+
+.modern-chapter table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+}
+
+.modern-chapter table td,
+.modern-chapter table th {
+    padding: 14px;
+    border: 1px solid #e2e8f0;
+    line-height: 1.7;
+}
+
+.modern-chapter table tr:nth-child(even) {
+    background: #f8fafc;
+}
+
+/* PREVIOUS AND NEXT CHAPTER */
+
+.modern-chapter .chapter-navigation {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 15px;
+    margin-top: 40px;
+    padding-top: 25px;
+    border-top: 1px solid var(--cl-border);
+}
+
+.modern-chapter .chapter-navigation a {
+    flex: 1 1 180px;
+    padding: 16px 20px;
+    border-radius: 10px;
+    text-align: center;
+    text-decoration: none;
+    background: var(--cl-teal);
+    color: white;
+    transition: background .2s;
+}
+
+.modern-chapter .chapter-navigation a:hover {
+    background: var(--cl-navy);
+}
+
+/* KEEP READING PROGRESS HIDDEN */
+
+.reading-progress-container,
+.reading-progress-bar,
+.reading-progress-label,
+.reading-percentage {
+    display: none !important;
+}
+
+/* ARABIC CONTENT */
+
+html[lang="ar"] .modern-chapter {
+    font-family: 'Amiri', serif;
+}
+
+html[lang="ar"] .modern-chapter > p {
+    font-size: 21px;
+    line-height: 2.1;
+}
+
+html[lang="ar"] .modern-chapter .notes-verse {
+    font-size: clamp(28px, 3vw, 38px);
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+
+    .chapter-layout-active #chapterNotes {
+        width: 95%;
+        margin: 20px auto;
+    }
+
+    .source-notes.modern-chapter {
+        padding: 20px !important;
+        border-radius: 13px;
+    }
+
+    .modern-chapter .notes-verse {
+        padding: 25px 15px !important;
+    }
+
+    .modern-chapter .layout-heading {
+        padding: 13px 15px;
+        font-size: 20px;
+    }
+
+    .modern-chapter > p:not(.notes-verse) {
+        font-size: 15px;
+    }
+
+    .modern-chapter .chapter-toc,
+    .modern-chapter .interactive-toc {
+        padding: 18px;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .source-notes.modern-chapter {
+        padding: 15px !important;
+    }
+
+    .modern-chapter .chapter-navigation {
+        flex-direction: column;
+    }
+
+    .modern-chapter .chapter-navigation a {
+        flex: auto;
+        width: 100%;
+    }
+
+}
