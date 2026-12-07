@@ -560,3 +560,107 @@ html[lang="ar"] .modern-chapter .notes-verse {
     }
 
 }
+
+/* =========================================
+   ELEGANT CHAPTER TITLE DESIGN
+========================================= */
+
+.compact-banner {
+    background: linear-gradient(
+        135deg,
+        #f3f5f8,
+        #fdfbf5,
+        #f3f5f8
+    ) !important;
+
+    padding: 25px 20px !important;
+    min-height: 110px !important;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+/* MAIN CHAPTER TITLE */
+
+#pageTitle {
+    position: relative;
+
+    font-family: 'Playfair Display', Georgia, serif !important;
+
+    font-size: clamp(28px, 4vw, 42px) !important;
+    font-weight: 700 !important;
+    line-height: 1.4 !important;
+
+    color: #101d35 !important;
+    letter-spacing: 0.5px;
+
+    text-align: center;
+    margin: 0 !important;
+    padding: 0 0 25px !important;
+}
+
+/* GOLD DECORATIVE LINE */
+
+#pageTitle::after {
+    content: "";
+
+    position: absolute;
+    bottom: 5px;
+    left: 50%;
+
+    transform: translateX(-50%);
+
+    width: 100px;
+    height: 2px;
+
+    background: #c5a252;
+}
+
+/* GOLD DIAMOND */
+
+#pageTitle::before {
+    content: "";
+
+    position: absolute;
+    bottom: 1px;
+    left: 50%;
+
+    width: 10px;
+    height: 10px;
+
+    background: #c5a252;
+    border: 3px solid #fdfbf5;
+
+    transform: translateX(-50%) rotate(45deg);
+
+    z-index: 1;
+}
+
+/* ARABIC LANGUAGE */
+
+html[lang="ar"] #pageTitle {
+    font-family: 'Amiri', serif !important;
+    font-size: clamp(30px, 4vw, 44px) !important;
+    letter-spacing: 0;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 768px) {
+
+    .compact-banner {
+        padding: 20px 15px !important;
+        min-height: 90px !important;
+    }
+
+    #pageTitle {
+        font-size: 28px !important;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    #pageTitle {
+        font-size: 24px !important;
+    }
+
+}
