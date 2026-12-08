@@ -1,0 +1,170 @@
+
+{
+    "2": [
+        {
+            "question": {
+                "en": "What is meteorology?",
+                "bm": "Apakah yang dimaksudkan dengan meteorologi?",
+                "ar": "ما المقصود بعلم الأرصاد الجوية؟"
+            },
+            "options": {
+                "en": [
+                    "The study of insects",
+                    "The study of atmospheric phenomena",
+                    "The study of rocks",
+                    "The study of oceans"
+                ],
+                "bm": [
+                    "Kajian tentang serangga",
+                    "Kajian tentang fenomena atmosfera",
+                    "Kajian tentang batuan",
+                    "Kajian tentang lautan"
+                ],
+                "ar": [
+                    "دراسة الحشرات",
+                    "دراسة ظواهر الغلاف الجوي",
+                    "دراسة الصخور",
+                    "دراسة المحيطات"
+                ]
+            },
+            "answer": 1,
+            "explanation": {
+                "en": "Meteorology studies the atmosphere, weather and atmospheric phenomena.",
+                "bm": "Meteorologi mengkaji atmosfera, cuaca dan fenomena atmosfera.",
+                "ar": "يدرس علم الأرصاد الجوية الغلاف الجوي والطقس والظواهر الجوية."
+            }
+        },
+        {
+            "question": {
+                "en": "Which surah contains verse 19 describing a rainstorm, thunder and lightning?",
+                "bm": "Surah manakah yang mengandungi ayat 19 tentang hujan lebat, guruh dan kilat?",
+                "ar": "في أي سورة ورد وصف المطر والرعد والبرق في الآية التاسعة عشرة؟"
+            },
+            "options": {
+                "en": [
+                    "Al-Fil",
+                    "Al-Ikhlas",
+                    "Al-Baqarah",
+                    "Al-Nas"
+                ],
+                "bm": [
+                    "Al-Fil",
+                    "Al-Ikhlas",
+                    "Al-Baqarah",
+                    "Al-Nas"
+                ],
+                "ar": [
+                    "الفيل",
+                    "الإخلاص",
+                    "البقرة",
+                    "الناس"
+                ]
+            },
+            "answer": 2,
+            "explanation": {
+                "en": "Surah Al-Baqarah verse 19 uses the imagery of a rainstorm with darkness, thunder and lightning.",
+                "bm": "Surah Al-Baqarah ayat 19 menggunakan gambaran hujan lebat yang disertai kegelapan, guruh dan kilat.",
+                "ar": "تتضمن الآية التاسعة عشرة من سورة البقرة تصويرًا لصيب فيه ظلمات ورعد وبرق."
+            }
+        },
+        {
+            "question": {
+                "en": "What causes the sound of thunder?",
+                "bm": "Apakah yang menyebabkan bunyi guruh?",
+                "ar": "ما سبب حدوث صوت الرعد؟"
+            },
+            "options": {
+                "en": [
+                    "Rapid expansion of air heated by lightning",
+                    "Movement of ocean waves",
+                    "Reflection of sunlight",
+                    "Movement of rocks"
+                ],
+                "bm": [
+                    "Pengembangan udara secara pantas akibat haba kilat",
+                    "Pergerakan ombak laut",
+                    "Pantulan cahaya matahari",
+                    "Pergerakan batuan"
+                ],
+                "ar": [
+                    "التمدد السريع للهواء الذي يسخنه البرق",
+                    "حركة أمواج البحر",
+                    "انعكاس ضوء الشمس",
+                    "حركة الصخور"
+                ]
+            },
+            "answer": 0,
+            "explanation": {
+                "en": "Lightning rapidly heats the surrounding air, producing a pressure wave heard as thunder.",
+                "bm": "Kilat memanaskan udara sekeliling dengan pantas lalu menghasilkan gelombang tekanan yang didengar sebagai guruh.",
+                "ar": "يسخن البرق الهواء المحيط بسرعة، مما ينتج موجة ضغط تسمع على هيئة رعد."
+            }
+        },
+        {
+            "question": {
+                "en": "Where do tropical cyclones generally develop?",
+                "bm": "Di manakah siklon tropika biasanya terbentuk?",
+                "ar": "أين تتكون الأعاصير المدارية عادة؟"
+            },
+            "options": {
+                "en": [
+                    "Over cold deserts",
+                    "Inside caves",
+                    "On mountain peaks",
+                    "Over warm ocean waters"
+                ],
+                "bm": [
+                    "Di gurun sejuk",
+                    "Di dalam gua",
+                    "Di puncak gunung",
+                    "Di atas perairan laut yang panas"
+                ],
+                "ar": [
+                    "فوق الصحارى الباردة",
+                    "داخل الكهوف",
+                    "فوق قمم الجبال",
+                    "فوق مياه المحيطات الدافئة"
+                ]
+            },
+            "answer": 3,
+            "explanation": {
+                "en": "Warm ocean waters provide energy and moisture that support tropical cyclone development.",
+                "bm": "Perairan laut yang panas membekalkan tenaga dan kelembapan yang menyokong pembentukan siklon tropika.",
+                "ar": "توفر مياه المحيطات الدافئة الطاقة والرطوبة اللازمة لتطور الأعاصير المدارية."
+            }
+        },
+        {
+            "question": {
+                "en": "What is a tornado?",
+                "bm": "Apakah yang dimaksudkan dengan tornado?",
+                "ar": "ما المقصود بالإعصار القمعي؟"
+            },
+            "options": {
+                "en": [
+                    "A large ocean wave",
+                    "A violently rotating column of air in contact with the ground",
+                    "A volcanic eruption",
+                    "A movement of tectonic plates"
+                ],
+                "bm": [
+                    "Ombak laut yang besar",
+                    "Turus udara berputar dengan kuat yang bersentuhan dengan permukaan bumi",
+                    "Letusan gunung berapi",
+                    "Pergerakan plat tektonik"
+                ],
+                "ar": [
+                    "موجة بحرية كبيرة",
+                    "عمود هوائي شديد الدوران يلامس سطح الأرض",
+                    "ثوران بركاني",
+                    "حركة الصفائح التكتونية"
+                ]
+            },
+            "answer": 1,
+            "explanation": {
+                "en": "A tornado is a violently rotating column of air extending from a cloud to the ground.",
+                "bm": "Tornado ialah turus udara yang berputar dengan kuat dan memanjang dari awan hingga ke permukaan bumi.",
+                "ar": "الإعصار القمعي عمود هوائي شديد الدوران يمتد من السحابة إلى سطح الأرض."
+            }
+        }
+    ]
+}
