@@ -170,7 +170,7 @@
 
     const availableGames = {
 
-        "quiz.html": false,
+        "quiz.html": true,
 
         "memory.html": false,
 
