@@ -1291,3 +1291,125 @@ html[lang="ar"] .hero h1 {
     }
 
 }
+
+
+/* =========================================
+   VISION & MISSION MOTION ANIMATION
+========================================= */
+
+/* INITIAL ANIMATION STATE */
+
+.motion-ready .motion-left {
+    opacity: 0;
+    transform: translateX(-50px);
+}
+
+.motion-ready .motion-right {
+    opacity: 0;
+    transform: translateX(50px);
+}
+
+.motion-ready .motion-up {
+    opacity: 0;
+    transform: translateY(30px);
+}
+
+/* SMOOTH TRANSITION */
+
+.motion-left,
+.motion-right,
+.motion-up {
+    transition:
+        opacity 0.9s ease,
+        transform 0.9s ease,
+        box-shadow 0.35s ease;
+
+    will-change: transform, opacity;
+}
+
+/* ANIMATION DELAY */
+
+.motion-ready .motion-left {
+    transition-delay: 0.15s;
+}
+
+.motion-ready .motion-right {
+    transition-delay: 0.35s;
+}
+
+/* SHOW ELEMENT WHEN SCROLLING */
+
+.motion-ready .motion-left.motion-visible,
+.motion-ready .motion-right.motion-visible,
+.motion-ready .motion-up.motion-visible {
+    opacity: 1;
+    transform: translate(0, 0);
+}
+
+/* CARD HOVER EFFECT */
+
+@media (hover: hover) {
+
+    .motion-ready .motion-left.motion-visible:hover,
+    .motion-ready .motion-right.motion-visible:hover {
+
+        transform: translateY(-8px);
+
+        box-shadow:
+            0 15px 35px rgba(16, 29, 53, 0.12);
+
+        transition-delay: 0s;
+    }
+
+}
+
+/* ICON ANIMATION */
+
+.motion-left i,
+.motion-right i,
+.motion-left svg,
+.motion-right svg,
+.motion-left .icon,
+.motion-right .icon {
+    transition: transform 0.4s ease;
+}
+
+.motion-left:hover i,
+.motion-right:hover i,
+.motion-left:hover svg,
+.motion-right:hover svg,
+.motion-left:hover .icon,
+.motion-right:hover .icon {
+    transform: scale(1.15);
+}
+
+/* PREVENT HORIZONTAL SCROLL */
+
+body {
+    overflow-x: clip;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 768px) {
+
+    .motion-ready .motion-left,
+    .motion-ready .motion-right {
+        transform: translateY(30px);
+    }
+
+}
+
+/* ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .motion-ready .motion-left,
+    .motion-ready .motion-right,
+    .motion-ready .motion-up {
+        opacity: 1 !important;
+        transform: none !important;
+        transition: none !important;
+    }
+
+}
