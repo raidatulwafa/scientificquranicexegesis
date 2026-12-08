@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Learning Games | Scientific Quranic Exegesis</title>
+
+    <!-- GOOGLE FONTS -->
+
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@400;600;700&display=swap"
+          rel="stylesheet">
+
+    <!-- CSS -->
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="stylesheet" href="css/games.css?v=1">
+
+</head>
+
+<body class="games-page">
+
+<!-- =================================
+     NAVIGATION BAR
+================================== -->
+
+<header class="navbar">
+
+    <a href="index.html" class="logo">
+
+        <span class="logo-icon">۞</span>
+
+        <span data-game="brand">
+            Scientific Quranic Exegesis
+        </span>
+
+    </a>
+
+    <nav>
+
+        <a href="index.html" data-game="home">
+            Home
+        </a>
+
+        <a href="explore.html" data-game="explore">
+            Explore
+        </a>
+
+        <a href="games.html"
+           class="active"
+           aria-current="page"
+           data-game="games">
+            Games
+        </a>
+
+        <a href="about.html" data-game="about">
+            About Us
+        </a>
+
+    </nav>
+
+    <select id="languageSelect"
+            aria-label="Language">
+
+        <option value="en">English</option>
+
+        <option value="bm">Bahasa Melayu</option>
+
+        <option value="ar">العربية</option>
+
+    </select>
+
+</header>
+
+<!-- =================================
+     PAGE BANNER
+================================== -->
+
+<section class="games-banner">
+
+    <h1 data-game="pageTitle">
+        Learning Games
+    </h1>
+
+    <div class="games-decoration"
+         aria-hidden="true">
+        ━━━ ◆ ━━━
+    </div>
+
+    <p data-game="subtitle">
+        Learn, Play and Discover
+    </p>
+
+</section>
+
+<!-- =================================
+     GAME SELECTION
+================================== -->
+
+<main class="games-container">
+
+    <div class="games-heading">
+
+        <h2 data-game="chooseGame">
+            Choose Your Game
+        </h2>
+
+        <p data-game="description">
+            Explore Quranic science through
+            interactive educational games.
+        </p>
+
+    </div>
+
+    <div class="games-grid">
+
+        <!-- GAME 01: QUIZ -->
+
+        <article class="game-card">
+
+            <div class="game-cover quiz-cover">
+
+                <span class="game-number">01</span>
+
+                <span class="game-icon"
+                      aria-hidden="true">🧠</span>
+
+            </div>
+
+            <div class="game-content">
+
+                <h3 data-game="quizTitle">
+                    Quiz Challenge
+                </h3>
+
+                <p data-game="quizDescription">
+                    Test your understanding of
+                    Quranic verses and scientific concepts.
+                </p>
+
+                <button class="game-button"
+                        data-target="quiz.html">
+
+                    <span data-game="playNow">
+                        Play Now
+                    </span>
+
+                    <span aria-hidden="true">→</span>
+
+                </button>
+
+            </div>
+
+        </article>
+
+        <!-- GAME 02: MEMORY PUZZLE -->
+
+        <article class="game-card">
+
+            <div class="game-cover memory-cover">
+
+                <span class="game-number">02</span>
+
+                <span class="game-icon"
+                      aria-hidden="true">🧩</span>
+
+            </div>
+
+            <div class="game-content">
+
+                <h3 data-game="memoryTitle">
+                    Memory Puzzle
+                </h3>
+
+                <p data-game="memoryDescription">
+                    Match related scientific concepts
+                    and strengthen your memory.
+                </p>
+
+                <button class="game-button"
+                        data-target="memory.html">
+
+                    <span data-game="playNow">
+                        Play Now
+                    </span>
+
+                    <span aria-hidden="true">→</span>
+
+                </button>
+
+            </div>
+
+        </article>
+
+        <!-- GAME 03: WORD SEARCH -->
+
+        <article class="game-card">
+
+            <div class="game-cover word-cover">
+
+                <span class="game-number">03</span>
+
+                <span class="game-icon"
+                      aria-hidden="true">🔍</span>
+
+            </div>
+
+            <div class="game-content">
+
+                <h3 data-game="wordTitle">
+                    Word Search
+                </h3>
+
+                <p data-game="wordDescription">
+                    Discover hidden words related
+                    to Quranic science and interpretation.
+                </p>
+
+                <button class="game-button"
+                        data-target="wordsearch.html">
+
+                    <span data-game="playNow">
+                        Play Now
+                    </span>
+
+                    <span aria-hidden="true">→</span>
+
+                </button>
+
+            </div>
+
+        </article>
+
+        <!-- GAME 04: FILL IN THE BLANKS -->
+
+        <article class="game-card">
+
+            <div class="game-cover fill-cover">
+
+                <span class="game-number">04</span>
+
+                <span class="game-icon"
+                      aria-hidden="true">📝</span>
+
+            </div>
+
+            <div class="game-content">
+
+                <h3 data-game="fillTitle">
+                    Fill in the Blanks
+                </h3>
+
+                <p data-game="fillDescription">
+                    Complete the missing words
+                    using your scientific knowledge.
+                </p>
+
+                <button class="game-button"
+                        data-target="fillblanks.html">
+
+                    <span data-game="playNow">
+                        Play Now
+                    </span>
+
+                    <span aria-hidden="true">→</span>
+
+                </button>
+
+            </div>
+
+        </article>
+
+    </div>
+
+</main>
+
+<!-- =================================
+     GAME NOTIFICATION
+================================== -->
+
+<div id="gameNotification"
+     class="game-notification"
+     role="status"
+     aria-live="polite"
+     hidden>
+
+    <span id="notificationText"></span>
+
+    <button id="closeNotification"
+            aria-label="Close">
+        ×
+    </button>
+
+</div>
+
+<!-- =================================
+     FOOTER
+================================== -->
+
+<footer class="games-footer">
+
+    <div class="footer-symbol">۞</div>
+
+    <h3 data-game="brand">
+        Scientific Quranic Exegesis
+    </h3>
+
+    <p data-game="footerText">
+        Connecting Revelation and Scientific Knowledge
+    </p>
+
+    <p class="copyright">
+        © 2026 Scientific Quranic Exegesis
+    </p>
+
+</footer>
+
+<!-- JAVASCRIPT -->
+
+<script src="js/games.js?v=1"></script>
+
+</body>
+
+</html>
