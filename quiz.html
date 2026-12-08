@@ -1,0 +1,311 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Quiz Challenge | Scientific Quranic Exegesis</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@400;600;700&display=swap"
+          rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="stylesheet" href="css/games.css?v=1">
+
+    <link rel="stylesheet" href="css/quiz.css?v=1">
+
+</head>
+
+<body class="games-page quiz-page">
+
+<!-- NAVIGATION BAR -->
+
+<header class="navbar">
+
+    <a href="index.html" class="logo">
+
+        <span class="logo-icon">۞</span>
+
+        <span data-quiz="brand">
+            Scientific Quranic Exegesis
+        </span>
+
+    </a>
+
+    <nav>
+
+        <a href="index.html" data-quiz="home">
+            Home
+        </a>
+
+        <a href="explore.html" data-quiz="explore">
+            Explore
+        </a>
+
+        <a href="games.html"
+           class="active"
+           data-quiz="games">
+            Games
+        </a>
+
+        <a href="about.html" data-quiz="about">
+            About Us
+        </a>
+
+    </nav>
+
+    <select id="languageSelect"
+            aria-label="Language">
+
+        <option value="en">English</option>
+
+        <option value="bm">Bahasa Melayu</option>
+
+        <option value="ar">العربية</option>
+
+    </select>
+
+</header>
+
+<!-- PAGE TITLE -->
+
+<section class="games-banner">
+
+    <h1 data-quiz="title">
+        Quiz Challenge
+    </h1>
+
+    <div class="games-decoration"
+         aria-hidden="true">
+        ━━━ ◆ ━━━
+    </div>
+
+    <p data-quiz="subtitle">
+        Test Your Knowledge
+    </p>
+
+</section>
+
+<main class="quiz-container">
+
+    <div class="quiz-toolbar">
+
+        <a href="games.html"
+           class="back-games"
+           data-quiz="back">
+            ← Back to Games
+        </a>
+
+        <button id="soundToggle"
+                class="sound-toggle"
+                type="button"
+                aria-pressed="true">
+            🔊 Sound On
+        </button>
+
+    </div>
+
+    <!-- SCREEN 1: SELECT CHAPTER -->
+
+    <section id="selectionScreen"
+             class="quiz-panel">
+
+        <div class="quiz-main-icon">🧠</div>
+
+        <h2 data-quiz="selectChapter">
+            Select Your Chapter
+        </h2>
+
+        <p data-quiz="instructions">
+            Choose a chapter to begin your quiz.
+        </p>
+
+        <label for="chapterSelect"
+               data-quiz="chapter">
+            Chapter
+        </label>
+
+        <select id="chapterSelect"
+                class="chapter-select">
+        </select>
+
+        <p id="selectionMessage"
+           role="status"
+           aria-live="polite">
+        </p>
+
+        <button id="startQuiz"
+                class="quiz-button"
+                type="button"
+                disabled
+                data-quiz="start">
+            Start Quiz
+        </button>
+
+    </section>
+
+    <!-- SCREEN 2: QUIZ GAME -->
+
+    <section id="quizScreen"
+             class="quiz-panel"
+             hidden>
+
+        <div class="quiz-topbar">
+
+            <div>
+
+                <span id="chapterLabel"></span>
+
+                <h3 id="chapterName"></h3>
+
+            </div>
+
+            <div class="score-box">
+
+                🏆 <span id="scoreValue">0</span>
+
+                <span data-quiz="points">pts</span>
+
+            </div>
+
+        </div>
+
+        <div class="quiz-progress-info">
+
+            <span id="questionCounter"></span>
+
+            <span id="progressPercent">0%</span>
+
+        </div>
+
+        <div class="quiz-progress-track">
+
+            <div id="quizProgressBar"></div>
+
+        </div>
+
+        <h2 id="questionText"
+            tabindex="-1">
+        </h2>
+
+        <div id="answerOptions"></div>
+
+        <div id="answerFeedback"
+             class="answer-feedback"
+             role="status"
+             aria-live="polite"
+             hidden>
+        </div>
+
+        <button id="nextQuestion"
+                class="quiz-button"
+                type="button"
+                hidden
+                data-quiz="next">
+            Next Question
+        </button>
+
+    </section>
+
+    <!-- SCREEN 3: RESULT -->
+
+    <section id="resultScreen"
+             class="quiz-panel result-panel"
+             hidden>
+
+        <div class="result-trophy">🏆</div>
+
+        <h2 data-quiz="completed">
+            Quiz Completed!
+        </h2>
+
+        <div id="resultPercentage"
+             class="result-percentage">
+            0%
+        </div>
+
+        <p id="resultMessage"></p>
+
+        <div class="result-stats">
+
+            <div>
+
+                <strong id="correctCount">0</strong>
+
+                <span data-quiz="correct">
+                    Correct Answers
+                </span>
+
+            </div>
+
+            <div>
+
+                <strong id="wrongCount">0</strong>
+
+                <span data-quiz="wrong">
+                    Incorrect Answers
+                </span>
+
+            </div>
+
+            <div>
+
+                <strong id="finalScore">0</strong>
+
+                <span data-quiz="totalScore">
+                    Total Score
+                </span>
+
+            </div>
+
+        </div>
+
+        <button id="playAgain"
+                class="quiz-button"
+                data-quiz="again">
+            Play Again
+        </button>
+
+        <button id="chooseAnother"
+                class="quiz-button secondary-button"
+                data-quiz="another">
+            Choose Another Chapter
+        </button>
+
+        <a href="games.html"
+           class="back-games"
+           data-quiz="back">
+            ← Back to Games
+        </a>
+
+    </section>
+
+</main>
+
+<footer class="games-footer">
+
+    <div class="footer-symbol">۞</div>
+
+    <h3 data-quiz="brand">
+        Scientific Quranic Exegesis
+    </h3>
+
+    <p data-quiz="footer">
+        Connecting Revelation and Scientific Knowledge
+    </p>
+
+    <p>© 2026 Scientific Quranic Exegesis</p>
+
+</footer>
+
+<script src="js/quiz.js?v=1"></script>
+
+</body>
+
+</html>
