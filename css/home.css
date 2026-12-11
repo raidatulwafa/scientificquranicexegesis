@@ -1413,3 +1413,117 @@ body {
     }
 
 }
+
+/* =================================
+   GAMES SHOWCASE - PLAY NOW BUTTON
+================================== */
+
+.games-section .game-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.games-section .game-card p {
+    flex-grow: 1;
+}
+
+/* Play Now Button */
+
+.home-play-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+
+    margin-top: 15px;
+    padding: 10px 25px;
+
+    background: #176b67;
+    color: #ffffff;
+
+    border: 1px solid #398b85;
+    border-radius: 30px;
+
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+/* Button Hover */
+
+.home-play-button:hover {
+    background: #d6b76a;
+    color: #101d35;
+    border-color: #d6b76a;
+
+    transform: translateY(-3px);
+
+    box-shadow: 0 5px 20px
+                rgba(214, 183, 106, 0.3);
+}
+
+/* Arrow Animation */
+
+.home-play-button span:last-child {
+    transition: transform 0.3s ease;
+}
+
+.home-play-button:hover span:last-child {
+    transform: translateX(5px);
+}
+
+/* Card Hover */
+
+.games-section .game-card:hover {
+    transform: translateY(-8px);
+
+    box-shadow: 0 12px 30px
+                rgba(0, 0, 0, 0.2);
+}
+
+/* Button Click */
+
+.home-play-button:active {
+    transform: scale(0.96);
+}
+
+/* Keyboard Focus */
+
+.home-play-button:focus-visible {
+    outline: 2px solid #d6b76a;
+    outline-offset: 4px;
+}
+
+/* Arabic Language */
+
+html[dir="rtl"] .home-play-button span:last-child {
+    transform: rotate(180deg);
+}
+
+html[dir="rtl"] .home-play-button:hover span:last-child {
+    transform: translateX(-5px) rotate(180deg);
+}
+
+/* Reduced Motion */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .games-section .game-card,
+    .home-play-button,
+    .home-play-button span:last-child {
+        transition: none;
+    }
+
+    .games-section .game-card:hover,
+    .home-play-button:hover,
+    .home-play-button:active {
+        transform: none;
+    }
+
+}
