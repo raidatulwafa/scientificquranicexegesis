@@ -86,6 +86,8 @@
 
             comingSoon: "Coming Soon",
 
+            playNow: "Play Now",
+
             ctaTitle: "Begin Your Journey of Discovery",
 
             ctaDesc: "Learn, reflect and appreciate the wonders of Allah's creation.",
@@ -184,6 +186,8 @@
             fillDesc: "Lengkapkan ayat untuk menguji kefahaman anda.",
 
             comingSoon: "Akan Datang",
+
+            playNow: "Main Sekarang",
 
             ctaTitle: "Mulakan Perjalanan Penemuan Anda",
 
@@ -286,6 +290,8 @@
             fillDesc: "أكمل الجمل لاختبار فهمك.",
 
             comingSoon: "قريبًا",
+
+            playNow: "العب الآن",
 
             ctaTitle: "ابدأ رحلة الاكتشاف",
 
