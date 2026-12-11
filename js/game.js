@@ -172,11 +172,11 @@
 
         "quiz.html": true,
 
-        "memory.html": false,
+        "memory.html": true,
 
-        "wordsearch.html": false,
+        "wordsearch.html": true,
 
-        "fillblanks.html": false
+        "fillblanks.html": true
 
     };
 
