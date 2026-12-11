@@ -371,7 +371,7 @@
         try {
 
             const response = await fetch(
-                "content/games/quiz.json?v=1"
+                "content/games/quiz.json?v=2"
             );
 
             if (!response.ok) {
