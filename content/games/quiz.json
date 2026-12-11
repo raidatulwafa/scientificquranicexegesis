@@ -1,170 +1,4982 @@
-
 {
-    "2": [
-        {
-            "question": {
-                "en": "What is meteorology?",
-                "bm": "Apakah yang dimaksudkan dengan meteorologi?",
-                "ar": "ما المقصود بعلم الأرصاد الجوية؟"
-            },
-            "options": {
-                "en": [
-                    "The study of insects",
-                    "The study of atmospheric phenomena",
-                    "The study of rocks",
-                    "The study of oceans"
-                ],
-                "bm": [
-                    "Kajian tentang serangga",
-                    "Kajian tentang fenomena atmosfera",
-                    "Kajian tentang batuan",
-                    "Kajian tentang lautan"
-                ],
-                "ar": [
-                    "دراسة الحشرات",
-                    "دراسة ظواهر الغلاف الجوي",
-                    "دراسة الصخور",
-                    "دراسة المحيطات"
-                ]
-            },
-            "answer": 1,
-            "explanation": {
-                "en": "Meteorology studies the atmosphere, weather and atmospheric phenomena.",
-                "bm": "Meteorologi mengkaji atmosfera, cuaca dan fenomena atmosfera.",
-                "ar": "يدرس علم الأرصاد الجوية الغلاف الجوي والطقس والظواهر الجوية."
-            }
-        },
-        {
-            "question": {
-                "en": "Which surah contains verse 19 describing a rainstorm, thunder and lightning?",
-                "bm": "Surah manakah yang mengandungi ayat 19 tentang hujan lebat, guruh dan kilat?",
-                "ar": "في أي سورة ورد وصف المطر والرعد والبرق في الآية التاسعة عشرة؟"
-            },
-            "options": {
-                "en": [
-                    "Al-Fil",
-                    "Al-Ikhlas",
-                    "Al-Baqarah",
-                    "Al-Nas"
-                ],
-                "bm": [
-                    "Al-Fil",
-                    "Al-Ikhlas",
-                    "Al-Baqarah",
-                    "Al-Nas"
-                ],
-                "ar": [
-                    "الفيل",
-                    "الإخلاص",
-                    "البقرة",
-                    "الناس"
-                ]
-            },
-            "answer": 2,
-            "explanation": {
-                "en": "Surah Al-Baqarah verse 19 uses the imagery of a rainstorm with darkness, thunder and lightning.",
-                "bm": "Surah Al-Baqarah ayat 19 menggunakan gambaran hujan lebat yang disertai kegelapan, guruh dan kilat.",
-                "ar": "تتضمن الآية التاسعة عشرة من سورة البقرة تصويرًا لصيب فيه ظلمات ورعد وبرق."
-            }
-        },
-        {
-            "question": {
-                "en": "What causes the sound of thunder?",
-                "bm": "Apakah yang menyebabkan bunyi guruh?",
-                "ar": "ما سبب حدوث صوت الرعد؟"
-            },
-            "options": {
-                "en": [
-                    "Rapid expansion of air heated by lightning",
-                    "Movement of ocean waves",
-                    "Reflection of sunlight",
-                    "Movement of rocks"
-                ],
-                "bm": [
-                    "Pengembangan udara secara pantas akibat haba kilat",
-                    "Pergerakan ombak laut",
-                    "Pantulan cahaya matahari",
-                    "Pergerakan batuan"
-                ],
-                "ar": [
-                    "التمدد السريع للهواء الذي يسخنه البرق",
-                    "حركة أمواج البحر",
-                    "انعكاس ضوء الشمس",
-                    "حركة الصخور"
-                ]
-            },
-            "answer": 0,
-            "explanation": {
-                "en": "Lightning rapidly heats the surrounding air, producing a pressure wave heard as thunder.",
-                "bm": "Kilat memanaskan udara sekeliling dengan pantas lalu menghasilkan gelombang tekanan yang didengar sebagai guruh.",
-                "ar": "يسخن البرق الهواء المحيط بسرعة، مما ينتج موجة ضغط تسمع على هيئة رعد."
-            }
-        },
-        {
-            "question": {
-                "en": "Where do tropical cyclones generally develop?",
-                "bm": "Di manakah siklon tropika biasanya terbentuk?",
-                "ar": "أين تتكون الأعاصير المدارية عادة؟"
-            },
-            "options": {
-                "en": [
-                    "Over cold deserts",
-                    "Inside caves",
-                    "On mountain peaks",
-                    "Over warm ocean waters"
-                ],
-                "bm": [
-                    "Di gurun sejuk",
-                    "Di dalam gua",
-                    "Di puncak gunung",
-                    "Di atas perairan laut yang panas"
-                ],
-                "ar": [
-                    "فوق الصحارى الباردة",
-                    "داخل الكهوف",
-                    "فوق قمم الجبال",
-                    "فوق مياه المحيطات الدافئة"
-                ]
-            },
-            "answer": 3,
-            "explanation": {
-                "en": "Warm ocean waters provide energy and moisture that support tropical cyclone development.",
-                "bm": "Perairan laut yang panas membekalkan tenaga dan kelembapan yang menyokong pembentukan siklon tropika.",
-                "ar": "توفر مياه المحيطات الدافئة الطاقة والرطوبة اللازمة لتطور الأعاصير المدارية."
-            }
-        },
-        {
-            "question": {
-                "en": "What is a tornado?",
-                "bm": "Apakah yang dimaksudkan dengan tornado?",
-                "ar": "ما المقصود بالإعصار القمعي؟"
-            },
-            "options": {
-                "en": [
-                    "A large ocean wave",
-                    "A violently rotating column of air in contact with the ground",
-                    "A volcanic eruption",
-                    "A movement of tectonic plates"
-                ],
-                "bm": [
-                    "Ombak laut yang besar",
-                    "Turus udara berputar dengan kuat yang bersentuhan dengan permukaan bumi",
-                    "Letusan gunung berapi",
-                    "Pergerakan plat tektonik"
-                ],
-                "ar": [
-                    "موجة بحرية كبيرة",
-                    "عمود هوائي شديد الدوران يلامس سطح الأرض",
-                    "ثوران بركاني",
-                    "حركة الصفائح التكتونية"
-                ]
-            },
-            "answer": 1,
-            "explanation": {
-                "en": "A tornado is a violently rotating column of air extending from a cloud to the ground.",
-                "bm": "Tornado ialah turus udara yang berputar dengan kuat dan memanjang dari awan hingga ke permukaan bumi.",
-                "ar": "الإعصار القمعي عمود هوائي شديد الدوران يمتد من السحابة إلى سطح الأرض."
-            }
-        }
-    ]
+  "1": [
+    {
+      "question": {
+        "en": "Which term or reference matches this description: Primary purpose of the Quran?",
+        "bm": "Istilah atau rujukan manakah sepadan dengan huraian ini: Tujuan utama al-Quran?",
+        "ar": "أي مصطلح أو مرجع يطابق الوصف الآتي: الغاية الأساسية للقرآن؟"
+      },
+      "options": {
+        "en": [
+          "Al-Ghazali",
+          "Established scientific facts",
+          "Divine guidance",
+          "Scientific exegesis"
+        ],
+        "bm": [
+          "Al-Ghazali",
+          "Fakta saintifik yang mantap",
+          "Petunjuk Ilahi",
+          "Tafsir saintifik"
+        ],
+        "ar": [
+          "الغزالي",
+          "الحقائق العلمية الثابتة",
+          "الهداية الإلهية",
+          "التفسير العلمي"
+        ]
+      },
+      "answer": 2,
+      "explanation": {
+        "en": "Divine guidance — Primary purpose of the Quran.",
+        "bm": "Petunjuk Ilahi — Tujuan utama al-Quran.",
+        "ar": "الهداية الإلهية — الغاية الأساسية للقرآن."
+      }
+    },
+    {
+      "question": {
+        "en": "Which description best matches “Scientific exegesis”?",
+        "bm": "Huraian manakah paling tepat bagi “Tafsir saintifik”?",
+        "ar": "أي وصف يناسب «التفسير العلمي»؟"
+      },
+      "options": {
+        "en": [
+          "Reliable scientific basis for reflection",
+          "Author of Mafatih al-Ghayb",
+          "Author of Jawahir al-Quran",
+          "Study of cosmic verses using reliable science"
+        ],
+        "bm": [
+          "Asas saintifik yang dipercayai untuk tadabbur",
+          "Pengarang Mafatih al-Ghayb",
+          "Pengarang Jawahir al-Quran",
+          "Kajian ayat kauniyyah menggunakan ilmu sains yang dipercayai"
+        ],
+        "ar": [
+          "أساس علمي موثوق للتدبر",
+          "مؤلف مفاتيح الغيب",
+          "مؤلف جواهر القرآن",
+          "دراسة الآيات الكونية بالمعرفة العلمية الموثوقة"
+        ]
+      },
+      "answer": 3,
+      "explanation": {
+        "en": "Scientific exegesis — Study of cosmic verses using reliable science.",
+        "bm": "Tafsir saintifik — Kajian ayat kauniyyah menggunakan ilmu sains yang dipercayai.",
+        "ar": "التفسير العلمي — دراسة الآيات الكونية بالمعرفة العلمية الموثوقة."
+      }
+    },
+    {
+      "question": {
+        "en": "Which term or reference matches this description: Author of Jawahir al-Quran?",
+        "bm": "Istilah atau rujukan manakah sepadan dengan huraian ini: Pengarang Jawahir al-Quran?",
+        "ar": "أي مصطلح أو مرجع يطابق الوصف الآتي: مؤلف جواهر القرآن؟"
+      },
+      "options": {
+        "en": [
+          "Legislative inimitability",
+          "Scholarly cooperation",
+          "Al-Ghazali",
+          "Divine guidance"
+        ],
+        "bm": [
+          "I'jaz pensyariatan",
+          "Kerjasama ilmuwan",
+          "Al-Ghazali",
+          "Petunjuk Ilahi"
+        ],
+        "ar": [
+          "الإعجاز التشريعي",
+          "التعاون العلمي",
+          "الغزالي",
+          "الهداية الإلهية"
+        ]
+      },
+      "answer": 2,
+      "explanation": {
+        "en": "Al-Ghazali — Author of Jawahir al-Quran.",
+        "bm": "Al-Ghazali — Pengarang Jawahir al-Quran.",
+        "ar": "الغزالي — مؤلف جواهر القرآن."
+      }
+    },
+    {
+      "question": {
+        "en": "Which description best matches “Al-Razi”?",
+        "bm": "Huraian manakah paling tepat bagi “Al-Razi”?",
+        "ar": "أي وصف يناسب «الرازي»؟"
+      },
+      "options": {
+        "en": [
+          "Author of Al-Jawahir fi Tafsir al-Quran",
+          "Collaboration between exegetes and scientists",
+          "Author of Mafatih al-Ghayb",
+          "Reliable scientific basis for reflection"
+        ],
+        "bm": [
+          "Pengarang Al-Jawahir fi Tafsir al-Quran",
+          "Kerjasama ahli tafsir dan saintis",
+          "Pengarang Mafatih al-Ghayb",
+          "Asas saintifik yang dipercayai untuk tadabbur"
+        ],
+        "ar": [
+          "مؤلف الجواهر في تفسير القرآن",
+          "التعاون بين المفسرين وعلماء الطبيعة",
+          "مؤلف مفاتيح الغيب",
+          "أساس علمي موثوق للتدبر"
+        ]
+      },
+      "answer": 2,
+      "explanation": {
+        "en": "Al-Razi — Author of Mafatih al-Ghayb.",
+        "bm": "Al-Razi — Pengarang Mafatih al-Ghayb.",
+        "ar": "الرازي — مؤلف مفاتيح الغيب."
+      }
+    },
+    {
+      "question": {
+        "en": "Which term or reference matches this description: Author of Al-Jawahir fi Tafsir al-Quran?",
+        "bm": "Istilah atau rujukan manakah sepadan dengan huraian ini: Pengarang Al-Jawahir fi Tafsir al-Quran?",
+        "ar": "أي مصطلح أو مرجع يطابق الوصف الآتي: مؤلف الجواهر في تفسير القرآن؟"
+      },
+      "options": {
+        "en": [
+          "Tantawi Jawhari",
+          "Forced interpretation",
+          "Divine guidance",
+          "Arabic linguistics"
+        ],
+        "bm": [
+          "Tantawi Jawhari",
+          "Tafsiran yang dipaksakan",
+          "Petunjuk Ilahi",
+          "Linguistik Arab"
+        ],
+        "ar": [
+          "طنطاوي جوهري",
+          "التفسير المتكلف",
+          "الهداية الإلهية",
+          "علوم اللغة العربية"
+        ]
+      },
+      "answer": 0,
+      "explanation": {
+        "en": "Tantawi Jawhari — Author of Al-Jawahir fi Tafsir al-Quran.",
+        "bm": "Tantawi Jawhari — Pengarang Al-Jawahir fi Tafsir al-Quran.",
+        "ar": "طنطاوي جوهري — مؤلف الجواهر في تفسير القرآن."
+      }
+    },
+    {
+      "question": {
+        "en": "Which description best matches “Arabic linguistics”?",
+        "bm": "Huraian manakah paling tepat bagi “Linguistik Arab”?",
+        "ar": "أي وصف يناسب «علوم اللغة العربية»؟"
+      },
+      "options": {
+        "en": [
+          "Author of Al-Jawahir fi Tafsir al-Quran",
+          "Basis for understanding Quranic wording",
+          "Study of cosmic verses using reliable science",
+          "Reliable scientific basis for reflection"
+        ],
+        "bm": [
+          "Pengarang Al-Jawahir fi Tafsir al-Quran",
+          "Asas memahami lafaz al-Quran",
+          "Kajian ayat kauniyyah menggunakan ilmu sains yang dipercayai",
+          "Asas saintifik yang dipercayai untuk tadabbur"
+        ],
+        "ar": [
+          "مؤلف الجواهر في تفسير القرآن",
+          "أساس فهم ألفاظ القرآن",
+          "دراسة الآيات الكونية بالمعرفة العلمية الموثوقة",
+          "أساس علمي موثوق للتدبر"
+        ]
+      },
+      "answer": 1,
+      "explanation": {
+        "en": "Arabic linguistics — Basis for understanding Quranic wording.",
+        "bm": "Linguistik Arab — Asas memahami lafaz al-Quran.",
+        "ar": "علوم اللغة العربية — أساس فهم ألفاظ القرآن."
+      }
+    },
+    {
+      "question": {
+        "en": "Which term or reference matches this description: Reliable scientific basis for reflection?",
+        "bm": "Istilah atau rujukan manakah sepadan dengan huraian ini: Asas saintifik yang dipercayai untuk tadabbur?",
+        "ar": "أي مصطلح أو مرجع يطابق الوصف الآتي: أساس علمي موثوق للتدبر؟"
+      },
+      "options": {
+        "en": [
+          "Established scientific facts",
+          "Divine guidance",
+          "Scientific exegesis",
+          "Forced interpretation"
+        ],
+        "bm": [
+          "Fakta saintifik yang mantap",
+          "Petunjuk Ilahi",
+          "Tafsir saintifik",
+          "Tafsiran yang dipaksakan"
+        ],
+        "ar": [
+          "الحقائق العلمية الثابتة",
+          "الهداية الإلهية",
+          "التفسير العلمي",
+          "التفسير المتكلف"
+        ]
+      },
+      "answer": 0,
+      "explanation": {
+        "en": "Established scientific facts — Reliable scientific basis for reflection.",
+        "bm": "Fakta saintifik yang mantap — Asas saintifik yang dipercayai untuk tadabbur.",
+        "ar": "الحقائق العلمية الثابتة — أساس علمي موثوق للتدبر."
+      }
+    },
+    {
+      "question": {
+        "en": "Which description best matches “Forced interpretation”?",
+        "bm": "Huraian manakah paling tepat bagi “Tafsiran yang dipaksakan”?",
+        "ar": "أي وصف يناسب «التفسير المتكلف»؟"
+      },
+      "options": {
+        "en": [
+          "Wisdom and justice of Quranic legislation",
+          "Author of Al-Jawahir fi Tafsir al-Quran",
+          "Primary purpose of the Quran",
+          "Imposing unsupported meanings on verses"
+        ],
+        "bm": [
+          "Hikmah dan keadilan perundangan al-Quran",
+          "Pengarang Al-Jawahir fi Tafsir al-Quran",
+          "Tujuan utama al-Quran",
+          "Memaksakan makna tanpa dalil pada ayat"
+        ],
+        "ar": [
+          "حكمة التشريع القرآني وعدله",
+          "مؤلف الجواهر في تفسير القرآن",
+          "الغاية الأساسية للقرآن",
+          "تحميل الآيات معاني بلا دليل"
+        ]
+      },
+      "answer": 3,
+      "explanation": {
+        "en": "Forced interpretation — Imposing unsupported meanings on verses.",
+        "bm": "Tafsiran yang dipaksakan — Memaksakan makna tanpa dalil pada ayat.",
+        "ar": "التفسير المتكلف — تحميل الآيات معاني بلا دليل."
+      }
+    },
+    {
+      "question": {
+        "en": "Which term or reference matches this description: Wisdom and justice of Quranic legislation?",
+        "bm": "Istilah atau rujukan manakah sepadan dengan huraian ini: Hikmah dan keadilan perundangan al-Quran?",
+        "ar": "أي مصطلح أو مرجع يطابق الوصف الآتي: حكمة التشريع القرآني وعدله؟"
+      },
+      "options": {
+        "en": [
+          "Scholarly cooperation",
+          "Legislative inimitability",
+          "Established scientific facts",
+          "Tantawi Jawhari"
+        ],
+        "bm": [
+          "Kerjasama ilmuwan",
+          "I'jaz pensyariatan",
+          "Fakta saintifik yang mantap",
+          "Tantawi Jawhari"
+        ],
+        "ar": [
+          "التعاون العلمي",
+          "الإعجاز التشريعي",
+          "الحقائق العلمية الثابتة",
+          "طنطاوي جوهري"
+        ]
+      },
+      "answer": 1,
+      "explanation": {
+        "en": "Legislative inimitability — Wisdom and justice of Quranic legislation.",
+        "bm": "I'jaz pensyariatan — Hikmah dan keadilan perundangan al-Quran.",
+        "ar": "الإعجاز التشريعي — حكمة التشريع القرآني وعدله."
+      }
+    },
+    {
+      "question": {
+        "en": "Which description best matches “Scholarly cooperation”?",
+        "bm": "Huraian manakah paling tepat bagi “Kerjasama ilmuwan”?",
+        "ar": "أي وصف يناسب «التعاون العلمي»؟"
+      },
+      "options": {
+        "en": [
+          "Primary purpose of the Quran",
+          "Collaboration between exegetes and scientists",
+          "Basis for understanding Quranic wording",
+          "Study of cosmic verses using reliable science"
+        ],
+        "bm": [
+          "Tujuan utama al-Quran",
+          "Kerjasama ahli tafsir dan saintis",
+          "Asas memahami lafaz al-Quran",
+          "Kajian ayat kauniyyah menggunakan ilmu sains yang dipercayai"
+        ],
+        "ar": [
+          "الغاية الأساسية للقرآن",
+          "التعاون بين المفسرين وعلماء الطبيعة",
+          "أساس فهم ألفاظ القرآن",
+          "دراسة الآيات الكونية بالمعرفة العلمية الموثوقة"
+        ]
+      },
+      "answer": 1,
+      "explanation": {
+        "en": "Scholarly cooperation — Collaboration between exegetes and scientists.",
+        "bm": "Kerjasama ilmuwan — Kerjasama ahli tafsir dan saintis.",
+        "ar": "التعاون العلمي — التعاون بين المفسرين وعلماء الطبيعة."
+      }
+    }
+  ],
+  "2": [
+    {
+      "question": {
+        "en": "Which term or reference matches this description: Verse depicting rainstorm, darkness, thunder and lightning?",
+        "bm": "Istilah atau rujukan manakah sepadan dengan huraian ini: Ayat menggambarkan hujan lebat, kegelapan, guruh dan kilat?",
+        "ar": "أي مصطلح أو مرجع يطابق الوصف الآتي: آية تصف الصيب والظلمات والرعد والبرق؟"
+      },
+      "options": {
+        "en": [
+          "Al-Baqarah 2:19",
+          "Mid-latitude cyclone",
+          "Lightning",
+          "Tornado"
+        ],
+        "bm": [
+          "Al-Baqarah 2:19",
+          "Siklon latitud pertengahan",
+          "Kilat",
+          "Tornado"
+        ],
+        "ar": [
+          "البقرة ١٩",
+          "إعصار العروض الوسطى",
+          "البرق",
+          "الإعصار القمعي"
+        ]
+      },
+      "answer": 0,
+      "explanation": {
+        "en": "Al-Baqarah 2:19 — Verse depicting rainstorm, darkness, thunder and lightning.",
+        "bm": "Al-Baqarah 2:19 — Ayat menggambarkan hujan lebat, kegelapan, guruh dan kilat.",
+        "ar": "البقرة ١٩ — آية تصف الصيب والظلمات والرعد والبرق."
+      }
+    },
+    {
+      "question": {
+        "en": "Which description best matches “Tropical cyclone”?",
+        "bm": "Huraian manakah paling tepat bagi “Siklon tropika”?",
+        "ar": "أي وصف يناسب «الإعصار المداري»؟"
+      },
+      "options": {
+        "en": [
+          "Rotating storm system developing over warm oceans",
+          "Storm system typically developing between 30 and 60 degrees latitude",
+          "Boundary where advancing warm air moves over colder air",
+          "Cloud associated with thunderstorms"
+        ],
+        "bm": [
+          "Sistem ribut berputar yang terbentuk di lautan panas",
+          "Sistem ribut yang lazim terbentuk antara latitud 30 dan 60 darjah",
+          "Sempadan udara panas bergerak naik di atas udara sejuk",
+          "Awan yang dikaitkan dengan ribut petir"
+        ],
+        "ar": [
+          "نظام عاصفة دوارة يتكون فوق المحيطات الدافئة",
+          "نظام عاصفة يتكون عادة بين درجتي عرض ٣٠ و٦٠",
+          "حد تتقدم فيه كتلة هوائية دافئة فوق هواء أبرد",
+          "سحب ترتبط بالعواصف الرعدية"
+        ]
+      },
+      "answer": 0,
+      "explanation": {
+        "en": "Tropical cyclone — Rotating storm system developing over warm oceans.",
+        "bm": "Siklon tropika — Sistem ribut berputar yang terbentuk di lautan panas.",
+        "ar": "الإعصار المداري — نظام عاصفة دوارة يتكون فوق المحيطات الدافئة."
+      }
+    },
+    {
+      "question": {
+        "en": "Which term or reference matches this description: Violently rotating air column touching the ground?",
+        "bm": "Istilah atau rujukan manakah sepadan dengan huraian ini: Turus udara berputar kuat yang menyentuh bumi?",
+        "ar": "أي مصطلح أو مرجع يطابق الوصف الآتي: عمود هوائي شديد الدوران يلامس الأرض؟"
+      },
+      "options": {
+        "en": [
+          "Cumulonimbus",
+          "Thunder",
+          "Tornado",
+          "Tropical cyclone"
+        ],
+        "bm": [
+          "Kumulonimbus",
+          "Guruh",
+          "Tornado",
+          "Siklon tropika"
+        ],
+        "ar": [
+          "السحب الركامية المزنية",
+          "الرعد",
+          "الإعصار القمعي",
+          "الإعصار المداري"
+        ]
+      },
+      "answer": 2,
+      "explanation": {
+        "en": "Tornado — Violently rotating air column touching the ground.",
+        "bm": "Tornado — Turus udara berputar kuat yang menyentuh bumi.",
+        "ar": "الإعصار القمعي — عمود هوائي شديد الدوران يلامس الأرض."
+      }
+    },
+    {
+      "question": {
+        "en": "Which description best matches “Cumulonimbus”?",
+        "bm": "Huraian manakah paling tepat bagi “Kumulonimbus”?",
+        "ar": "أي وصف يناسب «السحب الركامية المزنية»؟"
+      },
+      "options": {
+        "en": [
+          "Cloud associated with thunderstorms",
+          "Boundary where advancing warm air moves over colder air",
+          "Sound produced by rapid heating of air by lightning",
+          "Boundary where advancing cold air forces warm air upward"
+        ],
+        "bm": [
+          "Awan yang dikaitkan dengan ribut petir",
+          "Sempadan udara panas bergerak naik di atas udara sejuk",
+          "Bunyi akibat pemanasan udara secara pantas oleh kilat",
+          "Sempadan udara sejuk menolak udara panas ke atas"
+        ],
+        "ar": [
+          "سحب ترتبط بالعواصف الرعدية",
+          "حد تتقدم فيه كتلة هوائية دافئة فوق هواء أبرد",
+          "صوت ينتج عن التسخين السريع للهواء بالبرق",
+          "حد يدفع فيه الهواء البارد الهواء الدافئ إلى أعلى"
+        ]
+      },
+      "answer": 0,
+      "explanation": {
+        "en": "Cumulonimbus — Cloud associated with thunderstorms.",
+        "bm": "Kumulonimbus — Awan yang dikaitkan dengan ribut petir.",
+        "ar": "السحب الركامية المزنية — سحب ترتبط بالعواصف الرعدية."
+      }
+    },
+    {
+      "question": {
+        "en": "Which term or reference matches this description: Atmospheric electrical discharge?",
+        "bm": "Istilah atau rujukan manakah sepadan dengan huraian ini: Nyahcas elektrik atmosfera?",
+        "ar": "أي مصطلح أو مرجع يطابق الوصف الآتي: تفريغ كهربائي في الغلاف الجوي؟"
+      },
+      "options": {
+        "en": [
+          "Cold front",
+          "Cumulonimbus",
+          "Al-Baqarah 2:19",
+          "Lightning"
+        ],
+        "bm": [
+          "Front sejuk",
+          "Kumulonimbus",
+          "Al-Baqarah 2:19",
+          "Kilat"
+        ],
+        "ar": [
+          "الجبهة الباردة",
+          "السحب الركامية المزنية",
+          "البقرة ١٩",
+          "البرق"
+        ]
+      },
+      "answer": 3,
+      "explanation": {
+        "en": "Lightning — Atmospheric electrical discharge.",
+        "bm": "Kilat — Nyahcas elektrik atmosfera.",
+        "ar": "البرق — تفريغ كهربائي في الغلاف الجوي."
+      }
+    },
+    {
+      "question": {
+        "en": "Which description best matches “Thunder”?",
+        "bm": "Huraian manakah paling tepat bagi “Guruh”?",
+        "ar": "أي وصف يناسب «الرعد»؟"
+      },
+      "options": {
+        "en": [
+          "Effect of Earth's rotation on atmospheric circulation",
+          "Atmospheric electrical discharge",
+          "Sound produced by rapid heating of air by lightning",
+          "Rotating storm system developing over warm oceans"
+        ],
+        "bm": [
+          "Kesan putaran bumi terhadap peredaran atmosfera",
+          "Nyahcas elektrik atmosfera",
+          "Bunyi akibat pemanasan udara secara pantas oleh kilat",
+          "Sistem ribut berputar yang terbentuk di lautan panas"
+        ],
+        "ar": [
+          "أثر دوران الأرض في حركة الغلاف الجوي",
+          "تفريغ كهربائي في الغلاف الجوي",
+          "صوت ينتج عن التسخين السريع للهواء بالبرق",
+          "نظام عاصفة دوارة يتكون فوق المحيطات الدافئة"
+        ]
+      },
+      "answer": 2,
+      "explanation": {
+        "en": "Thunder — Sound produced by rapid heating of air by lightning.",
+        "bm": "Guruh — Bunyi akibat pemanasan udara secara pantas oleh kilat.",
+        "ar": "الرعد — صوت ينتج عن التسخين السريع للهواء بالبرق."
+      }
+    },
+    {
+      "question": {
+        "en": "Which term or reference matches this description: Boundary where advancing warm air moves over colder air?",
+        "bm": "Istilah atau rujukan manakah sepadan dengan huraian ini: Sempadan udara panas bergerak naik di atas udara sejuk?",
+        "ar": "أي مصطلح أو مرجع يطابق الوصف الآتي: حد تتقدم فيه كتلة هوائية دافئة فوق هواء أبرد؟"
+      },
+      "options": {
+        "en": [
+          "Cold front",
+          "Tropical cyclone",
+          "Warm front",
+          "Coriolis effect"
+        ],
+        "bm": [
+          "Front sejuk",
+          "Siklon tropika",
+          "Front panas",
+          "Kesan Coriolis"
+        ],
+        "ar": [
+          "الجبهة الباردة",
+          "الإعصار المداري",
+          "الجبهة الدافئة",
+          "تأثير كوريوليس"
+        ]
+      },
+      "answer": 2,
+      "explanation": {
+        "en": "Warm front — Boundary where advancing warm air moves over colder air.",
+        "bm": "Front panas — Sempadan udara panas bergerak naik di atas udara sejuk.",
+        "ar": "الجبهة الدافئة — حد تتقدم فيه كتلة هوائية دافئة فوق هواء أبرد."
+      }
+    },
+    {
+      "question": {
+        "en": "Which description best matches “Cold front”?",
+        "bm": "Huraian manakah paling tepat bagi “Front sejuk”?",
+        "ar": "أي وصف يناسب «الجبهة الباردة»؟"
+      },
+      "options": {
+        "en": [
+          "Boundary where advancing cold air forces warm air upward",
+          "Storm system typically developing between 30 and 60 degrees latitude",
+          "Atmospheric electrical discharge",
+          "Sound produced by rapid heating of air by lightning"
+        ],
+        "bm": [
+          "Sempadan udara sejuk menolak udara panas ke atas",
+          "Sistem ribut yang lazim terbentuk antara latitud 30 dan 60 darjah",
+          "Nyahcas elektrik atmosfera",
+          "Bunyi akibat pemanasan udara secara pantas oleh kilat"
+        ],
+        "ar": [
+          "حد يدفع فيه الهواء البارد الهواء الدافئ إلى أعلى",
+          "نظام عاصفة يتكون عادة بين درجتي عرض ٣٠ و٦٠",
+          "تفريغ كهربائي في الغلاف الجوي",
+          "صوت ينتج عن التسخين السريع للهواء بالبرق"
+        ]
+      },
+      "answer": 0,
+      "explanation": {
+        "en": "Cold front — Boundary where advancing cold air forces warm air upward.",
+        "bm": "Front sejuk — Sempadan udara sejuk menolak udara panas ke atas.",
+        "ar": "الجبهة الباردة — حد يدفع فيه الهواء البارد الهواء الدافئ إلى أعلى."
+      }
+    },
+    {
+      "question": {
+        "en": "Which term or reference matches this description: Effect of Earth's rotation on atmospheric circulation?",
+        "bm": "Istilah atau rujukan manakah sepadan dengan huraian ini: Kesan putaran bumi terhadap peredaran atmosfera?",
+        "ar": "أي مصطلح أو مرجع يطابق الوصف الآتي: أثر دوران الأرض في حركة الغلاف الجوي؟"
+      },
+      "options": {
+        "en": [
+          "Thunder",
+          "Cumulonimbus",
+          "Coriolis effect",
+          "Tropical cyclone"
+        ],
+        "bm": [
+          "Guruh",
+          "Kumulonimbus",
+          "Kesan Coriolis",
+          "Siklon tropika"
+        ],
+        "ar": [
+          "الرعد",
+          "السحب الركامية المزنية",
+          "تأثير كوريوليس",
+          "الإعصار المداري"
+        ]
+      },
+      "answer": 2,
+      "explanation": {
+        "en": "Coriolis effect — Effect of Earth's rotation on atmospheric circulation.",
+        "bm": "Kesan Coriolis — Kesan putaran bumi terhadap peredaran atmosfera.",
+        "ar": "تأثير كوريوليس — أثر دوران الأرض في حركة الغلاف الجوي."
+      }
+    },
+    {
+      "question": {
+        "en": "Which description best matches “Mid-latitude cyclone”?",
+        "bm": "Huraian manakah paling tepat bagi “Siklon latitud pertengahan”?",
+        "ar": "أي وصف يناسب «إعصار العروض الوسطى»؟"
+      },
+      "options": {
+        "en": [
+          "Storm system typically developing between 30 and 60 degrees latitude",
+          "Sound produced by rapid heating of air by lightning",
+          "Violently rotating air column touching the ground",
+          "Rotating storm system developing over warm oceans"
+        ],
+        "bm": [
+          "Sistem ribut yang lazim terbentuk antara latitud 30 dan 60 darjah",
+          "Bunyi akibat pemanasan udara secara pantas oleh kilat",
+          "Turus udara berputar kuat yang menyentuh bumi",
+          "Sistem ribut berputar yang terbentuk di lautan panas"
+        ],
+        "ar": [
+          "نظام عاصفة يتكون عادة بين درجتي عرض ٣٠ و٦٠",
+          "صوت ينتج عن التسخين السريع للهواء بالبرق",
+          "عمود هوائي شديد الدوران يلامس الأرض",
+          "نظام عاصفة دوارة يتكون فوق المحيطات الدافئة"
+        ]
+      },
+      "answer": 0,
+      "explanation": {
+        "en": "Mid-latitude cyclone — Storm system typically developing between 30 and 60 degrees latitude.",
+        "bm": "Siklon latitud pertengahan — Sistem ribut yang lazim terbentuk antara latitud 30 dan 60 darjah.",
+        "ar": "إعصار العروض الوسطى — نظام عاصفة يتكون عادة بين درجتي عرض ٣٠ و٦٠."
+      }
+    }
+  ],
+  "3": [
+    {
+      "question": {
+        "en": "Which term or reference matches this description: Verse describing Earth as a resting place and the sky as a structure?",
+        "bm": "Istilah atau rujukan manakah sepadan dengan huraian ini: Ayat menggambarkan bumi sebagai hamparan dan langit sebagai binaan?",
+        "ar": "أي مصطلح أو مرجع يطابق الوصف الآتي: آية تصف الأرض فراشا والسماء بناء؟"
+      },
+      "options": {
+        "en": [
+          "Al-Baqarah 2:22",
+          "71%",
+          "Topography",
+          "Evaporation"
+        ],
+        "bm": [
+          "Al-Baqarah 2:22",
+          "71%",
+          "Topografi",
+          "Penyejatan"
+        ],
+        "ar": [
+          "البقرة ٢٢",
+          "٧١٪",
+          "التضاريس",
+          "التبخر"
+        ]
+      },
+      "answer": 0,
+      "explanation": {
+        "en": "Al-Baqarah 2:22 — Verse describing Earth as a resting place and the sky as a structure.",
+        "bm": "Al-Baqarah 2:22 — Ayat menggambarkan bumi sebagai hamparan dan langit sebagai binaan.",
+        "ar": "البقرة ٢٢ — آية تصف الأرض فراشا والسماء بناء."
+      }
+    },
+    {
+      "question": {
+        "en": "Which description best matches “29%”?",
+        "bm": "Huraian manakah paling tepat bagi “29%”?",
+        "ar": "أي وصف يناسب «٢٩٪»؟"
+      },
+      "options": {
+        "en": [
+          "Water falling from clouds to Earth",
+          "Water supplied by rainfall that supports plant growth",
+          "Verse describing Earth as a resting place and the sky as a structure",
+          "Approximate proportion of Earth's surface covered by land"
+        ],
+        "bm": [
+          "Air yang turun dari awan ke bumi",
+          "Air daripada hujan yang menyokong pertumbuhan tumbuhan",
+          "Ayat menggambarkan bumi sebagai hamparan dan langit sebagai binaan",
+          "Anggaran peratus permukaan bumi yang diliputi daratan"
+        ],
+        "ar": [
+          "سقوط الماء من السحب إلى الأرض",
+          "ماء الهطول الذي يدعم نمو النباتات",
+          "آية تصف الأرض فراشا والسماء بناء",
+          "النسبة التقريبية لليابسة على سطح الأرض"
+        ]
+      },
+      "answer": 3,
+      "explanation": {
+        "en": "29% — Approximate proportion of Earth's surface covered by land.",
+        "bm": "29% — Anggaran peratus permukaan bumi yang diliputi daratan.",
+        "ar": "٢٩٪ — النسبة التقريبية لليابسة على سطح الأرض."
+      }
+    },
+    {
+      "question": {
+        "en": "Which term or reference matches this description: Approximate proportion of Earth's surface covered by water?",
+        "bm": "Istilah atau rujukan manakah sepadan dengan huraian ini: Anggaran peratus permukaan bumi yang diliputi air?",
+        "ar": "أي مصطلح أو مرجع يطابق الوصف الآتي: النسبة التقريبية للمياه على سطح الأرض؟"
+      },
+      "options": {
+        "en": [
+          "29%",
+          "Precipitation",
+          "71%",
+          "Hydrological cycle"
+        ],
+        "bm": [
+          "29%",
+          "Presipitasi",
+          "71%",
+          "Kitaran hidrologi"
+        ],
+        "ar": [
+          "٢٩٪",
+          "الهطول",
+          "٧١٪",
+          "الدورة المائية"
+        ]
+      },
+      "answer": 2,
+      "explanation": {
+        "en": "71% — Approximate proportion of Earth's surface covered by water.",
+        "bm": "71% — Anggaran peratus permukaan bumi yang diliputi air.",
+        "ar": "٧١٪ — النسبة التقريبية للمياه على سطح الأرض."
+      }
+    },
+    {
+      "question": {
+        "en": "Which description best matches “Hydrological cycle”?",
+        "bm": "Huraian manakah paling tepat bagi “Kitaran hidrologi”?",
+        "ar": "أي وصف يناسب «الدورة المائية»؟"
+      },
+      "options": {
+        "en": [
+          "Plant structure involved in seed protection and dispersal",
+          "Continuous circulation of water in nature",
+          "Conversion of water vapour into droplets",
+          "Verse describing Earth as a resting place and the sky as a structure"
+        ],
+        "bm": [
+          "Struktur tumbuhan yang melindungi dan menyebarkan biji benih",
+          "Peredaran air berterusan dalam alam",
+          "Perubahan wap air menjadi titisan",
+          "Ayat menggambarkan bumi sebagai hamparan dan langit sebagai binaan"
+        ],
+        "ar": [
+          "بنية نباتية تسهم في حماية البذور وانتشارها",
+          "دوران الماء المستمر في الطبيعة",
+          "تحول بخار الماء إلى قطرات",
+          "آية تصف الأرض فراشا والسماء بناء"
+        ]
+      },
+      "answer": 1,
+      "explanation": {
+        "en": "Hydrological cycle — Continuous circulation of water in nature.",
+        "bm": "Kitaran hidrologi — Peredaran air berterusan dalam alam.",
+        "ar": "الدورة المائية — دوران الماء المستمر في الطبيعة."
+      }
+    },
+    {
+      "question": {
+        "en": "Which term or reference matches this description: Conversion of liquid water into vapour?",
+        "bm": "Istilah atau rujukan manakah sepadan dengan huraian ini: Perubahan air cecair menjadi wap?",
+        "ar": "أي مصطلح أو مرجع يطابق الوصف الآتي: تحول الماء السائل إلى بخار؟"
+      },
+      "options": {
+        "en": [
+          "Condensation",
+          "29%",
+          "Evaporation",
+          "Hydrological cycle"
+        ],
+        "bm": [
+          "Pemeluwapan",
+          "29%",
+          "Penyejatan",
+          "Kitaran hidrologi"
+        ],
+        "ar": [
+          "التكاثف",
+          "٢٩٪",
+          "التبخر",
+          "الدورة المائية"
+        ]
+      },
+      "answer": 2,
+      "explanation": {
+        "en": "Evaporation — Conversion of liquid water into vapour.",
+        "bm": "Penyejatan — Perubahan air cecair menjadi wap.",
+        "ar": "التبخر — تحول الماء السائل إلى بخار."
+      }
+    },
+    {
+      "question": {
+        "en": "Which description best matches “Condensation”?",
+        "bm": "Huraian manakah paling tepat bagi “Pemeluwapan”?",
+        "ar": "أي وصف يناسب «التكاثف»؟"
+      },
+      "options": {
+        "en": [
+          "Verse describing Earth as a resting place and the sky as a structure",
+          "Plant structure involved in seed protection and dispersal",
+          "Water falling from clouds to Earth",
+          "Conversion of water vapour into droplets"
+        ],
+        "bm": [
+          "Ayat menggambarkan bumi sebagai hamparan dan langit sebagai binaan",
+          "Struktur tumbuhan yang melindungi dan menyebarkan biji benih",
+          "Air yang turun dari awan ke bumi",
+          "Perubahan wap air menjadi titisan"
+        ],
+        "ar": [
+          "آية تصف الأرض فراشا والسماء بناء",
+          "بنية نباتية تسهم في حماية البذور وانتشارها",
+          "سقوط الماء من السحب إلى الأرض",
+          "تحول بخار الماء إلى قطرات"
+        ]
+      },
+      "answer": 3,
+      "explanation": {
+        "en": "Condensation — Conversion of water vapour into droplets.",
+        "bm": "Pemeluwapan — Perubahan wap air menjadi titisan.",
+        "ar": "التكاثف — تحول بخار الماء إلى قطرات."
+      }
+    },
+    {
+      "question": {
+        "en": "Which term or reference matches this description: Water falling from clouds to Earth?",
+        "bm": "Istilah atau rujukan manakah sepadan dengan huraian ini: Air yang turun dari awan ke bumi?",
+        "ar": "أي مصطلح أو مرجع يطابق الوصف الآتي: سقوط الماء من السحب إلى الأرض؟"
+      },
+      "options": {
+        "en": [
+          "Al-Baqarah 2:22",
+          "Hydrological cycle",
+          "29%",
+          "Precipitation"
+        ],
+        "bm": [
+          "Al-Baqarah 2:22",
+          "Kitaran hidrologi",
+          "29%",
+          "Presipitasi"
+        ],
+        "ar": [
+          "البقرة ٢٢",
+          "الدورة المائية",
+          "٢٩٪",
+          "الهطول"
+        ]
+      },
+      "answer": 3,
+      "explanation": {
+        "en": "Precipitation — Water falling from clouds to Earth.",
+        "bm": "Presipitasi — Air yang turun dari awan ke bumi.",
+        "ar": "الهطول — سقوط الماء من السحب إلى الأرض."
+      }
+    },
+    {
+      "question": {
+        "en": "Which description best matches “Topography”?",
+        "bm": "Huraian manakah paling tepat bagi “Topografi”?",
+        "ar": "أي وصف يناسب «التضاريس»؟"
+      },
+      "options": {
+        "en": [
+          "Approximate proportion of Earth's surface covered by land",
+          "Physical features and relief of Earth's surface",
+          "Approximate proportion of Earth's surface covered by water",
+          "Water supplied by rainfall that supports plant growth"
+        ],
+        "bm": [
+          "Anggaran peratus permukaan bumi yang diliputi daratan",
+          "Ciri fizikal dan bentuk muka bumi",
+          "Anggaran peratus permukaan bumi yang diliputi air",
+          "Air daripada hujan yang menyokong pertumbuhan tumbuhan"
+        ],
+        "ar": [
+          "النسبة التقريبية لليابسة على سطح الأرض",
+          "المظاهر الطبيعية لسطح الأرض وارتفاعاته",
+          "النسبة التقريبية للمياه على سطح الأرض",
+          "ماء الهطول الذي يدعم نمو النباتات"
+        ]
+      },
+      "answer": 1,
+      "explanation": {
+        "en": "Topography — Physical features and relief of Earth's surface.",
+        "bm": "Topografi — Ciri fizikal dan bentuk muka bumi.",
+        "ar": "التضاريس — المظاهر الطبيعية لسطح الأرض وارتفاعاته."
+      }
+    },
+    {
+      "question": {
+        "en": "Which term or reference matches this description: Plant structure involved in seed protection and dispersal?",
+        "bm": "Istilah atau rujukan manakah sepadan dengan huraian ini: Struktur tumbuhan yang melindungi dan menyebarkan biji benih?",
+        "ar": "أي مصطلح أو مرجع يطابق الوصف الآتي: بنية نباتية تسهم في حماية البذور وانتشارها؟"
+      },
+      "options": {
+        "en": [
+          "Fruit",
+          "29%",
+          "Precipitation",
+          "Evaporation"
+        ],
+        "bm": [
+          "Buah",
+          "29%",
+          "Presipitasi",
+          "Penyejatan"
+        ],
+        "ar": [
+          "الثمرة",
+          "٢٩٪",
+          "الهطول",
+          "التبخر"
+        ]
+      },
+      "answer": 0,
+      "explanation": {
+        "en": "Fruit — Plant structure involved in seed protection and dispersal.",
+        "bm": "Buah — Struktur tumbuhan yang melindungi dan menyebarkan biji benih.",
+        "ar": "الثمرة — بنية نباتية تسهم في حماية البذور وانتشارها."
+      }
+    },
+    {
+      "question": {
+        "en": "Which description best matches “Rainwater”?",
+        "bm": "Huraian manakah paling tepat bagi “Air hujan”?",
+        "ar": "أي وصف يناسب «مياه الأمطار»؟"
+      },
+      "options": {
+        "en": [
+          "Water falling from clouds to Earth",
+          "Conversion of water vapour into droplets",
+          "Water supplied by rainfall that supports plant growth",
+          "Continuous circulation of water in nature"
+        ],
+        "bm": [
+          "Air yang turun dari awan ke bumi",
+          "Perubahan wap air menjadi titisan",
+          "Air daripada hujan yang menyokong pertumbuhan tumbuhan",
+          "Peredaran air berterusan dalam alam"
+        ],
+        "ar": [
+          "سقوط الماء من السحب إلى الأرض",
+          "تحول بخار الماء إلى قطرات",
+          "ماء الهطول الذي يدعم نمو النباتات",
+          "دوران الماء المستمر في الطبيعة"
+        ]
+      },
+      "answer": 2,
+      "explanation": {
+        "en": "Rainwater — Water supplied by rainfall that supports plant growth.",
+        "bm": "Air hujan — Air daripada hujan yang menyokong pertumbuhan tumbuhan.",
+        "ar": "مياه الأمطار — ماء الهطول الذي يدعم نمو النباتات."
+      }
+    }
+  ],
+  "4": [
+    {
+      "question": {
+        "en": "Which term or reference matches this description: Verse presenting the mosquito as a parable?",
+        "bm": "Istilah atau rujukan manakah sepadan dengan huraian ini: Ayat yang menjadikan nyamuk sebagai perumpamaan?",
+        "ar": "أي مصطلح أو مرجع يطابق الوصف الآتي: آية تضرب مثلا بالبعوضة؟"
+      },
+      "options": {
+        "en": [
+          "Thorax",
+          "Head",
+          "Diptera",
+          "Al-Baqarah 2:26"
+        ],
+        "bm": [
+          "Toraks",
+          "Kepala",
+          "Diptera",
+          "Al-Baqarah 2:26"
+        ],
+        "ar": [
+          "الصدر",
+          "الرأس",
+          "ثنائيات الأجنحة",
+          "البقرة ٢٦"
+        ]
+      },
+      "answer": 3,
+      "explanation": {
+        "en": "Al-Baqarah 2:26 — Verse presenting the mosquito as a parable.",
+        "bm": "Al-Baqarah 2:26 — Ayat yang menjadikan nyamuk sebagai perumpamaan.",
+        "ar": "البقرة ٢٦ — آية تضرب مثلا بالبعوضة."
+      }
+    },
+    {
+      "question": {
+        "en": "Which description best matches “Culicidae”?",
+        "bm": "Huraian manakah paling tepat bagi “Culicidae”?",
+        "ar": "أي وصف يناسب «فصيلة البعوضيات»؟"
+      },
+      "options": {
+        "en": [
+          "Body region carrying wings and three pairs of legs",
+          "Verse presenting the mosquito as a parable",
+          "Mosquito genus associated with malaria transmission",
+          "Scientific family of mosquitoes"
+        ],
+        "bm": [
+          "Bahagian badan yang mempunyai sayap dan tiga pasang kaki",
+          "Ayat yang menjadikan nyamuk sebagai perumpamaan",
+          "Genus nyamuk yang dikaitkan dengan penularan malaria",
+          "Famili saintifik nyamuk"
+        ],
+        "ar": [
+          "منطقة الجسم التي تحمل الأجنحة وثلاثة أزواج من الأرجل",
+          "آية تضرب مثلا بالبعوضة",
+          "جنس البعوض المرتبط بنقل الملاريا",
+          "الفصيلة العلمية للبعوض"
+        ]
+      },
+      "answer": 3,
+      "explanation": {
+        "en": "Culicidae — Scientific family of mosquitoes.",
+        "bm": "Culicidae — Famili saintifik nyamuk.",
+        "ar": "فصيلة البعوضيات — الفصيلة العلمية للبعوض."
+      }
+    },
+    {
+      "question": {
+        "en": "Which term or reference matches this description: Scientific order of mosquitoes?",
+        "bm": "Istilah atau rujukan manakah sepadan dengan huraian ini: Order saintifik nyamuk?",
+        "ar": "أي مصطلح أو مرجع يطابق الوصف الآتي: الرتبة العلمية للبعوض؟"
+      },
+      "options": {
+        "en": [
+          "Diptera",
+          "Olfaction",
+          "Aedes",
+          "Al-Baqarah 2:26"
+        ],
+        "bm": [
+          "Diptera",
+          "Deria bau",
+          "Aedes",
+          "Al-Baqarah 2:26"
+        ],
+        "ar": [
+          "ثنائيات الأجنحة",
+          "الشم",
+          "الزاعجة",
+          "البقرة ٢٦"
+        ]
+      },
+      "answer": 0,
+      "explanation": {
+        "en": "Diptera — Scientific order of mosquitoes.",
+        "bm": "Diptera — Order saintifik nyamuk.",
+        "ar": "ثنائيات الأجنحة — الرتبة العلمية للبعوض."
+      }
+    },
+    {
+      "question": {
+        "en": "Which description best matches “Head”?",
+        "bm": "Huraian manakah paling tepat bagi “Kepala”?",
+        "ar": "أي وصف يناسب «الرأس»؟"
+      },
+      "options": {
+        "en": [
+          "Scientific order of mosquitoes",
+          "Body region carrying wings and three pairs of legs",
+          "Body region containing compound eyes and antennae",
+          "Sense used to detect odours and chemical signals"
+        ],
+        "bm": [
+          "Order saintifik nyamuk",
+          "Bahagian badan yang mempunyai sayap dan tiga pasang kaki",
+          "Bahagian badan yang mempunyai mata majmuk dan antena",
+          "Deria untuk mengesan bau dan isyarat kimia"
+        ],
+        "ar": [
+          "الرتبة العلمية للبعوض",
+          "منطقة الجسم التي تحمل الأجنحة وثلاثة أزواج من الأرجل",
+          "منطقة الجسم التي تحمل العيون المركبة وقرون الاستشعار",
+          "حاسة كشف الروائح والإشارات الكيميائية"
+        ]
+      },
+      "answer": 2,
+      "explanation": {
+        "en": "Head — Body region containing compound eyes and antennae.",
+        "bm": "Kepala — Bahagian badan yang mempunyai mata majmuk dan antena.",
+        "ar": "الرأس — منطقة الجسم التي تحمل العيون المركبة وقرون الاستشعار."
+      }
+    },
+    {
+      "question": {
+        "en": "Which term or reference matches this description: Body region carrying wings and three pairs of legs?",
+        "bm": "Istilah atau rujukan manakah sepadan dengan huraian ini: Bahagian badan yang mempunyai sayap dan tiga pasang kaki?",
+        "ar": "أي مصطلح أو مرجع يطابق الوصف الآتي: منطقة الجسم التي تحمل الأجنحة وثلاثة أزواج من الأرجل؟"
+      },
+      "options": {
+        "en": [
+          "Al-Baqarah 2:26",
+          "Thermoreception",
+          "Head",
+          "Thorax"
+        ],
+        "bm": [
+          "Al-Baqarah 2:26",
+          "Pengesanan suhu",
+          "Kepala",
+          "Toraks"
+        ],
+        "ar": [
+          "البقرة ٢٦",
+          "استقبال الحرارة",
+          "الرأس",
+          "الصدر"
+        ]
+      },
+      "answer": 3,
+      "explanation": {
+        "en": "Thorax — Body region carrying wings and three pairs of legs.",
+        "bm": "Toraks — Bahagian badan yang mempunyai sayap dan tiga pasang kaki.",
+        "ar": "الصدر — منطقة الجسم التي تحمل الأجنحة وثلاثة أزواج من الأرجل."
+      }
+    },
+    {
+      "question": {
+        "en": "Which description best matches “Abdomen”?",
+        "bm": "Huraian manakah paling tepat bagi “Abdomen”?",
+        "ar": "أي وصف يناسب «البطن»؟"
+      },
+      "options": {
+        "en": [
+          "Sense used to detect odours and chemical signals",
+          "Body region containing digestive and reproductive organs",
+          "Ability to detect temperature differences",
+          "Body region containing compound eyes and antennae"
+        ],
+        "bm": [
+          "Deria untuk mengesan bau dan isyarat kimia",
+          "Bahagian badan yang mengandungi organ pencernaan dan pembiakan",
+          "Keupayaan mengesan perbezaan suhu",
+          "Bahagian badan yang mempunyai mata majmuk dan antena"
+        ],
+        "ar": [
+          "حاسة كشف الروائح والإشارات الكيميائية",
+          "منطقة الجسم التي تضم أعضاء الهضم والتكاثر",
+          "القدرة على كشف اختلاف درجات الحرارة",
+          "منطقة الجسم التي تحمل العيون المركبة وقرون الاستشعار"
+        ]
+      },
+      "answer": 1,
+      "explanation": {
+        "en": "Abdomen — Body region containing digestive and reproductive organs.",
+        "bm": "Abdomen — Bahagian badan yang mengandungi organ pencernaan dan pembiakan.",
+        "ar": "البطن — منطقة الجسم التي تضم أعضاء الهضم والتكاثر."
+      }
+    },
+    {
+      "question": {
+        "en": "Which term or reference matches this description: Sense used to detect odours and chemical signals?",
+        "bm": "Istilah atau rujukan manakah sepadan dengan huraian ini: Deria untuk mengesan bau dan isyarat kimia?",
+        "ar": "أي مصطلح أو مرجع يطابق الوصف الآتي: حاسة كشف الروائح والإشارات الكيميائية؟"
+      },
+      "options": {
+        "en": [
+          "Culicidae",
+          "Head",
+          "Olfaction",
+          "Al-Baqarah 2:26"
+        ],
+        "bm": [
+          "Culicidae",
+          "Kepala",
+          "Deria bau",
+          "Al-Baqarah 2:26"
+        ],
+        "ar": [
+          "فصيلة البعوضيات",
+          "الرأس",
+          "الشم",
+          "البقرة ٢٦"
+        ]
+      },
+      "answer": 2,
+      "explanation": {
+        "en": "Olfaction — Sense used to detect odours and chemical signals.",
+        "bm": "Deria bau — Deria untuk mengesan bau dan isyarat kimia.",
+        "ar": "الشم — حاسة كشف الروائح والإشارات الكيميائية."
+      }
+    },
+    {
+      "question": {
+        "en": "Which description best matches “Thermoreception”?",
+        "bm": "Huraian manakah paling tepat bagi “Pengesanan suhu”?",
+        "ar": "أي وصف يناسب «استقبال الحرارة»؟"
+      },
+      "options": {
+        "en": [
+          "Mosquito genus associated with dengue transmission",
+          "Body region containing compound eyes and antennae",
+          "Ability to detect temperature differences",
+          "Body region carrying wings and three pairs of legs"
+        ],
+        "bm": [
+          "Genus nyamuk yang dikaitkan dengan penularan denggi",
+          "Bahagian badan yang mempunyai mata majmuk dan antena",
+          "Keupayaan mengesan perbezaan suhu",
+          "Bahagian badan yang mempunyai sayap dan tiga pasang kaki"
+        ],
+        "ar": [
+          "جنس البعوض المرتبط بنقل حمى الضنك",
+          "منطقة الجسم التي تحمل العيون المركبة وقرون الاستشعار",
+          "القدرة على كشف اختلاف درجات الحرارة",
+          "منطقة الجسم التي تحمل الأجنحة وثلاثة أزواج من الأرجل"
+        ]
+      },
+      "answer": 2,
+      "explanation": {
+        "en": "Thermoreception — Ability to detect temperature differences.",
+        "bm": "Pengesanan suhu — Keupayaan mengesan perbezaan suhu.",
+        "ar": "استقبال الحرارة — القدرة على كشف اختلاف درجات الحرارة."
+      }
+    },
+    {
+      "question": {
+        "en": "Which term or reference matches this description: Mosquito genus associated with malaria transmission?",
+        "bm": "Istilah atau rujukan manakah sepadan dengan huraian ini: Genus nyamuk yang dikaitkan dengan penularan malaria?",
+        "ar": "أي مصطلح أو مرجع يطابق الوصف الآتي: جنس البعوض المرتبط بنقل الملاريا؟"
+      },
+      "options": {
+        "en": [
+          "Thorax",
+          "Head",
+          "Anopheles",
+          "Diptera"
+        ],
+        "bm": [
+          "Toraks",
+          "Kepala",
+          "Anopheles",
+          "Diptera"
+        ],
+        "ar": [
+          "الصدر",
+          "الرأس",
+          "الأنوفيلة",
+          "ثنائيات الأجنحة"
+        ]
+      },
+      "answer": 2,
+      "explanation": {
+        "en": "Anopheles — Mosquito genus associated with malaria transmission.",
+        "bm": "Anopheles — Genus nyamuk yang dikaitkan dengan penularan malaria.",
+        "ar": "الأنوفيلة — جنس البعوض المرتبط بنقل الملاريا."
+      }
+    },
+    {
+      "question": {
+        "en": "Which description best matches “Aedes”?",
+        "bm": "Huraian manakah paling tepat bagi “Aedes”?",
+        "ar": "أي وصف يناسب «الزاعجة»؟"
+      },
+      "options": {
+        "en": [
+          "Mosquito genus associated with malaria transmission",
+          "Scientific family of mosquitoes",
+          "Verse presenting the mosquito as a parable",
+          "Mosquito genus associated with dengue transmission"
+        ],
+        "bm": [
+          "Genus nyamuk yang dikaitkan dengan penularan malaria",
+          "Famili saintifik nyamuk",
+          "Ayat yang menjadikan nyamuk sebagai perumpamaan",
+          "Genus nyamuk yang dikaitkan dengan penularan denggi"
+        ],
+        "ar": [
+          "جنس البعوض المرتبط بنقل الملاريا",
+          "الفصيلة العلمية للبعوض",
+          "آية تضرب مثلا بالبعوضة",
+          "جنس البعوض المرتبط بنقل حمى الضنك"
+        ]
+      },
+      "answer": 3,
+      "explanation": {
+        "en": "Aedes — Mosquito genus associated with dengue transmission.",
+        "bm": "Aedes — Genus nyamuk yang dikaitkan dengan penularan denggi.",
+        "ar": "الزاعجة — جنس البعوض المرتبط بنقل حمى الضنك."
+      }
+    }
+  ],
+  "5": [
+    {
+      "question": {
+        "en": "Which term or reference matches this description: Verse comparing hardened hearts to stones?",
+        "bm": "Istilah atau rujukan manakah sepadan dengan huraian ini: Ayat membandingkan hati yang keras dengan batu?",
+        "ar": "أي مصطلح أو مرجع يطابق الوصف الآتي: آية تشبه القلوب القاسية بالحجارة؟"
+      },
+      "options": {
+        "en": [
+          "Saturation zone",
+          "Infiltration",
+          "Al-Baqarah 2:74",
+          "Groundwater"
+        ],
+        "bm": [
+          "Zon tepu",
+          "Infiltrasi",
+          "Al-Baqarah 2:74",
+          "Air bawah tanah"
+        ],
+        "ar": [
+          "منطقة التشبع",
+          "التسرب",
+          "البقرة ٧٤",
+          "المياه الجوفية"
+        ]
+      },
+      "answer": 2,
+      "explanation": {
+        "en": "Al-Baqarah 2:74 — Verse comparing hardened hearts to stones.",
+        "bm": "Al-Baqarah 2:74 — Ayat membandingkan hati yang keras dengan batu.",
+        "ar": "البقرة ٧٤ — آية تشبه القلوب القاسية بالحجارة."
+      }
+    },
+    {
+      "question": {
+        "en": "Which description best matches “Porosity”?",
+        "bm": "Huraian manakah paling tepat bagi “Keliangan”?",
+        "ar": "أي وصف يناسب «المسامية»؟"
+      },
+      "options": {
+        "en": [
+          "Water stored beneath Earth's surface",
+          "Entry of surface water into soil",
+          "Verse comparing hardened hearts to stones",
+          "Proportion of void spaces in a material"
+        ],
+        "bm": [
+          "Air yang tersimpan di bawah permukaan bumi",
+          "Kemasukan air permukaan ke dalam tanah",
+          "Ayat membandingkan hati yang keras dengan batu",
+          "Nisbah ruang liang dalam bahan"
+        ],
+        "ar": [
+          "الماء المخزون تحت سطح الأرض",
+          "دخول المياه السطحية إلى التربة",
+          "آية تشبه القلوب القاسية بالحجارة",
+          "نسبة الفراغات في المادة"
+        ]
+      },
+      "answer": 3,
+      "explanation": {
+        "en": "Porosity — Proportion of void spaces in a material.",
+        "bm": "Keliangan — Nisbah ruang liang dalam bahan.",
+        "ar": "المسامية — نسبة الفراغات في المادة."
+      }
+    },
+    {
+      "question": {
+        "en": "Which term or reference matches this description: Ability of material to transmit water?",
+        "bm": "Istilah atau rujukan manakah sepadan dengan huraian ini: Keupayaan bahan mengalirkan air?",
+        "ar": "أي مصطلح أو مرجع يطابق الوصف الآتي: قدرة المادة على تمرير الماء؟"
+      },
+      "options": {
+        "en": [
+          "Surface runoff",
+          "Spring",
+          "Permeability",
+          "Groundwater"
+        ],
+        "bm": [
+          "Larian permukaan",
+          "Mata air",
+          "Ketelapan",
+          "Air bawah tanah"
+        ],
+        "ar": [
+          "الجريان السطحي",
+          "النبع",
+          "النفاذية",
+          "المياه الجوفية"
+        ]
+      },
+      "answer": 2,
+      "explanation": {
+        "en": "Permeability — Ability of material to transmit water.",
+        "bm": "Ketelapan — Keupayaan bahan mengalirkan air.",
+        "ar": "النفاذية — قدرة المادة على تمرير الماء."
+      }
+    },
+    {
+      "question": {
+        "en": "Which description best matches “Infiltration”?",
+        "bm": "Huraian manakah paling tepat bagi “Infiltrasi”?",
+        "ar": "أي وصف يناسب «التسرب»؟"
+      },
+      "options": {
+        "en": [
+          "Verse comparing hardened hearts to stones",
+          "Natural emergence of groundwater at the surface",
+          "Water stored beneath Earth's surface",
+          "Entry of surface water into soil"
+        ],
+        "bm": [
+          "Ayat membandingkan hati yang keras dengan batu",
+          "Keluaran semula jadi air bawah tanah di permukaan",
+          "Air yang tersimpan di bawah permukaan bumi",
+          "Kemasukan air permukaan ke dalam tanah"
+        ],
+        "ar": [
+          "آية تشبه القلوب القاسية بالحجارة",
+          "خروج المياه الجوفية طبيعيا إلى السطح",
+          "الماء المخزون تحت سطح الأرض",
+          "دخول المياه السطحية إلى التربة"
+        ]
+      },
+      "answer": 3,
+      "explanation": {
+        "en": "Infiltration — Entry of surface water into soil.",
+        "bm": "Infiltrasi — Kemasukan air permukaan ke dalam tanah.",
+        "ar": "التسرب — دخول المياه السطحية إلى التربة."
+      }
+    },
+    {
+      "question": {
+        "en": "Which term or reference matches this description: Water stored beneath Earth's surface?",
+        "bm": "Istilah atau rujukan manakah sepadan dengan huraian ini: Air yang tersimpan di bawah permukaan bumi?",
+        "ar": "أي مصطلح أو مرجع يطابق الوصف الآتي: الماء المخزون تحت سطح الأرض؟"
+      },
+      "options": {
+        "en": [
+          "Al-Baqarah 2:74",
+          "Groundwater",
+          "Rock fracture",
+          "Spring"
+        ],
+        "bm": [
+          "Al-Baqarah 2:74",
+          "Air bawah tanah",
+          "Rekahan batuan",
+          "Mata air"
+        ],
+        "ar": [
+          "البقرة ٧٤",
+          "المياه الجوفية",
+          "شق صخري",
+          "النبع"
+        ]
+      },
+      "answer": 1,
+      "explanation": {
+        "en": "Groundwater — Water stored beneath Earth's surface.",
+        "bm": "Air bawah tanah — Air yang tersimpan di bawah permukaan bumi.",
+        "ar": "المياه الجوفية — الماء المخزون تحت سطح الأرض."
+      }
+    },
+    {
+      "question": {
+        "en": "Which description best matches “Spring”?",
+        "bm": "Huraian manakah paling tepat bagi “Mata air”?",
+        "ar": "أي وصف يناسب «النبع»؟"
+      },
+      "options": {
+        "en": [
+          "Zone where interconnected pores are filled with water",
+          "Proportion of void spaces in a material",
+          "Natural emergence of groundwater at the surface",
+          "Verse comparing hardened hearts to stones"
+        ],
+        "bm": [
+          "Zon yang liang bersambung dipenuhi air",
+          "Nisbah ruang liang dalam bahan",
+          "Keluaran semula jadi air bawah tanah di permukaan",
+          "Ayat membandingkan hati yang keras dengan batu"
+        ],
+        "ar": [
+          "منطقة تمتلئ مسامها المتصلة بالماء",
+          "نسبة الفراغات في المادة",
+          "خروج المياه الجوفية طبيعيا إلى السطح",
+          "آية تشبه القلوب القاسية بالحجارة"
+        ]
+      },
+      "answer": 2,
+      "explanation": {
+        "en": "Spring — Natural emergence of groundwater at the surface.",
+        "bm": "Mata air — Keluaran semula jadi air bawah tanah di permukaan.",
+        "ar": "النبع — خروج المياه الجوفية طبيعيا إلى السطح."
+      }
+    },
+    {
+      "question": {
+        "en": "Which term or reference matches this description: Zone where pores contain both air and water?",
+        "bm": "Istilah atau rujukan manakah sepadan dengan huraian ini: Zon yang liang mengandungi udara dan air?",
+        "ar": "أي مصطلح أو مرجع يطابق الوصف الآتي: منطقة تحتوي مسامها على الهواء والماء؟"
+      },
+      "options": {
+        "en": [
+          "Al-Baqarah 2:74",
+          "Vadose zone",
+          "Saturation zone",
+          "Infiltration"
+        ],
+        "bm": [
+          "Al-Baqarah 2:74",
+          "Zon pengudaraan",
+          "Zon tepu",
+          "Infiltrasi"
+        ],
+        "ar": [
+          "البقرة ٧٤",
+          "المنطقة غير المشبعة",
+          "منطقة التشبع",
+          "التسرب"
+        ]
+      },
+      "answer": 1,
+      "explanation": {
+        "en": "Vadose zone — Zone where pores contain both air and water.",
+        "bm": "Zon pengudaraan — Zon yang liang mengandungi udara dan air.",
+        "ar": "المنطقة غير المشبعة — منطقة تحتوي مسامها على الهواء والماء."
+      }
+    },
+    {
+      "question": {
+        "en": "Which description best matches “Saturation zone”?",
+        "bm": "Huraian manakah paling tepat bagi “Zon tepu”?",
+        "ar": "أي وصف يناسب «منطقة التشبع»؟"
+      },
+      "options": {
+        "en": [
+          "Natural emergence of groundwater at the surface",
+          "Zone where interconnected pores are filled with water",
+          "Proportion of void spaces in a material",
+          "Zone where pores contain both air and water"
+        ],
+        "bm": [
+          "Keluaran semula jadi air bawah tanah di permukaan",
+          "Zon yang liang bersambung dipenuhi air",
+          "Nisbah ruang liang dalam bahan",
+          "Zon yang liang mengandungi udara dan air"
+        ],
+        "ar": [
+          "خروج المياه الجوفية طبيعيا إلى السطح",
+          "منطقة تمتلئ مسامها المتصلة بالماء",
+          "نسبة الفراغات في المادة",
+          "منطقة تحتوي مسامها على الهواء والماء"
+        ]
+      },
+      "answer": 1,
+      "explanation": {
+        "en": "Saturation zone — Zone where interconnected pores are filled with water.",
+        "bm": "Zon tepu — Zon yang liang bersambung dipenuhi air.",
+        "ar": "منطقة التشبع — منطقة تمتلئ مسامها المتصلة بالماء."
+      }
+    },
+    {
+      "question": {
+        "en": "Which term or reference matches this description: Water flowing over the land surface?",
+        "bm": "Istilah atau rujukan manakah sepadan dengan huraian ini: Air yang mengalir di atas permukaan tanah?",
+        "ar": "أي مصطلح أو مرجع يطابق الوصف الآتي: ماء يجري فوق سطح الأرض؟"
+      },
+      "options": {
+        "en": [
+          "Infiltration",
+          "Spring",
+          "Surface runoff",
+          "Permeability"
+        ],
+        "bm": [
+          "Infiltrasi",
+          "Mata air",
+          "Larian permukaan",
+          "Ketelapan"
+        ],
+        "ar": [
+          "التسرب",
+          "النبع",
+          "الجريان السطحي",
+          "النفاذية"
+        ]
+      },
+      "answer": 2,
+      "explanation": {
+        "en": "Surface runoff — Water flowing over the land surface.",
+        "bm": "Larian permukaan — Air yang mengalir di atas permukaan tanah.",
+        "ar": "الجريان السطحي — ماء يجري فوق سطح الأرض."
+      }
+    },
+    {
+      "question": {
+        "en": "Which description best matches “Rock fracture”?",
+        "bm": "Huraian manakah paling tepat bagi “Rekahan batuan”?",
+        "ar": "أي وصف يناسب «شق صخري»؟"
+      },
+      "options": {
+        "en": [
+          "Natural emergence of groundwater at the surface",
+          "Zone where interconnected pores are filled with water",
+          "Zone where pores contain both air and water",
+          "Crack in rock that may provide a water pathway"
+        ],
+        "bm": [
+          "Keluaran semula jadi air bawah tanah di permukaan",
+          "Zon yang liang bersambung dipenuhi air",
+          "Zon yang liang mengandungi udara dan air",
+          "Rekahan batu yang boleh menjadi laluan air"
+        ],
+        "ar": [
+          "خروج المياه الجوفية طبيعيا إلى السطح",
+          "منطقة تمتلئ مسامها المتصلة بالماء",
+          "منطقة تحتوي مسامها على الهواء والماء",
+          "شق في الصخر قد يشكل مسارا للماء"
+        ]
+      },
+      "answer": 3,
+      "explanation": {
+        "en": "Rock fracture — Crack in rock that may provide a water pathway.",
+        "bm": "Rekahan batuan — Rekahan batu yang boleh menjadi laluan air.",
+        "ar": "شق صخري — شق في الصخر قد يشكل مسارا للماء."
+      }
+    }
+  ],
+  "6": [
+    {
+      "question": {
+        "en": "Which term or reference matches this description: Verse discussing menstruation and marital rulings?",
+        "bm": "Istilah atau rujukan manakah sepadan dengan huraian ini: Ayat membincangkan haid dan hukum hubungan suami isteri?",
+        "ar": "أي مصطلح أو مرجع يطابق الوصف الآتي: آية تتناول الحيض وأحكام العلاقة الزوجية؟"
+      },
+      "options": {
+        "en": [
+          "Al-Baqarah 2:222",
+          "Ovary",
+          "Islamic moderation",
+          "Menstruation"
+        ],
+        "bm": [
+          "Al-Baqarah 2:222",
+          "Ovari",
+          "Kesederhanaan Islam",
+          "Haid"
+        ],
+        "ar": [
+          "البقرة ٢٢٢",
+          "المبيض",
+          "الاعتدال الإسلامي",
+          "الحيض"
+        ]
+      },
+      "answer": 0,
+      "explanation": {
+        "en": "Al-Baqarah 2:222 — Verse discussing menstruation and marital rulings.",
+        "bm": "Al-Baqarah 2:222 — Ayat membincangkan haid dan hukum hubungan suami isteri.",
+        "ar": "البقرة ٢٢٢ — آية تتناول الحيض وأحكام العلاقة الزوجية."
+      }
+    },
+    {
+      "question": {
+        "en": "Which description best matches “Adha”?",
+        "bm": "Huraian manakah paling tepat bagi “Adha”?",
+        "ar": "أي وصف يناسب «أذى»؟"
+      },
+      "options": {
+        "en": [
+          "Quranic term associated with menstrual discomfort",
+          "Bleeding distinguished from normal menstruation in Islamic law",
+          "Verse discussing menstruation and marital rulings",
+          "Inner lining of the uterus"
+        ],
+        "bm": [
+          "Istilah al-Quran yang berkaitan ketidakselesaan haid",
+          "Pendarahan yang dibezakan daripada haid dalam hukum Islam",
+          "Ayat membincangkan haid dan hukum hubungan suami isteri",
+          "Lapisan dalaman rahim"
+        ],
+        "ar": [
+          "لفظ قرآني يرتبط بالأذى المصاحب للحيض",
+          "نزف يميز عن الحيض في الأحكام الشرعية",
+          "آية تتناول الحيض وأحكام العلاقة الزوجية",
+          "الطبقة الداخلية للرحم"
+        ]
+      },
+      "answer": 0,
+      "explanation": {
+        "en": "Adha — Quranic term associated with menstrual discomfort.",
+        "bm": "Adha — Istilah al-Quran yang berkaitan ketidakselesaan haid.",
+        "ar": "أذى — لفظ قرآني يرتبط بالأذى المصاحب للحيض."
+      }
+    },
+    {
+      "question": {
+        "en": "Which term or reference matches this description: Cyclical shedding of the uterine lining?",
+        "bm": "Istilah atau rujukan manakah sepadan dengan huraian ini: Peluruhan lapisan rahim secara berkitar?",
+        "ar": "أي مصطلح أو مرجع يطابق الوصف الآتي: انسلاخ بطانة الرحم بصورة دورية؟"
+      },
+      "options": {
+        "en": [
+          "Endometrium",
+          "Menstruation",
+          "Menstrual cramps",
+          "Hormonal regulation"
+        ],
+        "bm": [
+          "Endometrium",
+          "Haid",
+          "Senggugut",
+          "Pengawalan hormon"
+        ],
+        "ar": [
+          "بطانة الرحم",
+          "الحيض",
+          "تقلصات الحيض",
+          "التنظيم الهرموني"
+        ]
+      },
+      "answer": 1,
+      "explanation": {
+        "en": "Menstruation — Cyclical shedding of the uterine lining.",
+        "bm": "Haid — Peluruhan lapisan rahim secara berkitar.",
+        "ar": "الحيض — انسلاخ بطانة الرحم بصورة دورية."
+      }
+    },
+    {
+      "question": {
+        "en": "Which description best matches “Endometrium”?",
+        "bm": "Huraian manakah paling tepat bagi “Endometrium”?",
+        "ar": "أي وصف يناسب «بطانة الرحم»؟"
+      },
+      "options": {
+        "en": [
+          "Organ that releases eggs",
+          "Approach that does not socially isolate menstruating women",
+          "Bleeding distinguished from normal menstruation in Islamic law",
+          "Inner lining of the uterus"
+        ],
+        "bm": [
+          "Organ yang membebaskan ovum",
+          "Pendekatan yang tidak mengasingkan wanita haid daripada masyarakat",
+          "Pendarahan yang dibezakan daripada haid dalam hukum Islam",
+          "Lapisan dalaman rahim"
+        ],
+        "ar": [
+          "عضو يطلق البويضات",
+          "منهج لا يعزل المرأة الحائض اجتماعيا",
+          "نزف يميز عن الحيض في الأحكام الشرعية",
+          "الطبقة الداخلية للرحم"
+        ]
+      },
+      "answer": 3,
+      "explanation": {
+        "en": "Endometrium — Inner lining of the uterus.",
+        "bm": "Endometrium — Lapisan dalaman rahim.",
+        "ar": "بطانة الرحم — الطبقة الداخلية للرحم."
+      }
+    },
+    {
+      "question": {
+        "en": "Which term or reference matches this description: Release of an egg from an ovary?",
+        "bm": "Istilah atau rujukan manakah sepadan dengan huraian ini: Pembebasan ovum daripada ovari?",
+        "ar": "أي مصطلح أو مرجع يطابق الوصف الآتي: خروج البويضة من المبيض؟"
+      },
+      "options": {
+        "en": [
+          "Ovulation",
+          "Islamic moderation",
+          "Istihadah",
+          "Adha"
+        ],
+        "bm": [
+          "Ovulasi",
+          "Kesederhanaan Islam",
+          "Istihadah",
+          "Adha"
+        ],
+        "ar": [
+          "الإباضة",
+          "الاعتدال الإسلامي",
+          "الاستحاضة",
+          "أذى"
+        ]
+      },
+      "answer": 0,
+      "explanation": {
+        "en": "Ovulation — Release of an egg from an ovary.",
+        "bm": "Ovulasi — Pembebasan ovum daripada ovari.",
+        "ar": "الإباضة — خروج البويضة من المبيض."
+      }
+    },
+    {
+      "question": {
+        "en": "Which description best matches “Ovary”?",
+        "bm": "Huraian manakah paling tepat bagi “Ovari”?",
+        "ar": "أي وصف يناسب «المبيض»؟"
+      },
+      "options": {
+        "en": [
+          "Organ that releases eggs",
+          "Inner lining of the uterus",
+          "Quranic term associated with menstrual discomfort",
+          "Bleeding distinguished from normal menstruation in Islamic law"
+        ],
+        "bm": [
+          "Organ yang membebaskan ovum",
+          "Lapisan dalaman rahim",
+          "Istilah al-Quran yang berkaitan ketidakselesaan haid",
+          "Pendarahan yang dibezakan daripada haid dalam hukum Islam"
+        ],
+        "ar": [
+          "عضو يطلق البويضات",
+          "الطبقة الداخلية للرحم",
+          "لفظ قرآني يرتبط بالأذى المصاحب للحيض",
+          "نزف يميز عن الحيض في الأحكام الشرعية"
+        ]
+      },
+      "answer": 0,
+      "explanation": {
+        "en": "Ovary — Organ that releases eggs.",
+        "bm": "Ovari — Organ yang membebaskan ovum.",
+        "ar": "المبيض — عضو يطلق البويضات."
+      }
+    },
+    {
+      "question": {
+        "en": "Which term or reference matches this description: Bleeding distinguished from normal menstruation in Islamic law?",
+        "bm": "Istilah atau rujukan manakah sepadan dengan huraian ini: Pendarahan yang dibezakan daripada haid dalam hukum Islam?",
+        "ar": "أي مصطلح أو مرجع يطابق الوصف الآتي: نزف يميز عن الحيض في الأحكام الشرعية؟"
+      },
+      "options": {
+        "en": [
+          "Al-Baqarah 2:222",
+          "Istihadah",
+          "Ovulation",
+          "Hormonal regulation"
+        ],
+        "bm": [
+          "Al-Baqarah 2:222",
+          "Istihadah",
+          "Ovulasi",
+          "Pengawalan hormon"
+        ],
+        "ar": [
+          "البقرة ٢٢٢",
+          "الاستحاضة",
+          "الإباضة",
+          "التنظيم الهرموني"
+        ]
+      },
+      "answer": 1,
+      "explanation": {
+        "en": "Istihadah — Bleeding distinguished from normal menstruation in Islamic law.",
+        "bm": "Istihadah — Pendarahan yang dibezakan daripada haid dalam hukum Islam.",
+        "ar": "الاستحاضة — نزف يميز عن الحيض في الأحكام الشرعية."
+      }
+    },
+    {
+      "question": {
+        "en": "Which description best matches “Menstrual cramps”?",
+        "bm": "Huraian manakah paling tepat bagi “Senggugut”?",
+        "ar": "أي وصف يناسب «تقلصات الحيض»؟"
+      },
+      "options": {
+        "en": [
+          "Physical discomfort associated with uterine contractions",
+          "Bleeding distinguished from normal menstruation in Islamic law",
+          "Organ that releases eggs",
+          "Verse discussing menstruation and marital rulings"
+        ],
+        "bm": [
+          "Ketidakselesaan fizikal berkaitan pengecutan rahim",
+          "Pendarahan yang dibezakan daripada haid dalam hukum Islam",
+          "Organ yang membebaskan ovum",
+          "Ayat membincangkan haid dan hukum hubungan suami isteri"
+        ],
+        "ar": [
+          "ألم جسدي يرتبط بتقلصات الرحم",
+          "نزف يميز عن الحيض في الأحكام الشرعية",
+          "عضو يطلق البويضات",
+          "آية تتناول الحيض وأحكام العلاقة الزوجية"
+        ]
+      },
+      "answer": 0,
+      "explanation": {
+        "en": "Menstrual cramps — Physical discomfort associated with uterine contractions.",
+        "bm": "Senggugut — Ketidakselesaan fizikal berkaitan pengecutan rahim.",
+        "ar": "تقلصات الحيض — ألم جسدي يرتبط بتقلصات الرحم."
+      }
+    },
+    {
+      "question": {
+        "en": "Which term or reference matches this description: Process coordinating the menstrual cycle?",
+        "bm": "Istilah atau rujukan manakah sepadan dengan huraian ini: Proses menyelaraskan kitaran haid?",
+        "ar": "أي مصطلح أو مرجع يطابق الوصف الآتي: عملية تنظم الدورة الشهرية؟"
+      },
+      "options": {
+        "en": [
+          "Menstruation",
+          "Hormonal regulation",
+          "Menstrual cramps",
+          "Ovulation"
+        ],
+        "bm": [
+          "Haid",
+          "Pengawalan hormon",
+          "Senggugut",
+          "Ovulasi"
+        ],
+        "ar": [
+          "الحيض",
+          "التنظيم الهرموني",
+          "تقلصات الحيض",
+          "الإباضة"
+        ]
+      },
+      "answer": 1,
+      "explanation": {
+        "en": "Hormonal regulation — Process coordinating the menstrual cycle.",
+        "bm": "Pengawalan hormon — Proses menyelaraskan kitaran haid.",
+        "ar": "التنظيم الهرموني — عملية تنظم الدورة الشهرية."
+      }
+    },
+    {
+      "question": {
+        "en": "Which description best matches “Islamic moderation”?",
+        "bm": "Huraian manakah paling tepat bagi “Kesederhanaan Islam”?",
+        "ar": "أي وصف يناسب «الاعتدال الإسلامي»؟"
+      },
+      "options": {
+        "en": [
+          "Organ that releases eggs",
+          "Approach that does not socially isolate menstruating women",
+          "Process coordinating the menstrual cycle",
+          "Quranic term associated with menstrual discomfort"
+        ],
+        "bm": [
+          "Organ yang membebaskan ovum",
+          "Pendekatan yang tidak mengasingkan wanita haid daripada masyarakat",
+          "Proses menyelaraskan kitaran haid",
+          "Istilah al-Quran yang berkaitan ketidakselesaan haid"
+        ],
+        "ar": [
+          "عضو يطلق البويضات",
+          "منهج لا يعزل المرأة الحائض اجتماعيا",
+          "عملية تنظم الدورة الشهرية",
+          "لفظ قرآني يرتبط بالأذى المصاحب للحيض"
+        ]
+      },
+      "answer": 1,
+      "explanation": {
+        "en": "Islamic moderation — Approach that does not socially isolate menstruating women.",
+        "bm": "Kesederhanaan Islam — Pendekatan yang tidak mengasingkan wanita haid daripada masyarakat.",
+        "ar": "الاعتدال الإسلامي — منهج لا يعزل المرأة الحائض اجتماعيا."
+      }
+    }
+  ],
+  "7": [
+    {
+      "question": {
+        "en": "Which term or reference matches this description: Verse mentioning replacement of burned skin?",
+        "bm": "Istilah atau rujukan manakah sepadan dengan huraian ini: Ayat menyebut penggantian kulit yang terbakar?",
+        "ar": "أي مصطلح أو مرجع يطابق الوصف الآتي: آية تذكر تبديل الجلود الناضجة بالنار؟"
+      },
+      "options": {
+        "en": [
+          "Hypodermis",
+          "Nociceptors",
+          "Al-Nisa 4:56",
+          "Mechanoreceptors"
+        ],
+        "bm": [
+          "Hipodermis",
+          "Nosiseptor",
+          "Al-Nisa 4:56",
+          "Mekanoreseptor"
+        ],
+        "ar": [
+          "النسيج تحت الجلد",
+          "مستقبلات الألم",
+          "النساء ٥٦",
+          "المستقبلات الميكانيكية"
+        ]
+      },
+      "answer": 2,
+      "explanation": {
+        "en": "Al-Nisa 4:56 — Verse mentioning replacement of burned skin.",
+        "bm": "Al-Nisa 4:56 — Ayat menyebut penggantian kulit yang terbakar.",
+        "ar": "النساء ٥٦ — آية تذكر تبديل الجلود الناضجة بالنار."
+      }
+    },
+    {
+      "question": {
+        "en": "Which description best matches “Epidermis”?",
+        "bm": "Huraian manakah paling tepat bagi “Epidermis”?",
+        "ar": "أي وصف يناسب «البشرة»؟"
+      },
+      "options": {
+        "en": [
+          "Fat-rich tissue beneath the dermis",
+          "Outermost layer of skin",
+          "Verse mentioning replacement of burned skin",
+          "Receptors detecting mechanical stimuli such as pressure"
+        ],
+        "bm": [
+          "Tisu kaya lemak di bawah dermis",
+          "Lapisan kulit paling luar",
+          "Ayat menyebut penggantian kulit yang terbakar",
+          "Reseptor mengesan rangsangan mekanikal seperti tekanan"
+        ],
+        "ar": [
+          "نسيج غني بالدهون تحت الأدمة",
+          "الطبقة الخارجية للجلد",
+          "آية تذكر تبديل الجلود الناضجة بالنار",
+          "مستقبلات تكشف المنبهات الميكانيكية كالضغط"
+        ]
+      },
+      "answer": 1,
+      "explanation": {
+        "en": "Epidermis — Outermost layer of skin.",
+        "bm": "Epidermis — Lapisan kulit paling luar.",
+        "ar": "البشرة — الطبقة الخارجية للجلد."
+      }
+    },
+    {
+      "question": {
+        "en": "Which term or reference matches this description: Skin layer beneath the epidermis?",
+        "bm": "Istilah atau rujukan manakah sepadan dengan huraian ini: Lapisan kulit di bawah epidermis?",
+        "ar": "أي مصطلح أو مرجع يطابق الوصف الآتي: طبقة الجلد تحت البشرة؟"
+      },
+      "options": {
+        "en": [
+          "Epidermis",
+          "Dermis",
+          "Mechanoreceptors",
+          "Sweating"
+        ],
+        "bm": [
+          "Epidermis",
+          "Dermis",
+          "Mekanoreseptor",
+          "Perpeluhan"
+        ],
+        "ar": [
+          "البشرة",
+          "الأدمة",
+          "المستقبلات الميكانيكية",
+          "التعرق"
+        ]
+      },
+      "answer": 1,
+      "explanation": {
+        "en": "Dermis — Skin layer beneath the epidermis.",
+        "bm": "Dermis — Lapisan kulit di bawah epidermis.",
+        "ar": "الأدمة — طبقة الجلد تحت البشرة."
+      }
+    },
+    {
+      "question": {
+        "en": "Which description best matches “Hypodermis”?",
+        "bm": "Huraian manakah paling tepat bagi “Hipodermis”?",
+        "ar": "أي وصف يناسب «النسيج تحت الجلد»؟"
+      },
+      "options": {
+        "en": [
+          "Skin layer beneath the epidermis",
+          "Fat-rich tissue beneath the dermis",
+          "Process helping cool the body by evaporation",
+          "Receptors detecting potentially damaging stimuli"
+        ],
+        "bm": [
+          "Lapisan kulit di bawah epidermis",
+          "Tisu kaya lemak di bawah dermis",
+          "Proses menyejukkan badan melalui penyejatan",
+          "Reseptor mengesan rangsangan yang berpotensi merosakkan"
+        ],
+        "ar": [
+          "طبقة الجلد تحت البشرة",
+          "نسيج غني بالدهون تحت الأدمة",
+          "عملية تساعد على تبريد الجسم بالتبخر",
+          "مستقبلات تكشف المنبهات المؤذية المحتملة"
+        ]
+      },
+      "answer": 1,
+      "explanation": {
+        "en": "Hypodermis — Fat-rich tissue beneath the dermis.",
+        "bm": "Hipodermis — Tisu kaya lemak di bawah dermis.",
+        "ar": "النسيج تحت الجلد — نسيج غني بالدهون تحت الأدمة."
+      }
+    },
+    {
+      "question": {
+        "en": "Which term or reference matches this description: Receptors detecting potentially damaging stimuli?",
+        "bm": "Istilah atau rujukan manakah sepadan dengan huraian ini: Reseptor mengesan rangsangan yang berpotensi merosakkan?",
+        "ar": "أي مصطلح أو مرجع يطابق الوصف الآتي: مستقبلات تكشف المنبهات المؤذية المحتملة؟"
+      },
+      "options": {
+        "en": [
+          "Dermis",
+          "Nociceptors",
+          "Mechanoreceptors",
+          "Sweating"
+        ],
+        "bm": [
+          "Dermis",
+          "Nosiseptor",
+          "Mekanoreseptor",
+          "Perpeluhan"
+        ],
+        "ar": [
+          "الأدمة",
+          "مستقبلات الألم",
+          "المستقبلات الميكانيكية",
+          "التعرق"
+        ]
+      },
+      "answer": 1,
+      "explanation": {
+        "en": "Nociceptors — Receptors detecting potentially damaging stimuli.",
+        "bm": "Nosiseptor — Reseptor mengesan rangsangan yang berpotensi merosakkan.",
+        "ar": "مستقبلات الألم — مستقبلات تكشف المنبهات المؤذية المحتملة."
+      }
+    },
+    {
+      "question": {
+        "en": "Which description best matches “Thermoreceptors”?",
+        "bm": "Huraian manakah paling tepat bagi “Termoreseptor”?",
+        "ar": "أي وصف يناسب «المستقبلات الحرارية»؟"
+      },
+      "options": {
+        "en": [
+          "Skin layer beneath the epidermis",
+          "Process helping cool the body by evaporation",
+          "Receptors detecting potentially damaging stimuli",
+          "Receptors detecting temperature changes"
+        ],
+        "bm": [
+          "Lapisan kulit di bawah epidermis",
+          "Proses menyejukkan badan melalui penyejatan",
+          "Reseptor mengesan rangsangan yang berpotensi merosakkan",
+          "Reseptor mengesan perubahan suhu"
+        ],
+        "ar": [
+          "طبقة الجلد تحت البشرة",
+          "عملية تساعد على تبريد الجسم بالتبخر",
+          "مستقبلات تكشف المنبهات المؤذية المحتملة",
+          "مستقبلات تكشف تغيرات الحرارة"
+        ]
+      },
+      "answer": 3,
+      "explanation": {
+        "en": "Thermoreceptors — Receptors detecting temperature changes.",
+        "bm": "Termoreseptor — Reseptor mengesan perubahan suhu.",
+        "ar": "المستقبلات الحرارية — مستقبلات تكشف تغيرات الحرارة."
+      }
+    },
+    {
+      "question": {
+        "en": "Which term or reference matches this description: Receptors detecting mechanical stimuli such as pressure?",
+        "bm": "Istilah atau rujukan manakah sepadan dengan huraian ini: Reseptor mengesan rangsangan mekanikal seperti tekanan?",
+        "ar": "أي مصطلح أو مرجع يطابق الوصف الآتي: مستقبلات تكشف المنبهات الميكانيكية كالضغط؟"
+      },
+      "options": {
+        "en": [
+          "Mechanoreceptors",
+          "Hypodermis",
+          "Vitamin D",
+          "Epidermis"
+        ],
+        "bm": [
+          "Mekanoreseptor",
+          "Hipodermis",
+          "Vitamin D",
+          "Epidermis"
+        ],
+        "ar": [
+          "المستقبلات الميكانيكية",
+          "النسيج تحت الجلد",
+          "فيتامين د",
+          "البشرة"
+        ]
+      },
+      "answer": 0,
+      "explanation": {
+        "en": "Mechanoreceptors — Receptors detecting mechanical stimuli such as pressure.",
+        "bm": "Mekanoreseptor — Reseptor mengesan rangsangan mekanikal seperti tekanan.",
+        "ar": "المستقبلات الميكانيكية — مستقبلات تكشف المنبهات الميكانيكية كالضغط."
+      }
+    },
+    {
+      "question": {
+        "en": "Which description best matches “Sweating”?",
+        "bm": "Huraian manakah paling tepat bagi “Perpeluhan”?",
+        "ar": "أي وصف يناسب «التعرق»؟"
+      },
+      "options": {
+        "en": [
+          "Process helping cool the body by evaporation",
+          "Process restoring damaged tissue",
+          "Verse mentioning replacement of burned skin",
+          "Fat-rich tissue beneath the dermis"
+        ],
+        "bm": [
+          "Proses menyejukkan badan melalui penyejatan",
+          "Proses memulihkan tisu yang rosak",
+          "Ayat menyebut penggantian kulit yang terbakar",
+          "Tisu kaya lemak di bawah dermis"
+        ],
+        "ar": [
+          "عملية تساعد على تبريد الجسم بالتبخر",
+          "عملية ترميم الأنسجة المتضررة",
+          "آية تذكر تبديل الجلود الناضجة بالنار",
+          "نسيج غني بالدهون تحت الأدمة"
+        ]
+      },
+      "answer": 0,
+      "explanation": {
+        "en": "Sweating — Process helping cool the body by evaporation.",
+        "bm": "Perpeluhan — Proses menyejukkan badan melalui penyejatan.",
+        "ar": "التعرق — عملية تساعد على تبريد الجسم بالتبخر."
+      }
+    },
+    {
+      "question": {
+        "en": "Which term or reference matches this description: Vitamin whose production in skin is supported by sunlight?",
+        "bm": "Istilah atau rujukan manakah sepadan dengan huraian ini: Vitamin yang penghasilannya pada kulit dibantu cahaya matahari?",
+        "ar": "أي مصطلح أو مرجع يطابق الوصف الآتي: فيتامين يساعد ضوء الشمس على إنتاجه في الجلد؟"
+      },
+      "options": {
+        "en": [
+          "Vitamin D",
+          "Mechanoreceptors",
+          "Nociceptors",
+          "Epidermis"
+        ],
+        "bm": [
+          "Vitamin D",
+          "Mekanoreseptor",
+          "Nosiseptor",
+          "Epidermis"
+        ],
+        "ar": [
+          "فيتامين د",
+          "المستقبلات الميكانيكية",
+          "مستقبلات الألم",
+          "البشرة"
+        ]
+      },
+      "answer": 0,
+      "explanation": {
+        "en": "Vitamin D — Vitamin whose production in skin is supported by sunlight.",
+        "bm": "Vitamin D — Vitamin yang penghasilannya pada kulit dibantu cahaya matahari.",
+        "ar": "فيتامين د — فيتامين يساعد ضوء الشمس على إنتاجه في الجلد."
+      }
+    },
+    {
+      "question": {
+        "en": "Which description best matches “Tissue repair”?",
+        "bm": "Huraian manakah paling tepat bagi “Pembaikan tisu”?",
+        "ar": "أي وصف يناسب «إصلاح الأنسجة»؟"
+      },
+      "options": {
+        "en": [
+          "Receptors detecting temperature changes",
+          "Verse mentioning replacement of burned skin",
+          "Vitamin whose production in skin is supported by sunlight",
+          "Process restoring damaged tissue"
+        ],
+        "bm": [
+          "Reseptor mengesan perubahan suhu",
+          "Ayat menyebut penggantian kulit yang terbakar",
+          "Vitamin yang penghasilannya pada kulit dibantu cahaya matahari",
+          "Proses memulihkan tisu yang rosak"
+        ],
+        "ar": [
+          "مستقبلات تكشف تغيرات الحرارة",
+          "آية تذكر تبديل الجلود الناضجة بالنار",
+          "فيتامين يساعد ضوء الشمس على إنتاجه في الجلد",
+          "عملية ترميم الأنسجة المتضررة"
+        ]
+      },
+      "answer": 3,
+      "explanation": {
+        "en": "Tissue repair — Process restoring damaged tissue.",
+        "bm": "Pembaikan tisu — Proses memulihkan tisu yang rosak.",
+        "ar": "إصلاح الأنسجة — عملية ترميم الأنسجة المتضررة."
+      }
+    }
+  ],
+  "8": [
+    {
+      "question": {
+        "en": "Which term or reference matches this description: Verse describing a crow scratching the ground to teach burial?",
+        "bm": "Istilah atau rujukan manakah sepadan dengan huraian ini: Ayat menggambarkan gagak mengais tanah untuk mengajar cara pengebumian?",
+        "ar": "أي مصطلح أو مرجع يطابق الوصف الآتي: آية تصف غرابا يبحث في الأرض لتعليم الدفن؟"
+      },
+      "options": {
+        "en": [
+          "Al-Maidah 5:31",
+          "Corvidae",
+          "Carrion removal",
+          "Avian navigation"
+        ],
+        "bm": [
+          "Al-Maidah 5:31",
+          "Corvidae",
+          "Penyingkiran bangkai",
+          "Navigasi burung"
+        ],
+        "ar": [
+          "المائدة ٣١",
+          "الغرابيات",
+          "إزالة الجيف",
+          "الملاحة عند الطيور"
+        ]
+      },
+      "answer": 0,
+      "explanation": {
+        "en": "Al-Maidah 5:31 — Verse describing a crow scratching the ground to teach burial.",
+        "bm": "Al-Maidah 5:31 — Ayat menggambarkan gagak mengais tanah untuk mengajar cara pengebumian.",
+        "ar": "المائدة ٣١ — آية تصف غرابا يبحث في الأرض لتعليم الدفن."
+      }
+    },
+    {
+      "question": {
+        "en": "Which description best matches “Corvidae”?",
+        "bm": "Huraian manakah paling tepat bagi “Corvidae”?",
+        "ar": "أي وصف يناسب «الغرابيات»؟"
+      },
+      "options": {
+        "en": [
+          "Employing objects to accomplish tasks",
+          "Scientific family of crows",
+          "Remembering individuals and social interactions",
+          "Structures supporting efficient avian respiration"
+        ],
+        "bm": [
+          "Menggunakan objek untuk menyelesaikan tugas",
+          "Famili saintifik burung gagak",
+          "Mengingati individu dan interaksi sosial",
+          "Struktur yang menyokong pernafasan burung yang cekap"
+        ],
+        "ar": [
+          "استعمال الأشياء لإنجاز المهام",
+          "الفصيلة العلمية للغربان",
+          "تذكر الأفراد والتفاعلات الاجتماعية",
+          "تراكيب تدعم كفاءة التنفس عند الطيور"
+        ]
+      },
+      "answer": 1,
+      "explanation": {
+        "en": "Corvidae — Scientific family of crows.",
+        "bm": "Corvidae — Famili saintifik burung gagak.",
+        "ar": "الغرابيات — الفصيلة العلمية للغربان."
+      }
+    },
+    {
+      "question": {
+        "en": "Which term or reference matches this description: Employing objects to accomplish tasks?",
+        "bm": "Istilah atau rujukan manakah sepadan dengan huraian ini: Menggunakan objek untuk menyelesaikan tugas?",
+        "ar": "أي مصطلح أو مرجع يطابق الوصف الآتي: استعمال الأشياء لإنجاز المهام؟"
+      },
+      "options": {
+        "en": [
+          "Tool use",
+          "Al-Maidah 5:31",
+          "Carrion removal",
+          "Air sacs"
+        ],
+        "bm": [
+          "Penggunaan alat",
+          "Al-Maidah 5:31",
+          "Penyingkiran bangkai",
+          "Kantung udara"
+        ],
+        "ar": [
+          "استخدام الأدوات",
+          "المائدة ٣١",
+          "إزالة الجيف",
+          "الأكياس الهوائية"
+        ]
+      },
+      "answer": 0,
+      "explanation": {
+        "en": "Tool use — Employing objects to accomplish tasks.",
+        "bm": "Penggunaan alat — Menggunakan objek untuk menyelesaikan tugas.",
+        "ar": "استخدام الأدوات — استعمال الأشياء لإنجاز المهام."
+      }
+    },
+    {
+      "question": {
+        "en": "Which description best matches “Observational learning”?",
+        "bm": "Huraian manakah paling tepat bagi “Pembelajaran pemerhatian”?",
+        "ar": "أي وصف يناسب «التعلم بالملاحظة»؟"
+      },
+      "options": {
+        "en": [
+          "Scientific family of crows",
+          "Acquiring behaviour by watching others",
+          "Ecological role involving consumption of dead animals",
+          "Body covering that supports insulation and flight"
+        ],
+        "bm": [
+          "Famili saintifik burung gagak",
+          "Mempelajari tingkah laku melalui pemerhatian terhadap individu lain",
+          "Peranan ekologi melalui pemakanan bangkai haiwan",
+          "Litupan badan yang membantu penebatan haba dan penerbangan"
+        ],
+        "ar": [
+          "الفصيلة العلمية للغربان",
+          "اكتساب السلوك بمراقبة الآخرين",
+          "دور بيئي يتمثل في استهلاك جثث الحيوانات",
+          "غطاء الجسم الذي يساعد على العزل الحراري والطيران"
+        ]
+      },
+      "answer": 1,
+      "explanation": {
+        "en": "Observational learning — Acquiring behaviour by watching others.",
+        "bm": "Pembelajaran pemerhatian — Mempelajari tingkah laku melalui pemerhatian terhadap individu lain.",
+        "ar": "التعلم بالملاحظة — اكتساب السلوك بمراقبة الآخرين."
+      }
+    },
+    {
+      "question": {
+        "en": "Which term or reference matches this description: Remembering individuals and social interactions?",
+        "bm": "Istilah atau rujukan manakah sepadan dengan huraian ini: Mengingati individu dan interaksi sosial?",
+        "ar": "أي مصطلح أو مرجع يطابق الوصف الآتي: تذكر الأفراد والتفاعلات الاجتماعية؟"
+      },
+      "options": {
+        "en": [
+          "Social memory",
+          "Trial and error",
+          "Carrion removal",
+          "Feathers"
+        ],
+        "bm": [
+          "Ingatan sosial",
+          "Cuba jaya",
+          "Penyingkiran bangkai",
+          "Bulu burung"
+        ],
+        "ar": [
+          "الذاكرة الاجتماعية",
+          "المحاولة والخطأ",
+          "إزالة الجيف",
+          "الريش"
+        ]
+      },
+      "answer": 0,
+      "explanation": {
+        "en": "Social memory — Remembering individuals and social interactions.",
+        "bm": "Ingatan sosial — Mengingati individu dan interaksi sosial.",
+        "ar": "الذاكرة الاجتماعية — تذكر الأفراد والتفاعلات الاجتماعية."
+      }
+    },
+    {
+      "question": {
+        "en": "Which description best matches “Carrion removal”?",
+        "bm": "Huraian manakah paling tepat bagi “Penyingkiran bangkai”?",
+        "ar": "أي وصف يناسب «إزالة الجيف»؟"
+      },
+      "options": {
+        "en": [
+          "Ecological role involving consumption of dead animals",
+          "Remembering individuals and social interactions",
+          "Employing objects to accomplish tasks",
+          "Scientific family of crows"
+        ],
+        "bm": [
+          "Peranan ekologi melalui pemakanan bangkai haiwan",
+          "Mengingati individu dan interaksi sosial",
+          "Menggunakan objek untuk menyelesaikan tugas",
+          "Famili saintifik burung gagak"
+        ],
+        "ar": [
+          "دور بيئي يتمثل في استهلاك جثث الحيوانات",
+          "تذكر الأفراد والتفاعلات الاجتماعية",
+          "استعمال الأشياء لإنجاز المهام",
+          "الفصيلة العلمية للغربان"
+        ]
+      },
+      "answer": 0,
+      "explanation": {
+        "en": "Carrion removal — Ecological role involving consumption of dead animals.",
+        "bm": "Penyingkiran bangkai — Peranan ekologi melalui pemakanan bangkai haiwan.",
+        "ar": "إزالة الجيف — دور بيئي يتمثل في استهلاك جثث الحيوانات."
+      }
+    },
+    {
+      "question": {
+        "en": "Which term or reference matches this description: Body covering that supports insulation and flight?",
+        "bm": "Istilah atau rujukan manakah sepadan dengan huraian ini: Litupan badan yang membantu penebatan haba dan penerbangan?",
+        "ar": "أي مصطلح أو مرجع يطابق الوصف الآتي: غطاء الجسم الذي يساعد على العزل الحراري والطيران؟"
+      },
+      "options": {
+        "en": [
+          "Observational learning",
+          "Social memory",
+          "Tool use",
+          "Feathers"
+        ],
+        "bm": [
+          "Pembelajaran pemerhatian",
+          "Ingatan sosial",
+          "Penggunaan alat",
+          "Bulu burung"
+        ],
+        "ar": [
+          "التعلم بالملاحظة",
+          "الذاكرة الاجتماعية",
+          "استخدام الأدوات",
+          "الريش"
+        ]
+      },
+      "answer": 3,
+      "explanation": {
+        "en": "Feathers — Body covering that supports insulation and flight.",
+        "bm": "Bulu burung — Litupan badan yang membantu penebatan haba dan penerbangan.",
+        "ar": "الريش — غطاء الجسم الذي يساعد على العزل الحراري والطيران."
+      }
+    },
+    {
+      "question": {
+        "en": "Which description best matches “Air sacs”?",
+        "bm": "Huraian manakah paling tepat bagi “Kantung udara”?",
+        "ar": "أي وصف يناسب «الأكياس الهوائية»؟"
+      },
+      "options": {
+        "en": [
+          "Structures supporting efficient avian respiration",
+          "Ability of birds to orient and find routes",
+          "Acquiring behaviour by watching others",
+          "Body covering that supports insulation and flight"
+        ],
+        "bm": [
+          "Struktur yang menyokong pernafasan burung yang cekap",
+          "Keupayaan burung menentukan arah dan laluan",
+          "Mempelajari tingkah laku melalui pemerhatian terhadap individu lain",
+          "Litupan badan yang membantu penebatan haba dan penerbangan"
+        ],
+        "ar": [
+          "تراكيب تدعم كفاءة التنفس عند الطيور",
+          "قدرة الطيور على تحديد الاتجاه والمسار",
+          "اكتساب السلوك بمراقبة الآخرين",
+          "غطاء الجسم الذي يساعد على العزل الحراري والطيران"
+        ]
+      },
+      "answer": 0,
+      "explanation": {
+        "en": "Air sacs — Structures supporting efficient avian respiration.",
+        "bm": "Kantung udara — Struktur yang menyokong pernafasan burung yang cekap.",
+        "ar": "الأكياس الهوائية — تراكيب تدعم كفاءة التنفس عند الطيور."
+      }
+    },
+    {
+      "question": {
+        "en": "Which term or reference matches this description: Ability of birds to orient and find routes?",
+        "bm": "Istilah atau rujukan manakah sepadan dengan huraian ini: Keupayaan burung menentukan arah dan laluan?",
+        "ar": "أي مصطلح أو مرجع يطابق الوصف الآتي: قدرة الطيور على تحديد الاتجاه والمسار؟"
+      },
+      "options": {
+        "en": [
+          "Air sacs",
+          "Avian navigation",
+          "Observational learning",
+          "Social memory"
+        ],
+        "bm": [
+          "Kantung udara",
+          "Navigasi burung",
+          "Pembelajaran pemerhatian",
+          "Ingatan sosial"
+        ],
+        "ar": [
+          "الأكياس الهوائية",
+          "الملاحة عند الطيور",
+          "التعلم بالملاحظة",
+          "الذاكرة الاجتماعية"
+        ]
+      },
+      "answer": 1,
+      "explanation": {
+        "en": "Avian navigation — Ability of birds to orient and find routes.",
+        "bm": "Navigasi burung — Keupayaan burung menentukan arah dan laluan.",
+        "ar": "الملاحة عند الطيور — قدرة الطيور على تحديد الاتجاه والمسار."
+      }
+    },
+    {
+      "question": {
+        "en": "Which description best matches “Trial and error”?",
+        "bm": "Huraian manakah paling tepat bagi “Cuba jaya”?",
+        "ar": "أي وصف يناسب «المحاولة والخطأ»؟"
+      },
+      "options": {
+        "en": [
+          "Scientific family of crows",
+          "Structures supporting efficient avian respiration",
+          "Learning through repeated attempts and outcomes",
+          "Remembering individuals and social interactions"
+        ],
+        "bm": [
+          "Famili saintifik burung gagak",
+          "Struktur yang menyokong pernafasan burung yang cekap",
+          "Pembelajaran melalui percubaan berulang dan hasilnya",
+          "Mengingati individu dan interaksi sosial"
+        ],
+        "ar": [
+          "الفصيلة العلمية للغربان",
+          "تراكيب تدعم كفاءة التنفس عند الطيور",
+          "التعلم من خلال المحاولات المتكررة ونتائجها",
+          "تذكر الأفراد والتفاعلات الاجتماعية"
+        ]
+      },
+      "answer": 2,
+      "explanation": {
+        "en": "Trial and error — Learning through repeated attempts and outcomes.",
+        "bm": "Cuba jaya — Pembelajaran melalui percubaan berulang dan hasilnya.",
+        "ar": "المحاولة والخطأ — التعلم من خلال المحاولات المتكررة ونتائجها."
+      }
+    }
+  ],
+  "9": [
+    {
+      "question": {
+        "en": "Which term or reference matches this description: Verse referring to Umm al-Qura and surrounding places?",
+        "bm": "Istilah atau rujukan manakah sepadan dengan huraian ini: Ayat menyebut Umm al-Qura dan kawasan sekitarnya?",
+        "ar": "أي مصطلح أو مرجع يطابق الوصف الآتي: آية تذكر أم القرى ومن حولها؟"
+      },
+      "options": {
+        "en": [
+          "Magnetic north",
+          "Longitude",
+          "Al-Anam 6:92",
+          "Greenwich meridian"
+        ],
+        "bm": [
+          "Utara magnet",
+          "Longitud",
+          "Al-Anam 6:92",
+          "Meridian Greenwich"
+        ],
+        "ar": [
+          "الشمال المغناطيسي",
+          "خط الطول",
+          "الأنعام ٩٢",
+          "خط غرينتش"
+        ]
+      },
+      "answer": 2,
+      "explanation": {
+        "en": "Al-Anam 6:92 — Verse referring to Umm al-Qura and surrounding places.",
+        "bm": "Al-Anam 6:92 — Ayat menyebut Umm al-Qura dan kawasan sekitarnya.",
+        "ar": "الأنعام ٩٢ — آية تذكر أم القرى ومن حولها."
+      }
+    },
+    {
+      "question": {
+        "en": "Which description best matches “Makkah”?",
+        "bm": "Huraian manakah paling tepat bagi “Makkah”?",
+        "ar": "أي وصف يناسب «مكة المكرمة»؟"
+      },
+      "options": {
+        "en": [
+          "Angle between geographic and magnetic north",
+          "Angular position east or west of a reference meridian",
+          "Verse referring to Umm al-Qura and surrounding places",
+          "City referred to as Umm al-Qura"
+        ],
+        "bm": [
+          "Sudut antara utara geografi dan utara magnet",
+          "Kedudukan sudut di timur atau barat meridian rujukan",
+          "Ayat menyebut Umm al-Qura dan kawasan sekitarnya",
+          "Kota yang disebut sebagai Umm al-Qura"
+        ],
+        "ar": [
+          "الزاوية بين الشمال الجغرافي والمغناطيسي",
+          "الموقع الزاوي شرق خط الطول المرجعي أو غربه",
+          "آية تذكر أم القرى ومن حولها",
+          "المدينة المعروفة بأم القرى"
+        ]
+      },
+      "answer": 3,
+      "explanation": {
+        "en": "Makkah — City referred to as Umm al-Qura.",
+        "bm": "Makkah — Kota yang disebut sebagai Umm al-Qura.",
+        "ar": "مكة المكرمة — المدينة المعروفة بأم القرى."
+      }
+    },
+    {
+      "question": {
+        "en": "Which term or reference matches this description: Direction towards the Kaaba for prayer?",
+        "bm": "Istilah atau rujukan manakah sepadan dengan huraian ini: Arah menuju Kaabah untuk solat?",
+        "ar": "أي مصطلح أو مرجع يطابق الوصف الآتي: الاتجاه نحو الكعبة للصلاة؟"
+      },
+      "options": {
+        "en": [
+          "Longitude",
+          "Magnetic north",
+          "Qibla",
+          "Agonic line"
+        ],
+        "bm": [
+          "Longitud",
+          "Utara magnet",
+          "Kiblat",
+          "Garis agonik"
+        ],
+        "ar": [
+          "خط الطول",
+          "الشمال المغناطيسي",
+          "القبلة",
+          "خط انعدام الانحراف المغناطيسي"
+        ]
+      },
+      "answer": 2,
+      "explanation": {
+        "en": "Qibla — Direction towards the Kaaba for prayer.",
+        "bm": "Kiblat — Arah menuju Kaabah untuk solat.",
+        "ar": "القبلة — الاتجاه نحو الكعبة للصلاة."
+      }
+    },
+    {
+      "question": {
+        "en": "Which description best matches “Latitude”?",
+        "bm": "Huraian manakah paling tepat bagi “Latitud”?",
+        "ar": "أي وصف يناسب «خط العرض»؟"
+      },
+      "options": {
+        "en": [
+          "Verse referring to Umm al-Qura and surrounding places",
+          "City referred to as Umm al-Qura",
+          "Angular position north or south of the equator",
+          "Direction indicated by a magnetic compass"
+        ],
+        "bm": [
+          "Ayat menyebut Umm al-Qura dan kawasan sekitarnya",
+          "Kota yang disebut sebagai Umm al-Qura",
+          "Kedudukan sudut di utara atau selatan khatulistiwa",
+          "Arah yang ditunjukkan kompas magnet"
+        ],
+        "ar": [
+          "آية تذكر أم القرى ومن حولها",
+          "المدينة المعروفة بأم القرى",
+          "الموقع الزاوي شمال خط الاستواء أو جنوبه",
+          "الاتجاه الذي تشير إليه البوصلة المغناطيسية"
+        ]
+      },
+      "answer": 2,
+      "explanation": {
+        "en": "Latitude — Angular position north or south of the equator.",
+        "bm": "Latitud — Kedudukan sudut di utara atau selatan khatulistiwa.",
+        "ar": "خط العرض — الموقع الزاوي شمال خط الاستواء أو جنوبه."
+      }
+    },
+    {
+      "question": {
+        "en": "Which term or reference matches this description: Angular position east or west of a reference meridian?",
+        "bm": "Istilah atau rujukan manakah sepadan dengan huraian ini: Kedudukan sudut di timur atau barat meridian rujukan?",
+        "ar": "أي مصطلح أو مرجع يطابق الوصف الآتي: الموقع الزاوي شرق خط الطول المرجعي أو غربه؟"
+      },
+      "options": {
+        "en": [
+          "Magnetic declination",
+          "Al-Anam 6:92",
+          "Longitude",
+          "Agonic line"
+        ],
+        "bm": [
+          "Deklinasi magnet",
+          "Al-Anam 6:92",
+          "Longitud",
+          "Garis agonik"
+        ],
+        "ar": [
+          "الانحراف المغناطيسي",
+          "الأنعام ٩٢",
+          "خط الطول",
+          "خط انعدام الانحراف المغناطيسي"
+        ]
+      },
+      "answer": 2,
+      "explanation": {
+        "en": "Longitude — Angular position east or west of a reference meridian.",
+        "bm": "Longitud — Kedudukan sudut di timur atau barat meridian rujukan.",
+        "ar": "خط الطول — الموقع الزاوي شرق خط الطول المرجعي أو غربه."
+      }
+    },
+    {
+      "question": {
+        "en": "Which description best matches “Greenwich meridian”?",
+        "bm": "Huraian manakah paling tepat bagi “Meridian Greenwich”?",
+        "ar": "أي وصف يناسب «خط غرينتش»؟"
+      },
+      "options": {
+        "en": [
+          "Conventional zero-longitude reference",
+          "Direction towards Earth's geographic North Pole",
+          "Direction towards the Kaaba for prayer",
+          "Angle between geographic and magnetic north"
+        ],
+        "bm": [
+          "Rujukan konvensional longitud sifar",
+          "Arah menuju Kutub Utara geografi bumi",
+          "Arah menuju Kaabah untuk solat",
+          "Sudut antara utara geografi dan utara magnet"
+        ],
+        "ar": [
+          "المرجع الاصطلاحي لخط الطول صفر",
+          "الاتجاه نحو القطب الشمالي الجغرافي للأرض",
+          "الاتجاه نحو الكعبة للصلاة",
+          "الزاوية بين الشمال الجغرافي والمغناطيسي"
+        ]
+      },
+      "answer": 0,
+      "explanation": {
+        "en": "Greenwich meridian — Conventional zero-longitude reference.",
+        "bm": "Meridian Greenwich — Rujukan konvensional longitud sifar.",
+        "ar": "خط غرينتش — المرجع الاصطلاحي لخط الطول صفر."
+      }
+    },
+    {
+      "question": {
+        "en": "Which term or reference matches this description: Direction towards Earth's geographic North Pole?",
+        "bm": "Istilah atau rujukan manakah sepadan dengan huraian ini: Arah menuju Kutub Utara geografi bumi?",
+        "ar": "أي مصطلح أو مرجع يطابق الوصف الآتي: الاتجاه نحو القطب الشمالي الجغرافي للأرض؟"
+      },
+      "options": {
+        "en": [
+          "Geographic north",
+          "Magnetic declination",
+          "Agonic line",
+          "Makkah"
+        ],
+        "bm": [
+          "Utara geografi",
+          "Deklinasi magnet",
+          "Garis agonik",
+          "Makkah"
+        ],
+        "ar": [
+          "الشمال الجغرافي",
+          "الانحراف المغناطيسي",
+          "خط انعدام الانحراف المغناطيسي",
+          "مكة المكرمة"
+        ]
+      },
+      "answer": 0,
+      "explanation": {
+        "en": "Geographic north — Direction towards Earth's geographic North Pole.",
+        "bm": "Utara geografi — Arah menuju Kutub Utara geografi bumi.",
+        "ar": "الشمال الجغرافي — الاتجاه نحو القطب الشمالي الجغرافي للأرض."
+      }
+    },
+    {
+      "question": {
+        "en": "Which description best matches “Magnetic north”?",
+        "bm": "Huraian manakah paling tepat bagi “Utara magnet”?",
+        "ar": "أي وصف يناسب «الشمال المغناطيسي»؟"
+      },
+      "options": {
+        "en": [
+          "Angular position north or south of the equator",
+          "Direction indicated by a magnetic compass",
+          "Angular position east or west of a reference meridian",
+          "Direction towards Earth's geographic North Pole"
+        ],
+        "bm": [
+          "Kedudukan sudut di utara atau selatan khatulistiwa",
+          "Arah yang ditunjukkan kompas magnet",
+          "Kedudukan sudut di timur atau barat meridian rujukan",
+          "Arah menuju Kutub Utara geografi bumi"
+        ],
+        "ar": [
+          "الموقع الزاوي شمال خط الاستواء أو جنوبه",
+          "الاتجاه الذي تشير إليه البوصلة المغناطيسية",
+          "الموقع الزاوي شرق خط الطول المرجعي أو غربه",
+          "الاتجاه نحو القطب الشمالي الجغرافي للأرض"
+        ]
+      },
+      "answer": 1,
+      "explanation": {
+        "en": "Magnetic north — Direction indicated by a magnetic compass.",
+        "bm": "Utara magnet — Arah yang ditunjukkan kompas magnet.",
+        "ar": "الشمال المغناطيسي — الاتجاه الذي تشير إليه البوصلة المغناطيسية."
+      }
+    },
+    {
+      "question": {
+        "en": "Which term or reference matches this description: Angle between geographic and magnetic north?",
+        "bm": "Istilah atau rujukan manakah sepadan dengan huraian ini: Sudut antara utara geografi dan utara magnet?",
+        "ar": "أي مصطلح أو مرجع يطابق الوصف الآتي: الزاوية بين الشمال الجغرافي والمغناطيسي؟"
+      },
+      "options": {
+        "en": [
+          "Al-Anam 6:92",
+          "Longitude",
+          "Magnetic declination",
+          "Magnetic north"
+        ],
+        "bm": [
+          "Al-Anam 6:92",
+          "Longitud",
+          "Deklinasi magnet",
+          "Utara magnet"
+        ],
+        "ar": [
+          "الأنعام ٩٢",
+          "خط الطول",
+          "الانحراف المغناطيسي",
+          "الشمال المغناطيسي"
+        ]
+      },
+      "answer": 2,
+      "explanation": {
+        "en": "Magnetic declination — Angle between geographic and magnetic north.",
+        "bm": "Deklinasi magnet — Sudut antara utara geografi dan utara magnet.",
+        "ar": "الانحراف المغناطيسي — الزاوية بين الشمال الجغرافي والمغناطيسي."
+      }
+    },
+    {
+      "question": {
+        "en": "Which description best matches “Agonic line”?",
+        "bm": "Huraian manakah paling tepat bagi “Garis agonik”?",
+        "ar": "أي وصف يناسب «خط انعدام الانحراف المغناطيسي»؟"
+      },
+      "options": {
+        "en": [
+          "Conventional zero-longitude reference",
+          "Angle between geographic and magnetic north",
+          "Angular position east or west of a reference meridian",
+          "Line connecting locations with zero magnetic declination"
+        ],
+        "bm": [
+          "Rujukan konvensional longitud sifar",
+          "Sudut antara utara geografi dan utara magnet",
+          "Kedudukan sudut di timur atau barat meridian rujukan",
+          "Garis menghubungkan lokasi dengan deklinasi magnet sifar"
+        ],
+        "ar": [
+          "المرجع الاصطلاحي لخط الطول صفر",
+          "الزاوية بين الشمال الجغرافي والمغناطيسي",
+          "الموقع الزاوي شرق خط الطول المرجعي أو غربه",
+          "خط يصل بين المواقع ذات الانحراف المغناطيسي الصفري"
+        ]
+      },
+      "answer": 3,
+      "explanation": {
+        "en": "Agonic line — Line connecting locations with zero magnetic declination.",
+        "bm": "Garis agonik — Garis menghubungkan lokasi dengan deklinasi magnet sifar.",
+        "ar": "خط انعدام الانحراف المغناطيسي — خط يصل بين المواقع ذات الانحراف المغناطيسي الصفري."
+      }
+    }
+  ],
+  "10": [
+    {
+      "question": {
+        "en": "Which term or reference matches this description: Verse comparing chest constriction to ascending into the sky?",
+        "bm": "Istilah atau rujukan manakah sepadan dengan huraian ini: Ayat membandingkan kesempitan dada dengan pendakian ke langit?",
+        "ar": "أي مصطلح أو مرجع يطابق الوصف الآتي: آية تشبه ضيق الصدر بالصعود في السماء؟"
+      },
+      "options": {
+        "en": [
+          "Hypoxia",
+          "Al-Anam 6:125",
+          "Atmospheric pressure",
+          "Thermosphere"
+        ],
+        "bm": [
+          "Hipoksia",
+          "Al-Anam 6:125",
+          "Tekanan atmosfera",
+          "Termosfera"
+        ],
+        "ar": [
+          "نقص الأكسجة",
+          "الأنعام ١٢٥",
+          "الضغط الجوي",
+          "الثرموسفير"
+        ]
+      },
+      "answer": 1,
+      "explanation": {
+        "en": "Al-Anam 6:125 — Verse comparing chest constriction to ascending into the sky.",
+        "bm": "Al-Anam 6:125 — Ayat membandingkan kesempitan dada dengan pendakian ke langit.",
+        "ar": "الأنعام ١٢٥ — آية تشبه ضيق الصدر بالصعود في السماء."
+      }
+    },
+    {
+      "question": {
+        "en": "Which description best matches “Troposphere”?",
+        "bm": "Huraian manakah paling tepat bagi “Troposfera”?",
+        "ar": "أي وصف يناسب «التروبوسفير»؟"
+      },
+      "options": {
+        "en": [
+          "Lowest atmospheric layer where most weather occurs",
+          "Atmospheric layer containing most atmospheric ozone",
+          "Atmospheric layer above the mesosphere",
+          "Pressure exerted by the atmosphere that generally decreases with altitude"
+        ],
+        "bm": [
+          "Lapisan atmosfera terbawah tempat kebanyakan cuaca berlaku",
+          "Lapisan atmosfera yang mengandungi kebanyakan ozon atmosfera",
+          "Lapisan atmosfera di atas mesosfera",
+          "Tekanan atmosfera yang lazimnya menurun apabila altitud meningkat"
+        ],
+        "ar": [
+          "أدنى طبقات الجو وفيها تحدث معظم ظواهر الطقس",
+          "طبقة جوية تضم معظم أوزون الغلاف الجوي",
+          "طبقة جوية تعلو الميزوسفير",
+          "ضغط الغلاف الجوي الذي ينخفض عادة مع الارتفاع"
+        ]
+      },
+      "answer": 0,
+      "explanation": {
+        "en": "Troposphere — Lowest atmospheric layer where most weather occurs.",
+        "bm": "Troposfera — Lapisan atmosfera terbawah tempat kebanyakan cuaca berlaku.",
+        "ar": "التروبوسفير — أدنى طبقات الجو وفيها تحدث معظم ظواهر الطقس."
+      }
+    },
+    {
+      "question": {
+        "en": "Which term or reference matches this description: Atmospheric layer containing most atmospheric ozone?",
+        "bm": "Istilah atau rujukan manakah sepadan dengan huraian ini: Lapisan atmosfera yang mengandungi kebanyakan ozon atmosfera?",
+        "ar": "أي مصطلح أو مرجع يطابق الوصف الآتي: طبقة جوية تضم معظم أوزون الغلاف الجوي؟"
+      },
+      "options": {
+        "en": [
+          "Al-Anam 6:125",
+          "Stratosphere",
+          "Atmospheric pressure",
+          "Troposphere"
+        ],
+        "bm": [
+          "Al-Anam 6:125",
+          "Stratosfera",
+          "Tekanan atmosfera",
+          "Troposfera"
+        ],
+        "ar": [
+          "الأنعام ١٢٥",
+          "الستراتوسفير",
+          "الضغط الجوي",
+          "التروبوسفير"
+        ]
+      },
+      "answer": 1,
+      "explanation": {
+        "en": "Stratosphere — Atmospheric layer containing most atmospheric ozone.",
+        "bm": "Stratosfera — Lapisan atmosfera yang mengandungi kebanyakan ozon atmosfera.",
+        "ar": "الستراتوسفير — طبقة جوية تضم معظم أوزون الغلاف الجوي."
+      }
+    },
+    {
+      "question": {
+        "en": "Which description best matches “Mesosphere”?",
+        "bm": "Huraian manakah paling tepat bagi “Mesosfera”?",
+        "ar": "أي وصف يناسب «الميزوسفير»؟"
+      },
+      "options": {
+        "en": [
+          "Atmospheric layer above the stratosphere",
+          "Verse comparing chest constriction to ascending into the sky",
+          "Pressure exerted by the atmosphere that generally decreases with altitude",
+          "Region absorbing much harmful ultraviolet radiation"
+        ],
+        "bm": [
+          "Lapisan atmosfera di atas stratosfera",
+          "Ayat membandingkan kesempitan dada dengan pendakian ke langit",
+          "Tekanan atmosfera yang lazimnya menurun apabila altitud meningkat",
+          "Kawasan yang menyerap banyak sinaran ultraungu berbahaya"
+        ],
+        "ar": [
+          "طبقة جوية تعلو الستراتوسفير",
+          "آية تشبه ضيق الصدر بالصعود في السماء",
+          "ضغط الغلاف الجوي الذي ينخفض عادة مع الارتفاع",
+          "منطقة تمتص قدرا كبيرا من الأشعة فوق البنفسجية الضارة"
+        ]
+      },
+      "answer": 0,
+      "explanation": {
+        "en": "Mesosphere — Atmospheric layer above the stratosphere.",
+        "bm": "Mesosfera — Lapisan atmosfera di atas stratosfera.",
+        "ar": "الميزوسفير — طبقة جوية تعلو الستراتوسفير."
+      }
+    },
+    {
+      "question": {
+        "en": "Which term or reference matches this description: Atmospheric layer above the mesosphere?",
+        "bm": "Istilah atau rujukan manakah sepadan dengan huraian ini: Lapisan atmosfera di atas mesosfera?",
+        "ar": "أي مصطلح أو مرجع يطابق الوصف الآتي: طبقة جوية تعلو الميزوسفير؟"
+      },
+      "options": {
+        "en": [
+          "Thermosphere",
+          "Mesosphere",
+          "Ozone layer",
+          "Atmospheric pressure"
+        ],
+        "bm": [
+          "Termosfera",
+          "Mesosfera",
+          "Lapisan ozon",
+          "Tekanan atmosfera"
+        ],
+        "ar": [
+          "الثرموسفير",
+          "الميزوسفير",
+          "طبقة الأوزون",
+          "الضغط الجوي"
+        ]
+      },
+      "answer": 0,
+      "explanation": {
+        "en": "Thermosphere — Atmospheric layer above the mesosphere.",
+        "bm": "Termosfera — Lapisan atmosfera di atas mesosfera.",
+        "ar": "الثرموسفير — طبقة جوية تعلو الميزوسفير."
+      }
+    },
+    {
+      "question": {
+        "en": "Which description best matches “Exosphere”?",
+        "bm": "Huraian manakah paling tepat bagi “Eksosfera”?",
+        "ar": "أي وصف يناسب «الإكسوسفير»؟"
+      },
+      "options": {
+        "en": [
+          "Outermost atmospheric layer",
+          "Region absorbing much harmful ultraviolet radiation",
+          "Atmospheric layer above the stratosphere",
+          "Verse comparing chest constriction to ascending into the sky"
+        ],
+        "bm": [
+          "Lapisan atmosfera paling luar",
+          "Kawasan yang menyerap banyak sinaran ultraungu berbahaya",
+          "Lapisan atmosfera di atas stratosfera",
+          "Ayat membandingkan kesempitan dada dengan pendakian ke langit"
+        ],
+        "ar": [
+          "الطبقة الخارجية للغلاف الجوي",
+          "منطقة تمتص قدرا كبيرا من الأشعة فوق البنفسجية الضارة",
+          "طبقة جوية تعلو الستراتوسفير",
+          "آية تشبه ضيق الصدر بالصعود في السماء"
+        ]
+      },
+      "answer": 0,
+      "explanation": {
+        "en": "Exosphere — Outermost atmospheric layer.",
+        "bm": "Eksosfera — Lapisan atmosfera paling luar.",
+        "ar": "الإكسوسفير — الطبقة الخارجية للغلاف الجوي."
+      }
+    },
+    {
+      "question": {
+        "en": "Which term or reference matches this description: Insufficient oxygen supply to body tissues?",
+        "bm": "Istilah atau rujukan manakah sepadan dengan huraian ini: Bekalan oksigen yang tidak mencukupi kepada tisu badan?",
+        "ar": "أي مصطلح أو مرجع يطابق الوصف الآتي: عدم كفاية إمداد أنسجة الجسم بالأكسجين؟"
+      },
+      "options": {
+        "en": [
+          "Ozone layer",
+          "Troposphere",
+          "Stratosphere",
+          "Hypoxia"
+        ],
+        "bm": [
+          "Lapisan ozon",
+          "Troposfera",
+          "Stratosfera",
+          "Hipoksia"
+        ],
+        "ar": [
+          "طبقة الأوزون",
+          "التروبوسفير",
+          "الستراتوسفير",
+          "نقص الأكسجة"
+        ]
+      },
+      "answer": 3,
+      "explanation": {
+        "en": "Hypoxia — Insufficient oxygen supply to body tissues.",
+        "bm": "Hipoksia — Bekalan oksigen yang tidak mencukupi kepada tisu badan.",
+        "ar": "نقص الأكسجة — عدم كفاية إمداد أنسجة الجسم بالأكسجين."
+      }
+    },
+    {
+      "question": {
+        "en": "Which description best matches “Atmospheric pressure”?",
+        "bm": "Huraian manakah paling tepat bagi “Tekanan atmosfera”?",
+        "ar": "أي وصف يناسب «الضغط الجوي»؟"
+      },
+      "options": {
+        "en": [
+          "Lowest atmospheric layer where most weather occurs",
+          "Insufficient oxygen supply to body tissues",
+          "Pressure exerted by the atmosphere that generally decreases with altitude",
+          "Protective equipment providing a controlled environment in space"
+        ],
+        "bm": [
+          "Lapisan atmosfera terbawah tempat kebanyakan cuaca berlaku",
+          "Bekalan oksigen yang tidak mencukupi kepada tisu badan",
+          "Tekanan atmosfera yang lazimnya menurun apabila altitud meningkat",
+          "Peralatan perlindungan yang menyediakan persekitaran terkawal di angkasa"
+        ],
+        "ar": [
+          "أدنى طبقات الجو وفيها تحدث معظم ظواهر الطقس",
+          "عدم كفاية إمداد أنسجة الجسم بالأكسجين",
+          "ضغط الغلاف الجوي الذي ينخفض عادة مع الارتفاع",
+          "معدات واقية توفر بيئة مضبوطة في الفضاء"
+        ]
+      },
+      "answer": 2,
+      "explanation": {
+        "en": "Atmospheric pressure — Pressure exerted by the atmosphere that generally decreases with altitude.",
+        "bm": "Tekanan atmosfera — Tekanan atmosfera yang lazimnya menurun apabila altitud meningkat.",
+        "ar": "الضغط الجوي — ضغط الغلاف الجوي الذي ينخفض عادة مع الارتفاع."
+      }
+    },
+    {
+      "question": {
+        "en": "Which term or reference matches this description: Region absorbing much harmful ultraviolet radiation?",
+        "bm": "Istilah atau rujukan manakah sepadan dengan huraian ini: Kawasan yang menyerap banyak sinaran ultraungu berbahaya?",
+        "ar": "أي مصطلح أو مرجع يطابق الوصف الآتي: منطقة تمتص قدرا كبيرا من الأشعة فوق البنفسجية الضارة؟"
+      },
+      "options": {
+        "en": [
+          "Ozone layer",
+          "Hypoxia",
+          "Stratosphere",
+          "Thermosphere"
+        ],
+        "bm": [
+          "Lapisan ozon",
+          "Hipoksia",
+          "Stratosfera",
+          "Termosfera"
+        ],
+        "ar": [
+          "طبقة الأوزون",
+          "نقص الأكسجة",
+          "الستراتوسفير",
+          "الثرموسفير"
+        ]
+      },
+      "answer": 0,
+      "explanation": {
+        "en": "Ozone layer — Region absorbing much harmful ultraviolet radiation.",
+        "bm": "Lapisan ozon — Kawasan yang menyerap banyak sinaran ultraungu berbahaya.",
+        "ar": "طبقة الأوزون — منطقة تمتص قدرا كبيرا من الأشعة فوق البنفسجية الضارة."
+      }
+    },
+    {
+      "question": {
+        "en": "Which description best matches “Spacesuit”?",
+        "bm": "Huraian manakah paling tepat bagi “Pakaian angkasawan”?",
+        "ar": "أي وصف يناسب «بدلة الفضاء»؟"
+      },
+      "options": {
+        "en": [
+          "Insufficient oxygen supply to body tissues",
+          "Protective equipment providing a controlled environment in space",
+          "Outermost atmospheric layer",
+          "Atmospheric layer containing most atmospheric ozone"
+        ],
+        "bm": [
+          "Bekalan oksigen yang tidak mencukupi kepada tisu badan",
+          "Peralatan perlindungan yang menyediakan persekitaran terkawal di angkasa",
+          "Lapisan atmosfera paling luar",
+          "Lapisan atmosfera yang mengandungi kebanyakan ozon atmosfera"
+        ],
+        "ar": [
+          "عدم كفاية إمداد أنسجة الجسم بالأكسجين",
+          "معدات واقية توفر بيئة مضبوطة في الفضاء",
+          "الطبقة الخارجية للغلاف الجوي",
+          "طبقة جوية تضم معظم أوزون الغلاف الجوي"
+        ]
+      },
+      "answer": 1,
+      "explanation": {
+        "en": "Spacesuit — Protective equipment providing a controlled environment in space.",
+        "bm": "Pakaian angkasawan — Peralatan perlindungan yang menyediakan persekitaran terkawal di angkasa.",
+        "ar": "بدلة الفضاء — معدات واقية توفر بيئة مضبوطة في الفضاء."
+      }
+    }
+  ],
+  "11": [
+    {
+      "question": {
+        "en": "Which term or reference matches this description: Verses describing bees and a drink of varied colours?",
+        "bm": "Istilah atau rujukan manakah sepadan dengan huraian ini: Ayat menggambarkan lebah dan minuman pelbagai warna?",
+        "ar": "أي مصطلح أو مرجع يطابق الوصف الآتي: آيتان تصفان النحل وشرابا مختلف الألوان؟"
+      },
+      "options": {
+        "en": [
+          "Queen bee",
+          "Pollination",
+          "Propolis",
+          "Al-Nahl 16:68–69"
+        ],
+        "bm": [
+          "Ratu lebah",
+          "Pendebungaan",
+          "Propolis",
+          "Al-Nahl 16:68–69"
+        ],
+        "ar": [
+          "ملكة النحل",
+          "التلقيح",
+          "العكبر",
+          "النحل ٦٨–٦٩"
+        ]
+      },
+      "answer": 3,
+      "explanation": {
+        "en": "Al-Nahl 16:68–69 — Verses describing bees and a drink of varied colours.",
+        "bm": "Al-Nahl 16:68–69 — Ayat menggambarkan lebah dan minuman pelbagai warna.",
+        "ar": "النحل ٦٨–٦٩ — آيتان تصفان النحل وشرابا مختلف الألوان."
+      }
+    },
+    {
+      "question": {
+        "en": "Which description best matches “Queen bee”?",
+        "bm": "Huraian manakah paling tepat bagi “Ratu lebah”?",
+        "ar": "أي وصف يناسب «ملكة النحل»؟"
+      },
+      "options": {
+        "en": [
+          "Female bee performing tasks such as foraging and hive maintenance",
+          "Verses describing bees and a drink of varied colours",
+          "Material secreted by bees to construct combs",
+          "Main egg-laying female in a honey bee colony"
+        ],
+        "bm": [
+          "Lebah betina yang mencari makanan dan menjaga sarang",
+          "Ayat menggambarkan lebah dan minuman pelbagai warna",
+          "Bahan yang dirembes lebah untuk membina sisiran sarang",
+          "Lebah betina utama yang bertelur dalam koloni"
+        ],
+        "ar": [
+          "نحلة أنثى تقوم بجمع الغذاء وصيانة الخلية",
+          "آيتان تصفان النحل وشرابا مختلف الألوان",
+          "مادة يفرزها النحل لبناء الأقراص",
+          "الأنثى الرئيسية التي تضع البيض في المستعمرة"
+        ]
+      },
+      "answer": 3,
+      "explanation": {
+        "en": "Queen bee — Main egg-laying female in a honey bee colony.",
+        "bm": "Ratu lebah — Lebah betina utama yang bertelur dalam koloni.",
+        "ar": "ملكة النحل — الأنثى الرئيسية التي تضع البيض في المستعمرة."
+      }
+    },
+    {
+      "question": {
+        "en": "Which term or reference matches this description: Female bee performing tasks such as foraging and hive maintenance?",
+        "bm": "Istilah atau rujukan manakah sepadan dengan huraian ini: Lebah betina yang mencari makanan dan menjaga sarang?",
+        "ar": "أي مصطلح أو مرجع يطابق الوصف الآتي: نحلة أنثى تقوم بجمع الغذاء وصيانة الخلية؟"
+      },
+      "options": {
+        "en": [
+          "Drone",
+          "Worker bee",
+          "Queen bee",
+          "Al-Nahl 16:68–69"
+        ],
+        "bm": [
+          "Lebah jantan",
+          "Lebah pekerja",
+          "Ratu lebah",
+          "Al-Nahl 16:68–69"
+        ],
+        "ar": [
+          "ذكر النحل",
+          "النحلة العاملة",
+          "ملكة النحل",
+          "النحل ٦٨–٦٩"
+        ]
+      },
+      "answer": 1,
+      "explanation": {
+        "en": "Worker bee — Female bee performing tasks such as foraging and hive maintenance.",
+        "bm": "Lebah pekerja — Lebah betina yang mencari makanan dan menjaga sarang.",
+        "ar": "النحلة العاملة — نحلة أنثى تقوم بجمع الغذاء وصيانة الخلية."
+      }
+    },
+    {
+      "question": {
+        "en": "Which description best matches “Drone”?",
+        "bm": "Huraian manakah paling tepat bagi “Lebah jantan”?",
+        "ar": "أي وصف يناسب «ذكر النحل»؟"
+      },
+      "options": {
+        "en": [
+          "Transfer of pollen between floral reproductive structures",
+          "Male honey bee",
+          "Sugary plant secretion used to produce honey",
+          "Resinous bee product used in hive protection"
+        ],
+        "bm": [
+          "Pemindahan debunga antara struktur pembiakan bunga",
+          "Lebah madu jantan",
+          "Rembesan manis tumbuhan untuk menghasilkan madu",
+          "Produk lebah berasaskan resin untuk melindungi sarang"
+        ],
+        "ar": [
+          "انتقال حبوب اللقاح بين أعضاء التكاثر الزهرية",
+          "ذكر نحل العسل",
+          "إفراز نباتي سكري يستخدم لإنتاج العسل",
+          "منتج راتنجي يستخدمه النحل لحماية الخلية"
+        ]
+      },
+      "answer": 1,
+      "explanation": {
+        "en": "Drone — Male honey bee.",
+        "bm": "Lebah jantan — Lebah madu jantan.",
+        "ar": "ذكر النحل — ذكر نحل العسل."
+      }
+    },
+    {
+      "question": {
+        "en": "Which term or reference matches this description: Sugary plant secretion used to produce honey?",
+        "bm": "Istilah atau rujukan manakah sepadan dengan huraian ini: Rembesan manis tumbuhan untuk menghasilkan madu?",
+        "ar": "أي مصطلح أو مرجع يطابق الوصف الآتي: إفراز نباتي سكري يستخدم لإنتاج العسل؟"
+      },
+      "options": {
+        "en": [
+          "Queen bee",
+          "Propolis",
+          "Worker bee",
+          "Nectar"
+        ],
+        "bm": [
+          "Ratu lebah",
+          "Propolis",
+          "Lebah pekerja",
+          "Nektar"
+        ],
+        "ar": [
+          "ملكة النحل",
+          "العكبر",
+          "النحلة العاملة",
+          "الرحيق"
+        ]
+      },
+      "answer": 3,
+      "explanation": {
+        "en": "Nectar — Sugary plant secretion used to produce honey.",
+        "bm": "Nektar — Rembesan manis tumbuhan untuk menghasilkan madu.",
+        "ar": "الرحيق — إفراز نباتي سكري يستخدم لإنتاج العسل."
+      }
+    },
+    {
+      "question": {
+        "en": "Which description best matches “Pollen”?",
+        "bm": "Huraian manakah paling tepat bagi “Debunga”?",
+        "ar": "أي وصف يناسب «حبوب اللقاح»؟"
+      },
+      "options": {
+        "en": [
+          "Male honey bee",
+          "Material secreted by bees to construct combs",
+          "Plant reproductive grains collected by bees",
+          "Sugary plant secretion used to produce honey"
+        ],
+        "bm": [
+          "Lebah madu jantan",
+          "Bahan yang dirembes lebah untuk membina sisiran sarang",
+          "Butiran pembiakan tumbuhan yang dikumpul lebah",
+          "Rembesan manis tumbuhan untuk menghasilkan madu"
+        ],
+        "ar": [
+          "ذكر نحل العسل",
+          "مادة يفرزها النحل لبناء الأقراص",
+          "حبيبات التكاثر النباتية التي يجمعها النحل",
+          "إفراز نباتي سكري يستخدم لإنتاج العسل"
+        ]
+      },
+      "answer": 2,
+      "explanation": {
+        "en": "Pollen — Plant reproductive grains collected by bees.",
+        "bm": "Debunga — Butiran pembiakan tumbuhan yang dikumpul lebah.",
+        "ar": "حبوب اللقاح — حبيبات التكاثر النباتية التي يجمعها النحل."
+      }
+    },
+    {
+      "question": {
+        "en": "Which term or reference matches this description: Transfer of pollen between floral reproductive structures?",
+        "bm": "Istilah atau rujukan manakah sepadan dengan huraian ini: Pemindahan debunga antara struktur pembiakan bunga?",
+        "ar": "أي مصطلح أو مرجع يطابق الوصف الآتي: انتقال حبوب اللقاح بين أعضاء التكاثر الزهرية؟"
+      },
+      "options": {
+        "en": [
+          "Queen bee",
+          "Beeswax",
+          "Nectar",
+          "Pollination"
+        ],
+        "bm": [
+          "Ratu lebah",
+          "Lilin lebah",
+          "Nektar",
+          "Pendebungaan"
+        ],
+        "ar": [
+          "ملكة النحل",
+          "شمع النحل",
+          "الرحيق",
+          "التلقيح"
+        ]
+      },
+      "answer": 3,
+      "explanation": {
+        "en": "Pollination — Transfer of pollen between floral reproductive structures.",
+        "bm": "Pendebungaan — Pemindahan debunga antara struktur pembiakan bunga.",
+        "ar": "التلقيح — انتقال حبوب اللقاح بين أعضاء التكاثر الزهرية."
+      }
+    },
+    {
+      "question": {
+        "en": "Which description best matches “Beeswax”?",
+        "bm": "Huraian manakah paling tepat bagi “Lilin lebah”?",
+        "ar": "أي وصف يناسب «شمع النحل»؟"
+      },
+      "options": {
+        "en": [
+          "Glandular secretion used to feed developing queen larvae",
+          "Plant reproductive grains collected by bees",
+          "Material secreted by bees to construct combs",
+          "Transfer of pollen between floral reproductive structures"
+        ],
+        "bm": [
+          "Rembesan kelenjar untuk memberi makan larva bakal ratu",
+          "Butiran pembiakan tumbuhan yang dikumpul lebah",
+          "Bahan yang dirembes lebah untuk membina sisiran sarang",
+          "Pemindahan debunga antara struktur pembiakan bunga"
+        ],
+        "ar": [
+          "إفراز غدي يغذي يرقات الملكات النامية",
+          "حبيبات التكاثر النباتية التي يجمعها النحل",
+          "مادة يفرزها النحل لبناء الأقراص",
+          "انتقال حبوب اللقاح بين أعضاء التكاثر الزهرية"
+        ]
+      },
+      "answer": 2,
+      "explanation": {
+        "en": "Beeswax — Material secreted by bees to construct combs.",
+        "bm": "Lilin lebah — Bahan yang dirembes lebah untuk membina sisiran sarang.",
+        "ar": "شمع النحل — مادة يفرزها النحل لبناء الأقراص."
+      }
+    },
+    {
+      "question": {
+        "en": "Which term or reference matches this description: Resinous bee product used in hive protection?",
+        "bm": "Istilah atau rujukan manakah sepadan dengan huraian ini: Produk lebah berasaskan resin untuk melindungi sarang?",
+        "ar": "أي مصطلح أو مرجع يطابق الوصف الآتي: منتج راتنجي يستخدمه النحل لحماية الخلية؟"
+      },
+      "options": {
+        "en": [
+          "Pollination",
+          "Al-Nahl 16:68–69",
+          "Propolis",
+          "Beeswax"
+        ],
+        "bm": [
+          "Pendebungaan",
+          "Al-Nahl 16:68–69",
+          "Propolis",
+          "Lilin lebah"
+        ],
+        "ar": [
+          "التلقيح",
+          "النحل ٦٨–٦٩",
+          "العكبر",
+          "شمع النحل"
+        ]
+      },
+      "answer": 2,
+      "explanation": {
+        "en": "Propolis — Resinous bee product used in hive protection.",
+        "bm": "Propolis — Produk lebah berasaskan resin untuk melindungi sarang.",
+        "ar": "العكبر — منتج راتنجي يستخدمه النحل لحماية الخلية."
+      }
+    },
+    {
+      "question": {
+        "en": "Which description best matches “Royal jelly”?",
+        "bm": "Huraian manakah paling tepat bagi “Jeli diraja”?",
+        "ar": "أي وصف يناسب «غذاء ملكات النحل»؟"
+      },
+      "options": {
+        "en": [
+          "Material secreted by bees to construct combs",
+          "Glandular secretion used to feed developing queen larvae",
+          "Resinous bee product used in hive protection",
+          "Plant reproductive grains collected by bees"
+        ],
+        "bm": [
+          "Bahan yang dirembes lebah untuk membina sisiran sarang",
+          "Rembesan kelenjar untuk memberi makan larva bakal ratu",
+          "Produk lebah berasaskan resin untuk melindungi sarang",
+          "Butiran pembiakan tumbuhan yang dikumpul lebah"
+        ],
+        "ar": [
+          "مادة يفرزها النحل لبناء الأقراص",
+          "إفراز غدي يغذي يرقات الملكات النامية",
+          "منتج راتنجي يستخدمه النحل لحماية الخلية",
+          "حبيبات التكاثر النباتية التي يجمعها النحل"
+        ]
+      },
+      "answer": 1,
+      "explanation": {
+        "en": "Royal jelly — Glandular secretion used to feed developing queen larvae.",
+        "bm": "Jeli diraja — Rembesan kelenjar untuk memberi makan larva bakal ratu.",
+        "ar": "غذاء ملكات النحل — إفراز غدي يغذي يرقات الملكات النامية."
+      }
+    }
+  ],
+  "12": [
+    {
+      "question": {
+        "en": "Which term or reference matches this description: Verse discussing human development and revival of dry earth?",
+        "bm": "Istilah atau rujukan manakah sepadan dengan huraian ini: Ayat membincangkan perkembangan manusia dan penghidupan tanah kering?",
+        "ar": "أي مصطلح أو مرجع يطابق الوصف الآتي: آية تتناول خلق الإنسان وإحياء الأرض الهامدة؟"
+      },
+      "options": {
+        "en": [
+          "Al-Hajj 22:5",
+          "Cellular differentiation",
+          "Germination",
+          "Humus"
+        ],
+        "bm": [
+          "Al-Hajj 22:5",
+          "Pembezaan sel",
+          "Percambahan",
+          "Humus"
+        ],
+        "ar": [
+          "الحج ٥",
+          "التمايز الخلوي",
+          "الإنبات",
+          "الدبال"
+        ]
+      },
+      "answer": 0,
+      "explanation": {
+        "en": "Al-Hajj 22:5 — Verse discussing human development and revival of dry earth.",
+        "bm": "Al-Hajj 22:5 — Ayat membincangkan perkembangan manusia dan penghidupan tanah kering.",
+        "ar": "الحج ٥ — آية تتناول خلق الإنسان وإحياء الأرض الهامدة."
+      }
+    },
+    {
+      "question": {
+        "en": "Which description best matches “Turab”?",
+        "bm": "Huraian manakah paling tepat bagi “Turab”?",
+        "ar": "أي وصف يناسب «تراب»؟"
+      },
+      "options": {
+        "en": [
+          "Organ where prenatal development occurs",
+          "Breakdown of rocks contributing to soil formation",
+          "Quranic term for earth or dust in the creation passage",
+          "Process by which cells become specialised"
+        ],
+        "bm": [
+          "Organ tempat perkembangan sebelum kelahiran berlaku",
+          "Penguraian batuan yang menyumbang kepada pembentukan tanah",
+          "Istilah al-Quran bagi tanah dalam ayat penciptaan",
+          "Proses sel menjadi khusus"
+        ],
+        "ar": [
+          "العضو الذي يحدث فيه النمو قبل الولادة",
+          "تفكك الصخور الذي يسهم في تكوين التربة",
+          "لفظ قرآني يدل على التراب في سياق الخلق",
+          "عملية تصبح فيها الخلايا متخصصة"
+        ]
+      },
+      "answer": 2,
+      "explanation": {
+        "en": "Turab — Quranic term for earth or dust in the creation passage.",
+        "bm": "Turab — Istilah al-Quran bagi tanah dalam ayat penciptaan.",
+        "ar": "تراب — لفظ قرآني يدل على التراب في سياق الخلق."
+      }
+    },
+    {
+      "question": {
+        "en": "Which term or reference matches this description: Quranic term referring to a small drop in the creation sequence?",
+        "bm": "Istilah atau rujukan manakah sepadan dengan huraian ini: Istilah al-Quran bagi titisan kecil dalam urutan penciptaan?",
+        "ar": "أي مصطلح أو مرجع يطابق الوصف الآتي: لفظ قرآني يدل على قطرة صغيرة في تسلسل الخلق؟"
+      },
+      "options": {
+        "en": [
+          "Nutfah",
+          "Humus",
+          "Mudghah",
+          "Weathering"
+        ],
+        "bm": [
+          "Nutfah",
+          "Humus",
+          "Mudghah",
+          "Luluhawa"
+        ],
+        "ar": [
+          "نطفة",
+          "الدبال",
+          "مضغة",
+          "التجوية"
+        ]
+      },
+      "answer": 0,
+      "explanation": {
+        "en": "Nutfah — Quranic term referring to a small drop in the creation sequence.",
+        "bm": "Nutfah — Istilah al-Quran bagi titisan kecil dalam urutan penciptaan.",
+        "ar": "نطفة — لفظ قرآني يدل على قطرة صغيرة في تسلسل الخلق."
+      }
+    },
+    {
+      "question": {
+        "en": "Which description best matches “Alaqah”?",
+        "bm": "Huraian manakah paling tepat bagi “Alaqah”?",
+        "ar": "أي وصف يناسب «علقة»؟"
+      },
+      "options": {
+        "en": [
+          "Quranic stage named after alaqah in the verse",
+          "Organ where prenatal development occurs",
+          "Quranic stage named after nutfah in the verse",
+          "Verse discussing human development and revival of dry earth"
+        ],
+        "bm": [
+          "Peringkat al-Quran yang disebut selepas alaqah dalam ayat",
+          "Organ tempat perkembangan sebelum kelahiran berlaku",
+          "Peringkat al-Quran yang disebut selepas nutfah dalam ayat",
+          "Ayat membincangkan perkembangan manusia dan penghidupan tanah kering"
+        ],
+        "ar": [
+          "مرحلة قرآنية تذكر بعد العلقة في الآية",
+          "العضو الذي يحدث فيه النمو قبل الولادة",
+          "مرحلة قرآنية تذكر بعد النطفة في الآية",
+          "آية تتناول خلق الإنسان وإحياء الأرض الهامدة"
+        ]
+      },
+      "answer": 2,
+      "explanation": {
+        "en": "Alaqah — Quranic stage named after nutfah in the verse.",
+        "bm": "Alaqah — Peringkat al-Quran yang disebut selepas nutfah dalam ayat.",
+        "ar": "علقة — مرحلة قرآنية تذكر بعد النطفة في الآية."
+      }
+    },
+    {
+      "question": {
+        "en": "Which term or reference matches this description: Quranic stage named after alaqah in the verse?",
+        "bm": "Istilah atau rujukan manakah sepadan dengan huraian ini: Peringkat al-Quran yang disebut selepas alaqah dalam ayat?",
+        "ar": "أي مصطلح أو مرجع يطابق الوصف الآتي: مرحلة قرآنية تذكر بعد العلقة في الآية؟"
+      },
+      "options": {
+        "en": [
+          "Mudghah",
+          "Weathering",
+          "Alaqah",
+          "Uterus"
+        ],
+        "bm": [
+          "Mudghah",
+          "Luluhawa",
+          "Alaqah",
+          "Rahim"
+        ],
+        "ar": [
+          "مضغة",
+          "التجوية",
+          "علقة",
+          "الرحم"
+        ]
+      },
+      "answer": 0,
+      "explanation": {
+        "en": "Mudghah — Quranic stage named after alaqah in the verse.",
+        "bm": "Mudghah — Peringkat al-Quran yang disebut selepas alaqah dalam ayat.",
+        "ar": "مضغة — مرحلة قرآنية تذكر بعد العلقة في الآية."
+      }
+    },
+    {
+      "question": {
+        "en": "Which description best matches “Cellular differentiation”?",
+        "bm": "Huraian manakah paling tepat bagi “Pembezaan sel”?",
+        "ar": "أي وصف يناسب «التمايز الخلوي»؟"
+      },
+      "options": {
+        "en": [
+          "Beginning of growth from a seed",
+          "Verse discussing human development and revival of dry earth",
+          "Process by which cells become specialised",
+          "Quranic stage named after alaqah in the verse"
+        ],
+        "bm": [
+          "Permulaan pertumbuhan daripada biji benih",
+          "Ayat membincangkan perkembangan manusia dan penghidupan tanah kering",
+          "Proses sel menjadi khusus",
+          "Peringkat al-Quran yang disebut selepas alaqah dalam ayat"
+        ],
+        "ar": [
+          "بداية نمو البذرة",
+          "آية تتناول خلق الإنسان وإحياء الأرض الهامدة",
+          "عملية تصبح فيها الخلايا متخصصة",
+          "مرحلة قرآنية تذكر بعد العلقة في الآية"
+        ]
+      },
+      "answer": 2,
+      "explanation": {
+        "en": "Cellular differentiation — Process by which cells become specialised.",
+        "bm": "Pembezaan sel — Proses sel menjadi khusus.",
+        "ar": "التمايز الخلوي — عملية تصبح فيها الخلايا متخصصة."
+      }
+    },
+    {
+      "question": {
+        "en": "Which term or reference matches this description: Organ where prenatal development occurs?",
+        "bm": "Istilah atau rujukan manakah sepadan dengan huraian ini: Organ tempat perkembangan sebelum kelahiran berlaku?",
+        "ar": "أي مصطلح أو مرجع يطابق الوصف الآتي: العضو الذي يحدث فيه النمو قبل الولادة؟"
+      },
+      "options": {
+        "en": [
+          "Uterus",
+          "Mudghah",
+          "Humus",
+          "Weathering"
+        ],
+        "bm": [
+          "Rahim",
+          "Mudghah",
+          "Humus",
+          "Luluhawa"
+        ],
+        "ar": [
+          "الرحم",
+          "مضغة",
+          "الدبال",
+          "التجوية"
+        ]
+      },
+      "answer": 0,
+      "explanation": {
+        "en": "Uterus — Organ where prenatal development occurs.",
+        "bm": "Rahim — Organ tempat perkembangan sebelum kelahiran berlaku.",
+        "ar": "الرحم — العضو الذي يحدث فيه النمو قبل الولادة."
+      }
+    },
+    {
+      "question": {
+        "en": "Which description best matches “Weathering”?",
+        "bm": "Huraian manakah paling tepat bagi “Luluhawa”?",
+        "ar": "أي وصف يناسب «التجوية»؟"
+      },
+      "options": {
+        "en": [
+          "Beginning of growth from a seed",
+          "Decomposed organic matter in soil",
+          "Organ where prenatal development occurs",
+          "Breakdown of rocks contributing to soil formation"
+        ],
+        "bm": [
+          "Permulaan pertumbuhan daripada biji benih",
+          "Bahan organik terurai dalam tanah",
+          "Organ tempat perkembangan sebelum kelahiran berlaku",
+          "Penguraian batuan yang menyumbang kepada pembentukan tanah"
+        ],
+        "ar": [
+          "بداية نمو البذرة",
+          "مادة عضوية متحللة في التربة",
+          "العضو الذي يحدث فيه النمو قبل الولادة",
+          "تفكك الصخور الذي يسهم في تكوين التربة"
+        ]
+      },
+      "answer": 3,
+      "explanation": {
+        "en": "Weathering — Breakdown of rocks contributing to soil formation.",
+        "bm": "Luluhawa — Penguraian batuan yang menyumbang kepada pembentukan tanah.",
+        "ar": "التجوية — تفكك الصخور الذي يسهم في تكوين التربة."
+      }
+    },
+    {
+      "question": {
+        "en": "Which term or reference matches this description: Decomposed organic matter in soil?",
+        "bm": "Istilah atau rujukan manakah sepadan dengan huraian ini: Bahan organik terurai dalam tanah?",
+        "ar": "أي مصطلح أو مرجع يطابق الوصف الآتي: مادة عضوية متحللة في التربة؟"
+      },
+      "options": {
+        "en": [
+          "Humus",
+          "Uterus",
+          "Cellular differentiation",
+          "Alaqah"
+        ],
+        "bm": [
+          "Humus",
+          "Rahim",
+          "Pembezaan sel",
+          "Alaqah"
+        ],
+        "ar": [
+          "الدبال",
+          "الرحم",
+          "التمايز الخلوي",
+          "علقة"
+        ]
+      },
+      "answer": 0,
+      "explanation": {
+        "en": "Humus — Decomposed organic matter in soil.",
+        "bm": "Humus — Bahan organik terurai dalam tanah.",
+        "ar": "الدبال — مادة عضوية متحللة في التربة."
+      }
+    },
+    {
+      "question": {
+        "en": "Which description best matches “Germination”?",
+        "bm": "Huraian manakah paling tepat bagi “Percambahan”?",
+        "ar": "أي وصف يناسب «الإنبات»؟"
+      },
+      "options": {
+        "en": [
+          "Beginning of growth from a seed",
+          "Quranic stage named after nutfah in the verse",
+          "Breakdown of rocks contributing to soil formation",
+          "Process by which cells become specialised"
+        ],
+        "bm": [
+          "Permulaan pertumbuhan daripada biji benih",
+          "Peringkat al-Quran yang disebut selepas nutfah dalam ayat",
+          "Penguraian batuan yang menyumbang kepada pembentukan tanah",
+          "Proses sel menjadi khusus"
+        ],
+        "ar": [
+          "بداية نمو البذرة",
+          "مرحلة قرآنية تذكر بعد النطفة في الآية",
+          "تفكك الصخور الذي يسهم في تكوين التربة",
+          "عملية تصبح فيها الخلايا متخصصة"
+        ]
+      },
+      "answer": 0,
+      "explanation": {
+        "en": "Germination — Beginning of growth from a seed.",
+        "bm": "Percambahan — Permulaan pertumbuhan daripada biji benih.",
+        "ar": "الإنبات — بداية نمو البذرة."
+      }
+    }
+  ],
+  "13": [
+    {
+      "question": {
+        "en": "Which term or reference matches this description: Verse describing fresh and salty waters and a boundary?",
+        "bm": "Istilah atau rujukan manakah sepadan dengan huraian ini: Ayat menggambarkan air tawar dan masin serta pemisah?",
+        "ar": "أي مصطلح أو مرجع يطابق الوصف الآتي: آية تصف الماء العذب والمالح والبرزخ بينهما؟"
+      },
+      "options": {
+        "en": [
+          "Barzakh",
+          "Sedimentary bar",
+          "Al-Furqan 25:53",
+          "Salinity"
+        ],
+        "bm": [
+          "Barzakh",
+          "Beting sedimen",
+          "Al-Furqan 25:53",
+          "Kemasinan"
+        ],
+        "ar": [
+          "برزخ",
+          "حاجز رسوبي",
+          "الفرقان ٥٣",
+          "الملوحة"
+        ]
+      },
+      "answer": 2,
+      "explanation": {
+        "en": "Al-Furqan 25:53 — Verse describing fresh and salty waters and a boundary.",
+        "bm": "Al-Furqan 25:53 — Ayat menggambarkan air tawar dan masin serta pemisah.",
+        "ar": "الفرقان ٥٣ — آية تصف الماء العذب والمالح والبرزخ بينهما."
+      }
+    },
+    {
+      "question": {
+        "en": "Which description best matches “Adhb furat”?",
+        "bm": "Huraian manakah paling tepat bagi “Adhb furat”?",
+        "ar": "أي وصف يناسب «عذب فرات»؟"
+      },
+      "options": {
+        "en": [
+          "Accumulation of sediment forming a shallow ridge",
+          "Quranic description of highly salty water",
+          "Quranic description of fresh palatable water",
+          "Gradual change in salt concentration across a region"
+        ],
+        "bm": [
+          "Pengumpulan sedimen yang membentuk permatang cetek",
+          "Gambaran al-Quran bagi air yang sangat masin",
+          "Gambaran al-Quran bagi air tawar yang enak diminum",
+          "Perubahan kepekatan garam secara beransur dalam kawasan"
+        ],
+        "ar": [
+          "تراكم الرواسب مكونا مرتفعا ضحلا",
+          "وصف قرآني للماء شديد الملوحة",
+          "وصف قرآني للماء العذب المستساغ",
+          "تغير تدريجي في تركيز الأملاح عبر منطقة"
+        ]
+      },
+      "answer": 2,
+      "explanation": {
+        "en": "Adhb furat — Quranic description of fresh palatable water.",
+        "bm": "Adhb furat — Gambaran al-Quran bagi air tawar yang enak diminum.",
+        "ar": "عذب فرات — وصف قرآني للماء العذب المستساغ."
+      }
+    },
+    {
+      "question": {
+        "en": "Which term or reference matches this description: Quranic description of highly salty water?",
+        "bm": "Istilah atau rujukan manakah sepadan dengan huraian ini: Gambaran al-Quran bagi air yang sangat masin?",
+        "ar": "أي مصطلح أو مرجع يطابق الوصف الآتي: وصف قرآني للماء شديد الملوحة؟"
+      },
+      "options": {
+        "en": [
+          "Tides",
+          "Salinity gradient",
+          "Milh ujaj",
+          "Salinity"
+        ],
+        "bm": [
+          "Pasang surut",
+          "Kecerunan kemasinan",
+          "Milh ujaj",
+          "Kemasinan"
+        ],
+        "ar": [
+          "المد والجزر",
+          "تدرج الملوحة",
+          "ملح أجاج",
+          "الملوحة"
+        ]
+      },
+      "answer": 2,
+      "explanation": {
+        "en": "Milh ujaj — Quranic description of highly salty water.",
+        "bm": "Milh ujaj — Gambaran al-Quran bagi air yang sangat masin.",
+        "ar": "ملح أجاج — وصف قرآني للماء شديد الملوحة."
+      }
+    },
+    {
+      "question": {
+        "en": "Which description best matches “Barzakh”?",
+        "bm": "Huraian manakah paling tepat bagi “Barzakh”?",
+        "ar": "أي وصف يناسب «برزخ»؟"
+      },
+      "options": {
+        "en": [
+          "Coastal region where river water meets seawater",
+          "Quranic term for a boundary or barrier",
+          "Quranic description of highly salty water",
+          "Concentration of dissolved salts in water"
+        ],
+        "bm": [
+          "Kawasan pesisir tempat air sungai bertemu air laut",
+          "Istilah al-Quran bagi sempadan atau pemisah",
+          "Gambaran al-Quran bagi air yang sangat masin",
+          "Kepekatan garam terlarut dalam air"
+        ],
+        "ar": [
+          "منطقة ساحلية تلتقي فيها مياه النهر بمياه البحر",
+          "لفظ قرآني يدل على حاجز أو حد فاصل",
+          "وصف قرآني للماء شديد الملوحة",
+          "تركيز الأملاح الذائبة في الماء"
+        ]
+      },
+      "answer": 1,
+      "explanation": {
+        "en": "Barzakh — Quranic term for a boundary or barrier.",
+        "bm": "Barzakh — Istilah al-Quran bagi sempadan atau pemisah.",
+        "ar": "برزخ — لفظ قرآني يدل على حاجز أو حد فاصل."
+      }
+    },
+    {
+      "question": {
+        "en": "Which term or reference matches this description: Coastal region where river water meets seawater?",
+        "bm": "Istilah atau rujukan manakah sepadan dengan huraian ini: Kawasan pesisir tempat air sungai bertemu air laut?",
+        "ar": "أي مصطلح أو مرجع يطابق الوصف الآتي: منطقة ساحلية تلتقي فيها مياه النهر بمياه البحر؟"
+      },
+      "options": {
+        "en": [
+          "Milh ujaj",
+          "Sedimentary bar",
+          "Tides",
+          "Estuary"
+        ],
+        "bm": [
+          "Milh ujaj",
+          "Beting sedimen",
+          "Pasang surut",
+          "Estuari"
+        ],
+        "ar": [
+          "ملح أجاج",
+          "حاجز رسوبي",
+          "المد والجزر",
+          "مصب النهر"
+        ]
+      },
+      "answer": 3,
+      "explanation": {
+        "en": "Estuary — Coastal region where river water meets seawater.",
+        "bm": "Estuari — Kawasan pesisir tempat air sungai bertemu air laut.",
+        "ar": "مصب النهر — منطقة ساحلية تلتقي فيها مياه النهر بمياه البحر."
+      }
+    },
+    {
+      "question": {
+        "en": "Which description best matches “Salinity”?",
+        "bm": "Huraian manakah paling tepat bagi “Kemasinan”?",
+        "ar": "أي وصف يناسب «الملوحة»؟"
+      },
+      "options": {
+        "en": [
+          "Verse describing fresh and salty waters and a boundary",
+          "Quranic description of highly salty water",
+          "Periodic rise and fall of sea level",
+          "Concentration of dissolved salts in water"
+        ],
+        "bm": [
+          "Ayat menggambarkan air tawar dan masin serta pemisah",
+          "Gambaran al-Quran bagi air yang sangat masin",
+          "Kenaikan dan penurunan aras laut secara berkala",
+          "Kepekatan garam terlarut dalam air"
+        ],
+        "ar": [
+          "آية تصف الماء العذب والمالح والبرزخ بينهما",
+          "وصف قرآني للماء شديد الملوحة",
+          "ارتفاع وانخفاض مستوى البحر دوريا",
+          "تركيز الأملاح الذائبة في الماء"
+        ]
+      },
+      "answer": 3,
+      "explanation": {
+        "en": "Salinity — Concentration of dissolved salts in water.",
+        "bm": "Kemasinan — Kepekatan garam terlarut dalam air.",
+        "ar": "الملوحة — تركيز الأملاح الذائبة في الماء."
+      }
+    },
+    {
+      "question": {
+        "en": "Which term or reference matches this description: Gradual change in salt concentration across a region?",
+        "bm": "Istilah atau rujukan manakah sepadan dengan huraian ini: Perubahan kepekatan garam secara beransur dalam kawasan?",
+        "ar": "أي مصطلح أو مرجع يطابق الوصف الآتي: تغير تدريجي في تركيز الأملاح عبر منطقة؟"
+      },
+      "options": {
+        "en": [
+          "Tides",
+          "Barzakh",
+          "Salinity gradient",
+          "Sedimentary bar"
+        ],
+        "bm": [
+          "Pasang surut",
+          "Barzakh",
+          "Kecerunan kemasinan",
+          "Beting sedimen"
+        ],
+        "ar": [
+          "المد والجزر",
+          "برزخ",
+          "تدرج الملوحة",
+          "حاجز رسوبي"
+        ]
+      },
+      "answer": 2,
+      "explanation": {
+        "en": "Salinity gradient — Gradual change in salt concentration across a region.",
+        "bm": "Kecerunan kemasinan — Perubahan kepekatan garam secara beransur dalam kawasan.",
+        "ar": "تدرج الملوحة — تغير تدريجي في تركيز الأملاح عبر منطقة."
+      }
+    },
+    {
+      "question": {
+        "en": "Which description best matches “Density”?",
+        "bm": "Huraian manakah paling tepat bagi “Ketumpatan”?",
+        "ar": "أي وصف يناسب «الكثافة»؟"
+      },
+      "options": {
+        "en": [
+          "Verse describing fresh and salty waters and a boundary",
+          "Periodic rise and fall of sea level",
+          "Coastal region where river water meets seawater",
+          "Mass per unit volume"
+        ],
+        "bm": [
+          "Ayat menggambarkan air tawar dan masin serta pemisah",
+          "Kenaikan dan penurunan aras laut secara berkala",
+          "Kawasan pesisir tempat air sungai bertemu air laut",
+          "Jisim per unit isi padu"
+        ],
+        "ar": [
+          "آية تصف الماء العذب والمالح والبرزخ بينهما",
+          "ارتفاع وانخفاض مستوى البحر دوريا",
+          "منطقة ساحلية تلتقي فيها مياه النهر بمياه البحر",
+          "الكتلة لكل وحدة حجم"
+        ]
+      },
+      "answer": 3,
+      "explanation": {
+        "en": "Density — Mass per unit volume.",
+        "bm": "Ketumpatan — Jisim per unit isi padu.",
+        "ar": "الكثافة — الكتلة لكل وحدة حجم."
+      }
+    },
+    {
+      "question": {
+        "en": "Which term or reference matches this description: Periodic rise and fall of sea level?",
+        "bm": "Istilah atau rujukan manakah sepadan dengan huraian ini: Kenaikan dan penurunan aras laut secara berkala?",
+        "ar": "أي مصطلح أو مرجع يطابق الوصف الآتي: ارتفاع وانخفاض مستوى البحر دوريا؟"
+      },
+      "options": {
+        "en": [
+          "Tides",
+          "Sedimentary bar",
+          "Al-Furqan 25:53",
+          "Adhb furat"
+        ],
+        "bm": [
+          "Pasang surut",
+          "Beting sedimen",
+          "Al-Furqan 25:53",
+          "Adhb furat"
+        ],
+        "ar": [
+          "المد والجزر",
+          "حاجز رسوبي",
+          "الفرقان ٥٣",
+          "عذب فرات"
+        ]
+      },
+      "answer": 0,
+      "explanation": {
+        "en": "Tides — Periodic rise and fall of sea level.",
+        "bm": "Pasang surut — Kenaikan dan penurunan aras laut secara berkala.",
+        "ar": "المد والجزر — ارتفاع وانخفاض مستوى البحر دوريا."
+      }
+    },
+    {
+      "question": {
+        "en": "Which description best matches “Sedimentary bar”?",
+        "bm": "Huraian manakah paling tepat bagi “Beting sedimen”?",
+        "ar": "أي وصف يناسب «حاجز رسوبي»؟"
+      },
+      "options": {
+        "en": [
+          "Quranic description of fresh palatable water",
+          "Accumulation of sediment forming a shallow ridge",
+          "Quranic term for a boundary or barrier",
+          "Verse describing fresh and salty waters and a boundary"
+        ],
+        "bm": [
+          "Gambaran al-Quran bagi air tawar yang enak diminum",
+          "Pengumpulan sedimen yang membentuk permatang cetek",
+          "Istilah al-Quran bagi sempadan atau pemisah",
+          "Ayat menggambarkan air tawar dan masin serta pemisah"
+        ],
+        "ar": [
+          "وصف قرآني للماء العذب المستساغ",
+          "تراكم الرواسب مكونا مرتفعا ضحلا",
+          "لفظ قرآني يدل على حاجز أو حد فاصل",
+          "آية تصف الماء العذب والمالح والبرزخ بينهما"
+        ]
+      },
+      "answer": 1,
+      "explanation": {
+        "en": "Sedimentary bar — Accumulation of sediment forming a shallow ridge.",
+        "bm": "Beting sedimen — Pengumpulan sedimen yang membentuk permatang cetek.",
+        "ar": "حاجز رسوبي — تراكم الرواسب مكونا مرتفعا ضحلا."
+      }
+    }
+  ],
+  "14": [
+    {
+      "question": {
+        "en": "Which term or reference matches this description: Verse mentioning iron, strength and benefits to humanity?",
+        "bm": "Istilah atau rujukan manakah sepadan dengan huraian ini: Ayat menyebut besi, kekuatan dan manfaat kepada manusia?",
+        "ar": "أي مصطلح أو مرجع يطابق الوصف الآتي: آية تذكر الحديد والبأس الشديد ومنافع الناس؟"
+      },
+      "options": {
+        "en": [
+          "Al-Hadid 57:25",
+          "Hemoglobin",
+          "Manafi'u li al-nas",
+          "Supernova"
+        ],
+        "bm": [
+          "Al-Hadid 57:25",
+          "Hemoglobin",
+          "Manafi'u li al-nas",
+          "Supernova"
+        ],
+        "ar": [
+          "الحديد ٢٥",
+          "الهيموغلوبين",
+          "منافع للناس",
+          "المستعر الأعظم"
+        ]
+      },
+      "answer": 0,
+      "explanation": {
+        "en": "Al-Hadid 57:25 — Verse mentioning iron, strength and benefits to humanity.",
+        "bm": "Al-Hadid 57:25 — Ayat menyebut besi, kekuatan dan manfaat kepada manusia.",
+        "ar": "الحديد ٢٥ — آية تذكر الحديد والبأس الشديد ومنافع الناس."
+      }
+    },
+    {
+      "question": {
+        "en": "Which description best matches “Fe”?",
+        "bm": "Huraian manakah paling tepat bagi “Fe”?",
+        "ar": "أي وصف يناسب «Fe»؟"
+      },
+      "options": {
+        "en": [
+          "Innermost region of Earth rich in iron",
+          "Verse mentioning iron, strength and benefits to humanity",
+          "Quranic expression indicating benefits for humanity",
+          "Chemical symbol of iron"
+        ],
+        "bm": [
+          "Bahagian paling dalam bumi yang kaya dengan besi",
+          "Ayat menyebut besi, kekuatan dan manfaat kepada manusia",
+          "Ungkapan al-Quran yang menunjukkan manfaat kepada manusia",
+          "Simbol kimia besi"
+        ],
+        "ar": [
+          "المنطقة الأعمق من الأرض والغنية بالحديد",
+          "آية تذكر الحديد والبأس الشديد ومنافع الناس",
+          "تعبير قرآني يدل على منافع البشر",
+          "الرمز الكيميائي للحديد"
+        ]
+      },
+      "answer": 3,
+      "explanation": {
+        "en": "Fe — Chemical symbol of iron.",
+        "bm": "Fe — Simbol kimia besi.",
+        "ar": "Fe — الرمز الكيميائي للحديد."
+      }
+    },
+    {
+      "question": {
+        "en": "Which term or reference matches this description: Formation of chemical elements through nuclear processes in stars?",
+        "bm": "Istilah atau rujukan manakah sepadan dengan huraian ini: Pembentukan unsur kimia melalui proses nuklear dalam bintang?",
+        "ar": "أي مصطلح أو مرجع يطابق الوصف الآتي: تكوين العناصر الكيميائية بعمليات نووية داخل النجوم؟"
+      },
+      "options": {
+        "en": [
+          "Ba'sun shadid",
+          "Fe",
+          "Stellar nucleosynthesis",
+          "Earth's core"
+        ],
+        "bm": [
+          "Ba'sun shadid",
+          "Fe",
+          "Nukleosintesis bintang",
+          "Teras bumi"
+        ],
+        "ar": [
+          "بأس شديد",
+          "Fe",
+          "التخليق النووي النجمي",
+          "لب الأرض"
+        ]
+      },
+      "answer": 2,
+      "explanation": {
+        "en": "Stellar nucleosynthesis — Formation of chemical elements through nuclear processes in stars.",
+        "bm": "Nukleosintesis bintang — Pembentukan unsur kimia melalui proses nuklear dalam bintang.",
+        "ar": "التخليق النووي النجمي — تكوين العناصر الكيميائية بعمليات نووية داخل النجوم."
+      }
+    },
+    {
+      "question": {
+        "en": "Which description best matches “Nuclear fusion”?",
+        "bm": "Huraian manakah paling tepat bagi “Pelakuran nuklear”?",
+        "ar": "أي وصف يناسب «الاندماج النووي»؟"
+      },
+      "options": {
+        "en": [
+          "Combining lighter atomic nuclei to form heavier nuclei",
+          "Formation of chemical elements through nuclear processes in stars",
+          "Verse mentioning iron, strength and benefits to humanity",
+          "Stellar explosion that can disperse elements into space"
+        ],
+        "bm": [
+          "Penggabungan nukleus atom ringan menjadi nukleus lebih berat",
+          "Pembentukan unsur kimia melalui proses nuklear dalam bintang",
+          "Ayat menyebut besi, kekuatan dan manfaat kepada manusia",
+          "Letupan bintang yang boleh menyebarkan unsur ke angkasa"
+        ],
+        "ar": [
+          "اتحاد نوى ذرية خفيفة لتكوين نوى أثقل",
+          "تكوين العناصر الكيميائية بعمليات نووية داخل النجوم",
+          "آية تذكر الحديد والبأس الشديد ومنافع الناس",
+          "انفجار نجمي قد ينشر العناصر في الفضاء"
+        ]
+      },
+      "answer": 0,
+      "explanation": {
+        "en": "Nuclear fusion — Combining lighter atomic nuclei to form heavier nuclei.",
+        "bm": "Pelakuran nuklear — Penggabungan nukleus atom ringan menjadi nukleus lebih berat.",
+        "ar": "الاندماج النووي — اتحاد نوى ذرية خفيفة لتكوين نوى أثقل."
+      }
+    },
+    {
+      "question": {
+        "en": "Which term or reference matches this description: Stellar explosion that can disperse elements into space?",
+        "bm": "Istilah atau rujukan manakah sepadan dengan huraian ini: Letupan bintang yang boleh menyebarkan unsur ke angkasa?",
+        "ar": "أي مصطلح أو مرجع يطابق الوصف الآتي: انفجار نجمي قد ينشر العناصر في الفضاء؟"
+      },
+      "options": {
+        "en": [
+          "Supernova",
+          "Earth's core",
+          "Fe",
+          "Al-Hadid 57:25"
+        ],
+        "bm": [
+          "Supernova",
+          "Teras bumi",
+          "Fe",
+          "Al-Hadid 57:25"
+        ],
+        "ar": [
+          "المستعر الأعظم",
+          "لب الأرض",
+          "Fe",
+          "الحديد ٢٥"
+        ]
+      },
+      "answer": 0,
+      "explanation": {
+        "en": "Supernova — Stellar explosion that can disperse elements into space.",
+        "bm": "Supernova — Letupan bintang yang boleh menyebarkan unsur ke angkasa.",
+        "ar": "المستعر الأعظم — انفجار نجمي قد ينشر العناصر في الفضاء."
+      }
+    },
+    {
+      "question": {
+        "en": "Which description best matches “Earth's core”?",
+        "bm": "Huraian manakah paling tepat bagi “Teras bumi”?",
+        "ar": "أي وصف يناسب «لب الأرض»؟"
+      },
+      "options": {
+        "en": [
+          "Chemical symbol of iron",
+          "Innermost region of Earth rich in iron",
+          "Alloy based primarily on iron and carbon",
+          "Quranic expression indicating great strength"
+        ],
+        "bm": [
+          "Simbol kimia besi",
+          "Bahagian paling dalam bumi yang kaya dengan besi",
+          "Aloi yang berasaskan besi dan karbon",
+          "Ungkapan al-Quran yang menunjukkan kekuatan hebat"
+        ],
+        "ar": [
+          "الرمز الكيميائي للحديد",
+          "المنطقة الأعمق من الأرض والغنية بالحديد",
+          "سبيكة أساسها الحديد والكربون",
+          "تعبير قرآني يدل على القوة الشديدة"
+        ]
+      },
+      "answer": 1,
+      "explanation": {
+        "en": "Earth's core — Innermost region of Earth rich in iron.",
+        "bm": "Teras bumi — Bahagian paling dalam bumi yang kaya dengan besi.",
+        "ar": "لب الأرض — المنطقة الأعمق من الأرض والغنية بالحديد."
+      }
+    },
+    {
+      "question": {
+        "en": "Which term or reference matches this description: Alloy based primarily on iron and carbon?",
+        "bm": "Istilah atau rujukan manakah sepadan dengan huraian ini: Aloi yang berasaskan besi dan karbon?",
+        "ar": "أي مصطلح أو مرجع يطابق الوصف الآتي: سبيكة أساسها الحديد والكربون؟"
+      },
+      "options": {
+        "en": [
+          "Supernova",
+          "Steel",
+          "Fe",
+          "Hemoglobin"
+        ],
+        "bm": [
+          "Supernova",
+          "Keluli",
+          "Fe",
+          "Hemoglobin"
+        ],
+        "ar": [
+          "المستعر الأعظم",
+          "الفولاذ",
+          "Fe",
+          "الهيموغلوبين"
+        ]
+      },
+      "answer": 1,
+      "explanation": {
+        "en": "Steel — Alloy based primarily on iron and carbon.",
+        "bm": "Keluli — Aloi yang berasaskan besi dan karbon.",
+        "ar": "الفولاذ — سبيكة أساسها الحديد والكربون."
+      }
+    },
+    {
+      "question": {
+        "en": "Which description best matches “Hemoglobin”?",
+        "bm": "Huraian manakah paling tepat bagi “Hemoglobin”?",
+        "ar": "أي وصف يناسب «الهيموغلوبين»؟"
+      },
+      "options": {
+        "en": [
+          "Formation of chemical elements through nuclear processes in stars",
+          "Stellar explosion that can disperse elements into space",
+          "Verse mentioning iron, strength and benefits to humanity",
+          "Iron-containing protein transporting oxygen in blood"
+        ],
+        "bm": [
+          "Pembentukan unsur kimia melalui proses nuklear dalam bintang",
+          "Letupan bintang yang boleh menyebarkan unsur ke angkasa",
+          "Ayat menyebut besi, kekuatan dan manfaat kepada manusia",
+          "Protein mengandungi besi yang mengangkut oksigen dalam darah"
+        ],
+        "ar": [
+          "تكوين العناصر الكيميائية بعمليات نووية داخل النجوم",
+          "انفجار نجمي قد ينشر العناصر في الفضاء",
+          "آية تذكر الحديد والبأس الشديد ومنافع الناس",
+          "بروتين يحتوي على الحديد وينقل الأكسجين في الدم"
+        ]
+      },
+      "answer": 3,
+      "explanation": {
+        "en": "Hemoglobin — Iron-containing protein transporting oxygen in blood.",
+        "bm": "Hemoglobin — Protein mengandungi besi yang mengangkut oksigen dalam darah.",
+        "ar": "الهيموغلوبين — بروتين يحتوي على الحديد وينقل الأكسجين في الدم."
+      }
+    },
+    {
+      "question": {
+        "en": "Which term or reference matches this description: Quranic expression indicating great strength?",
+        "bm": "Istilah atau rujukan manakah sepadan dengan huraian ini: Ungkapan al-Quran yang menunjukkan kekuatan hebat?",
+        "ar": "أي مصطلح أو مرجع يطابق الوصف الآتي: تعبير قرآني يدل على القوة الشديدة؟"
+      },
+      "options": {
+        "en": [
+          "Ba'sun shadid",
+          "Supernova",
+          "Hemoglobin",
+          "Al-Hadid 57:25"
+        ],
+        "bm": [
+          "Ba'sun shadid",
+          "Supernova",
+          "Hemoglobin",
+          "Al-Hadid 57:25"
+        ],
+        "ar": [
+          "بأس شديد",
+          "المستعر الأعظم",
+          "الهيموغلوبين",
+          "الحديد ٢٥"
+        ]
+      },
+      "answer": 0,
+      "explanation": {
+        "en": "Ba'sun shadid — Quranic expression indicating great strength.",
+        "bm": "Ba'sun shadid — Ungkapan al-Quran yang menunjukkan kekuatan hebat.",
+        "ar": "بأس شديد — تعبير قرآني يدل على القوة الشديدة."
+      }
+    },
+    {
+      "question": {
+        "en": "Which description best matches “Manafi'u li al-nas”?",
+        "bm": "Huraian manakah paling tepat bagi “Manafi'u li al-nas”?",
+        "ar": "أي وصف يناسب «منافع للناس»؟"
+      },
+      "options": {
+        "en": [
+          "Stellar explosion that can disperse elements into space",
+          "Quranic expression indicating benefits for humanity",
+          "Alloy based primarily on iron and carbon",
+          "Iron-containing protein transporting oxygen in blood"
+        ],
+        "bm": [
+          "Letupan bintang yang boleh menyebarkan unsur ke angkasa",
+          "Ungkapan al-Quran yang menunjukkan manfaat kepada manusia",
+          "Aloi yang berasaskan besi dan karbon",
+          "Protein mengandungi besi yang mengangkut oksigen dalam darah"
+        ],
+        "ar": [
+          "انفجار نجمي قد ينشر العناصر في الفضاء",
+          "تعبير قرآني يدل على منافع البشر",
+          "سبيكة أساسها الحديد والكربون",
+          "بروتين يحتوي على الحديد وينقل الأكسجين في الدم"
+        ]
+      },
+      "answer": 1,
+      "explanation": {
+        "en": "Manafi'u li al-nas — Quranic expression indicating benefits for humanity.",
+        "bm": "Manafi'u li al-nas — Ungkapan al-Quran yang menunjukkan manfaat kepada manusia.",
+        "ar": "منافع للناس — تعبير قرآني يدل على منافع البشر."
+      }
+    }
+  ],
+  "15": [
+    {
+      "question": {
+        "en": "Which term or reference matches this description: Verses describing Earth as a resting place and mountains as pegs?",
+        "bm": "Istilah atau rujukan manakah sepadan dengan huraian ini: Ayat menggambarkan bumi sebagai hamparan dan gunung sebagai pasak?",
+        "ar": "أي مصطلح أو مرجع يطابق الوصف الآتي: آيتان تصفان الأرض مهادا والجبال أوتادا؟"
+      },
+      "options": {
+        "en": [
+          "Al-Naba 78:6–7",
+          "Mihad",
+          "Isostasy",
+          "Erosion"
+        ],
+        "bm": [
+          "Al-Naba 78:6–7",
+          "Mihad",
+          "Isostasi",
+          "Hakisan"
+        ],
+        "ar": [
+          "النبأ ٦–٧",
+          "مهاد",
+          "التوازن الأيزوستاتيكي",
+          "التعرية"
+        ]
+      },
+      "answer": 0,
+      "explanation": {
+        "en": "Al-Naba 78:6–7 — Verses describing Earth as a resting place and mountains as pegs.",
+        "bm": "Al-Naba 78:6–7 — Ayat menggambarkan bumi sebagai hamparan dan gunung sebagai pasak.",
+        "ar": "النبأ ٦–٧ — آيتان تصفان الأرض مهادا والجبال أوتادا."
+      }
+    },
+    {
+      "question": {
+        "en": "Which description best matches “Mihad”?",
+        "bm": "Huraian manakah paling tepat bagi “Mihad”?",
+        "ar": "أي وصف يناسب «مهاد»؟"
+      },
+      "options": {
+        "en": [
+          "Accumulation of transported sediments",
+          "Verses describing Earth as a resting place and mountains as pegs",
+          "Quranic term meaning pegs",
+          "Quranic term for a prepared resting place"
+        ],
+        "bm": [
+          "Pengumpulan sedimen yang diangkut",
+          "Ayat menggambarkan bumi sebagai hamparan dan gunung sebagai pasak",
+          "Istilah al-Quran yang bermaksud pasak",
+          "Istilah al-Quran bagi tempat yang disediakan untuk menetap"
+        ],
+        "ar": [
+          "تراكم الرواسب المنقولة",
+          "آيتان تصفان الأرض مهادا والجبال أوتادا",
+          "لفظ قرآني يعني الأوتاد",
+          "لفظ قرآني يدل على مكان مهيأ للاستقرار"
+        ]
+      },
+      "answer": 3,
+      "explanation": {
+        "en": "Mihad — Quranic term for a prepared resting place.",
+        "bm": "Mihad — Istilah al-Quran bagi tempat yang disediakan untuk menetap.",
+        "ar": "مهاد — لفظ قرآني يدل على مكان مهيأ للاستقرار."
+      }
+    },
+    {
+      "question": {
+        "en": "Which term or reference matches this description: Quranic term meaning pegs?",
+        "bm": "Istilah atau rujukan manakah sepadan dengan huraian ini: Istilah al-Quran yang bermaksud pasak?",
+        "ar": "أي مصطلح أو مرجع يطابق الوصف الآتي: لفظ قرآني يعني الأوتاد؟"
+      },
+      "options": {
+        "en": [
+          "Tectonic plates",
+          "Awtad",
+          "Al-Naba 78:6–7",
+          "Continental collision"
+        ],
+        "bm": [
+          "Plat tektonik",
+          "Awtad",
+          "Al-Naba 78:6–7",
+          "Perlanggaran benua"
+        ],
+        "ar": [
+          "الصفائح التكتونية",
+          "أوتاد",
+          "النبأ ٦–٧",
+          "التصادم القاري"
+        ]
+      },
+      "answer": 1,
+      "explanation": {
+        "en": "Awtad — Quranic term meaning pegs.",
+        "bm": "Awtad — Istilah al-Quran yang bermaksud pasak.",
+        "ar": "أوتاد — لفظ قرآني يعني الأوتاد."
+      }
+    },
+    {
+      "question": {
+        "en": "Which description best matches “Tectonic plates”?",
+        "bm": "Huraian manakah paling tepat bagi “Plat tektonik”?",
+        "ar": "أي وصف يناسب «الصفائح التكتونية»؟"
+      },
+      "options": {
+        "en": [
+          "Large moving sections of Earth's rigid outer shell",
+          "Accumulation of transported sediments",
+          "Removal and transport of surface material",
+          "Verses describing Earth as a resting place and mountains as pegs"
+        ],
+        "bm": [
+          "Bahagian besar lapisan luar bumi yang tegar dan bergerak",
+          "Pengumpulan sedimen yang diangkut",
+          "Penyingkiran dan pengangkutan bahan permukaan",
+          "Ayat menggambarkan bumi sebagai hamparan dan gunung sebagai pasak"
+        ],
+        "ar": [
+          "أجزاء كبيرة متحركة من الغلاف الصخري للأرض",
+          "تراكم الرواسب المنقولة",
+          "إزالة مواد السطح ونقلها",
+          "آيتان تصفان الأرض مهادا والجبال أوتادا"
+        ]
+      },
+      "answer": 0,
+      "explanation": {
+        "en": "Tectonic plates — Large moving sections of Earth's rigid outer shell.",
+        "bm": "Plat tektonik — Bahagian besar lapisan luar bumi yang tegar dan bergerak.",
+        "ar": "الصفائح التكتونية — أجزاء كبيرة متحركة من الغلاف الصخري للأرض."
+      }
+    },
+    {
+      "question": {
+        "en": "Which term or reference matches this description: Meeting of continental plates that can form mountain ranges?",
+        "bm": "Istilah atau rujukan manakah sepadan dengan huraian ini: Pertembungan plat benua yang boleh membentuk banjaran gunung?",
+        "ar": "أي مصطلح أو مرجع يطابق الوصف الآتي: تصادم الصفائح القارية الذي قد يكون سلاسل جبلية؟"
+      },
+      "options": {
+        "en": [
+          "Glacial unloading",
+          "Isostasy",
+          "Sedimentation",
+          "Continental collision"
+        ],
+        "bm": [
+          "Pengurangan beban glasier",
+          "Isostasi",
+          "Pemendapan",
+          "Perlanggaran benua"
+        ],
+        "ar": [
+          "زوال الحمل الجليدي",
+          "التوازن الأيزوستاتيكي",
+          "الترسيب",
+          "التصادم القاري"
+        ]
+      },
+      "answer": 3,
+      "explanation": {
+        "en": "Continental collision — Meeting of continental plates that can form mountain ranges.",
+        "bm": "Perlanggaran benua — Pertembungan plat benua yang boleh membentuk banjaran gunung.",
+        "ar": "التصادم القاري — تصادم الصفائح القارية الذي قد يكون سلاسل جبلية."
+      }
+    },
+    {
+      "question": {
+        "en": "Which description best matches “Mountain roots”?",
+        "bm": "Huraian manakah paling tepat bagi “Akar gunung”?",
+        "ar": "أي وصف يناسب «جذور الجبال»؟"
+      },
+      "options": {
+        "en": [
+          "Removal and transport of surface material",
+          "Deep crustal extensions beneath many mountain ranges",
+          "Accumulation of transported sediments",
+          "Quranic term meaning pegs"
+        ],
+        "bm": [
+          "Penyingkiran dan pengangkutan bahan permukaan",
+          "Lanjutan kerak yang mendalam di bawah banyak banjaran gunung",
+          "Pengumpulan sedimen yang diangkut",
+          "Istilah al-Quran yang bermaksud pasak"
+        ],
+        "ar": [
+          "إزالة مواد السطح ونقلها",
+          "امتدادات قشرية عميقة تحت كثير من السلاسل الجبلية",
+          "تراكم الرواسب المنقولة",
+          "لفظ قرآني يعني الأوتاد"
+        ]
+      },
+      "answer": 1,
+      "explanation": {
+        "en": "Mountain roots — Deep crustal extensions beneath many mountain ranges.",
+        "bm": "Akar gunung — Lanjutan kerak yang mendalam di bawah banyak banjaran gunung.",
+        "ar": "جذور الجبال — امتدادات قشرية عميقة تحت كثير من السلاسل الجبلية."
+      }
+    },
+    {
+      "question": {
+        "en": "Which term or reference matches this description: Gravitational equilibrium involving the lithosphere and underlying material?",
+        "bm": "Istilah atau rujukan manakah sepadan dengan huraian ini: Keseimbangan graviti antara litosfera dan bahan di bawahnya?",
+        "ar": "أي مصطلح أو مرجع يطابق الوصف الآتي: توازن جاذبي بين الغلاف الصخري والمواد التي تحته؟"
+      },
+      "options": {
+        "en": [
+          "Awtad",
+          "Isostasy",
+          "Sedimentation",
+          "Mihad"
+        ],
+        "bm": [
+          "Awtad",
+          "Isostasi",
+          "Pemendapan",
+          "Mihad"
+        ],
+        "ar": [
+          "أوتاد",
+          "التوازن الأيزوستاتيكي",
+          "الترسيب",
+          "مهاد"
+        ]
+      },
+      "answer": 1,
+      "explanation": {
+        "en": "Isostasy — Gravitational equilibrium involving the lithosphere and underlying material.",
+        "bm": "Isostasi — Keseimbangan graviti antara litosfera dan bahan di bawahnya.",
+        "ar": "التوازن الأيزوستاتيكي — توازن جاذبي بين الغلاف الصخري والمواد التي تحته."
+      }
+    },
+    {
+      "question": {
+        "en": "Which description best matches “Erosion”?",
+        "bm": "Huraian manakah paling tepat bagi “Hakisan”?",
+        "ar": "أي وصف يناسب «التعرية»؟"
+      },
+      "options": {
+        "en": [
+          "Verses describing Earth as a resting place and mountains as pegs",
+          "Removal and transport of surface material",
+          "Gravitational equilibrium involving the lithosphere and underlying material",
+          "Deep crustal extensions beneath many mountain ranges"
+        ],
+        "bm": [
+          "Ayat menggambarkan bumi sebagai hamparan dan gunung sebagai pasak",
+          "Penyingkiran dan pengangkutan bahan permukaan",
+          "Keseimbangan graviti antara litosfera dan bahan di bawahnya",
+          "Lanjutan kerak yang mendalam di bawah banyak banjaran gunung"
+        ],
+        "ar": [
+          "آيتان تصفان الأرض مهادا والجبال أوتادا",
+          "إزالة مواد السطح ونقلها",
+          "توازن جاذبي بين الغلاف الصخري والمواد التي تحته",
+          "امتدادات قشرية عميقة تحت كثير من السلاسل الجبلية"
+        ]
+      },
+      "answer": 1,
+      "explanation": {
+        "en": "Erosion — Removal and transport of surface material.",
+        "bm": "Hakisan — Penyingkiran dan pengangkutan bahan permukaan.",
+        "ar": "التعرية — إزالة مواد السطح ونقلها."
+      }
+    },
+    {
+      "question": {
+        "en": "Which term or reference matches this description: Accumulation of transported sediments?",
+        "bm": "Istilah atau rujukan manakah sepadan dengan huraian ini: Pengumpulan sedimen yang diangkut?",
+        "ar": "أي مصطلح أو مرجع يطابق الوصف الآتي: تراكم الرواسب المنقولة؟"
+      },
+      "options": {
+        "en": [
+          "Sedimentation",
+          "Tectonic plates",
+          "Mountain roots",
+          "Continental collision"
+        ],
+        "bm": [
+          "Pemendapan",
+          "Plat tektonik",
+          "Akar gunung",
+          "Perlanggaran benua"
+        ],
+        "ar": [
+          "الترسيب",
+          "الصفائح التكتونية",
+          "جذور الجبال",
+          "التصادم القاري"
+        ]
+      },
+      "answer": 0,
+      "explanation": {
+        "en": "Sedimentation — Accumulation of transported sediments.",
+        "bm": "Pemendapan — Pengumpulan sedimen yang diangkut.",
+        "ar": "الترسيب — تراكم الرواسب المنقولة."
+      }
+    },
+    {
+      "question": {
+        "en": "Which description best matches “Glacial unloading”?",
+        "bm": "Huraian manakah paling tepat bagi “Pengurangan beban glasier”?",
+        "ar": "أي وصف يناسب «زوال الحمل الجليدي»؟"
+      },
+      "options": {
+        "en": [
+          "Loss of ice mass that can allow crustal uplift",
+          "Large moving sections of Earth's rigid outer shell",
+          "Quranic term meaning pegs",
+          "Verses describing Earth as a resting place and mountains as pegs"
+        ],
+        "bm": [
+          "Kehilangan jisim ais yang boleh menyebabkan pengangkatan kerak",
+          "Bahagian besar lapisan luar bumi yang tegar dan bergerak",
+          "Istilah al-Quran yang bermaksud pasak",
+          "Ayat menggambarkan bumi sebagai hamparan dan gunung sebagai pasak"
+        ],
+        "ar": [
+          "فقدان كتلة الجليد الذي قد يسمح بارتفاع القشرة",
+          "أجزاء كبيرة متحركة من الغلاف الصخري للأرض",
+          "لفظ قرآني يعني الأوتاد",
+          "آيتان تصفان الأرض مهادا والجبال أوتادا"
+        ]
+      },
+      "answer": 0,
+      "explanation": {
+        "en": "Glacial unloading — Loss of ice mass that can allow crustal uplift.",
+        "bm": "Pengurangan beban glasier — Kehilangan jisim ais yang boleh menyebabkan pengangkatan kerak.",
+        "ar": "زوال الحمل الجليدي — فقدان كتلة الجليد الذي قد يسمح بارتفاع القشرة."
+      }
+    }
+  ]
 }
